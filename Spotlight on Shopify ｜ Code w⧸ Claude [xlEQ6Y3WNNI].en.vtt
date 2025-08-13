@@ -1,0 +1,4296 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:05.520 --> 00:00:08.070 align:start position:0%
+ 
+Hi<00:00:05.759><c> everyone.</c><00:00:06.160><c> I'm</c><00:00:06.400><c> Obie</c><00:00:06.799><c> Fernandez.</c><00:00:07.680><c> Uh,</c><00:00:07.919><c> and</c>
+
+00:00:08.070 --> 00:00:08.080 align:start position:0%
+Hi everyone. I'm Obie Fernandez. Uh, and
+ 
+
+00:00:08.080 --> 00:00:09.509 align:start position:0%
+Hi everyone. I'm Obie Fernandez. Uh, and
+I'm<00:00:08.240><c> going</c><00:00:08.400><c> to</c><00:00:08.559><c> be</c><00:00:08.720><c> talking</c><00:00:08.960><c> to</c><00:00:09.120><c> you</c><00:00:09.280><c> today</c>
+
+00:00:09.509 --> 00:00:09.519 align:start position:0%
+I'm going to be talking to you today
+ 
+
+00:00:09.519 --> 00:00:10.870 align:start position:0%
+I'm going to be talking to you today
+about<00:00:09.760><c> some</c><00:00:10.000><c> of</c><00:00:10.000><c> the</c><00:00:10.160><c> awesome</c><00:00:10.480><c> things</c><00:00:10.639><c> we're</c>
+
+00:00:10.870 --> 00:00:10.880 align:start position:0%
+about some of the awesome things we're
+ 
+
+00:00:10.880 --> 00:00:14.150 align:start position:0%
+about some of the awesome things we're
+doing<00:00:10.960><c> at</c><00:00:11.200><c> Shopify.</c><00:00:12.639><c> Uh,</c><00:00:13.040><c> leveraging</c><00:00:13.840><c> the</c>
+
+00:00:14.150 --> 00:00:14.160 align:start position:0%
+doing at Shopify. Uh, leveraging the
+ 
+
+00:00:14.160 --> 00:00:16.790 align:start position:0%
+doing at Shopify. Uh, leveraging the
+power<00:00:14.480><c> of</c><00:00:14.719><c> claude</c><00:00:15.200><c> and</c><00:00:15.599><c> claude</c><00:00:16.000><c> code</c><00:00:16.320><c> as</c><00:00:16.640><c> part</c>
+
+00:00:16.790 --> 00:00:16.800 align:start position:0%
+power of claude and claude code as part
+ 
+
+00:00:16.800 --> 00:00:20.950 align:start position:0%
+power of claude and claude code as part
+of<00:00:17.279><c> uh,</c><00:00:18.400><c> our</c><00:00:19.119><c> massive</c><00:00:20.080><c> in</c><00:00:20.320><c> a</c><00:00:20.400><c> way.</c><00:00:20.560><c> I'll</c><00:00:20.800><c> talk</c>
+
+00:00:20.950 --> 00:00:20.960 align:start position:0%
+of uh, our massive in a way. I'll talk
+ 
+
+00:00:20.960 --> 00:00:22.630 align:start position:0%
+of uh, our massive in a way. I'll talk
+about<00:00:21.039><c> that</c><00:00:21.279><c> in</c><00:00:21.439><c> a</c><00:00:21.600><c> second.</c><00:00:22.160><c> Uh,</c><00:00:22.480><c> first</c><00:00:22.560><c> of</c>
+
+00:00:22.630 --> 00:00:22.640 align:start position:0%
+about that in a second. Uh, first of
+ 
+
+00:00:22.640 --> 00:00:24.070 align:start position:0%
+about that in a second. Uh, first of
+all,<00:00:22.800><c> I</c><00:00:22.960><c> just</c><00:00:23.039><c> want</c><00:00:23.199><c> to</c><00:00:23.279><c> introduce</c><00:00:23.600><c> myself.</c><00:00:23.920><c> My</c>
+
+00:00:24.070 --> 00:00:24.080 align:start position:0%
+all, I just want to introduce myself. My
+ 
+
+00:00:24.080 --> 00:00:25.750 align:start position:0%
+all, I just want to introduce myself. My
+name<00:00:24.160><c> is</c><00:00:24.320><c> Obie</c><00:00:24.640><c> Fernandez.</c><00:00:25.119><c> I'm</c><00:00:25.279><c> a</c><00:00:25.439><c> principal</c>
+
+00:00:25.750 --> 00:00:25.760 align:start position:0%
+name is Obie Fernandez. I'm a principal
+ 
+
+00:00:25.760 --> 00:00:28.550 align:start position:0%
+name is Obie Fernandez. I'm a principal
+engineer<00:00:26.880><c> in</c><00:00:27.199><c> our</c><00:00:27.439><c> augmented</c><00:00:28.080><c> engineering</c>
+
+00:00:28.550 --> 00:00:28.560 align:start position:0%
+engineer in our augmented engineering
+ 
+
+00:00:28.560 --> 00:00:31.349 align:start position:0%
+engineer in our augmented engineering
+group.<00:00:29.279><c> I</c><00:00:29.599><c> work</c><00:00:29.760><c> on</c><00:00:30.400><c> everything</c><00:00:30.720><c> that</c><00:00:30.960><c> has</c><00:00:31.119><c> to</c>
+
+00:00:31.349 --> 00:00:31.359 align:start position:0%
+group. I work on everything that has to
+ 
+
+00:00:31.359 --> 00:00:33.590 align:start position:0%
+group. I work on everything that has to
+do<00:00:31.439><c> with</c><00:00:31.920><c> augmented</c><00:00:32.480><c> engineering</c><00:00:33.200><c> or</c><00:00:33.440><c> in</c>
+
+00:00:33.590 --> 00:00:33.600 align:start position:0%
+do with augmented engineering or in
+ 
+
+00:00:33.600 --> 00:00:35.510 align:start position:0%
+do with augmented engineering or in
+other<00:00:33.760><c> words</c><00:00:34.079><c> like</c><00:00:34.320><c> using</c><00:00:34.640><c> AI</c><00:00:34.960><c> to</c><00:00:35.120><c> improve</c>
+
+00:00:35.510 --> 00:00:35.520 align:start position:0%
+other words like using AI to improve
+ 
+
+00:00:35.520 --> 00:00:38.470 align:start position:0%
+other words like using AI to improve
+developer<00:00:36.000><c> experience</c><00:00:36.559><c> at</c><00:00:36.880><c> Shopify.</c><00:00:38.239><c> I'm</c>
+
+00:00:38.470 --> 00:00:38.480 align:start position:0%
+developer experience at Shopify. I'm
+ 
+
+00:00:38.480 --> 00:00:40.150 align:start position:0%
+developer experience at Shopify. I'm
+also<00:00:38.640><c> the</c><00:00:38.879><c> author</c><00:00:39.120><c> of</c><00:00:39.280><c> a</c><00:00:39.600><c> pretty</c><00:00:39.840><c> interesting</c>
+
+00:00:40.150 --> 00:00:40.160 align:start position:0%
+also the author of a pretty interesting
+ 
+
+00:00:40.160 --> 00:00:41.750 align:start position:0%
+also the author of a pretty interesting
+book<00:00:40.399><c> that</c><00:00:40.640><c> you</c><00:00:40.800><c> might</c><00:00:40.960><c> like</c><00:00:41.200><c> called</c><00:00:41.440><c> patterns</c>
+
+00:00:41.750 --> 00:00:41.760 align:start position:0%
+book that you might like called patterns
+ 
+
+00:00:41.760 --> 00:00:44.150 align:start position:0%
+book that you might like called patterns
+of<00:00:41.920><c> application</c><00:00:42.399><c> development</c><00:00:42.960><c> using</c><00:00:43.120><c> AI.</c><00:00:43.920><c> So</c>
+
+00:00:44.150 --> 00:00:44.160 align:start position:0%
+of application development using AI. So
+ 
+
+00:00:44.160 --> 00:00:45.830 align:start position:0%
+of application development using AI. So
+I<00:00:44.320><c> hope</c><00:00:44.399><c> that</c><00:00:44.559><c> you</c><00:00:44.719><c> look</c><00:00:44.879><c> that</c><00:00:45.040><c> up</c><00:00:45.440><c> uh</c><00:00:45.520><c> if</c><00:00:45.680><c> you</c>
+
+00:00:45.830 --> 00:00:45.840 align:start position:0%
+I hope that you look that up uh if you
+ 
+
+00:00:45.840 --> 00:00:48.150 align:start position:0%
+I hope that you look that up uh if you
+get<00:00:45.920><c> a</c><00:00:46.160><c> chance.</c><00:00:47.120><c> Uh</c><00:00:47.440><c> today</c><00:00:47.680><c> we're</c><00:00:47.840><c> going</c><00:00:47.920><c> to</c><00:00:48.000><c> be</c>
+
+00:00:48.150 --> 00:00:48.160 align:start position:0%
+get a chance. Uh today we're going to be
+ 
+
+00:00:48.160 --> 00:00:50.069 align:start position:0%
+get a chance. Uh today we're going to be
+talking<00:00:48.480><c> about</c>
+
+00:00:50.069 --> 00:00:50.079 align:start position:0%
+talking about
+ 
+
+00:00:50.079 --> 00:00:53.029 align:start position:0%
+talking about
+the<00:00:50.399><c> challenges</c><00:00:51.200><c> of</c><00:00:51.520><c> scale</c><00:00:52.239><c> at</c><00:00:52.480><c> Shopify</c>
+
+00:00:53.029 --> 00:00:53.039 align:start position:0%
+the challenges of scale at Shopify
+ 
+
+00:00:53.039 --> 00:00:56.549 align:start position:0%
+the challenges of scale at Shopify
+Engineering.<00:00:54.000><c> We</c><00:00:54.320><c> are</c><00:00:54.719><c> a</c><00:00:54.960><c> very</c><00:00:55.680><c> uh</c><00:00:56.160><c> fairly</c>
+
+00:00:56.549 --> 00:00:56.559 align:start position:0%
+Engineering. We are a very uh fairly
+ 
+
+00:00:56.559 --> 00:00:58.310 align:start position:0%
+Engineering. We are a very uh fairly
+large<00:00:56.879><c> organization,</c><00:00:57.600><c> probably</c><00:00:57.920><c> one</c><00:00:58.079><c> of</c><00:00:58.160><c> the</c>
+
+00:00:58.310 --> 00:00:58.320 align:start position:0%
+large organization, probably one of the
+ 
+
+00:00:58.320 --> 00:01:00.470 align:start position:0%
+large organization, probably one of the
+largest<00:00:58.559><c> Ruby</c><00:00:58.879><c> on</c><00:00:59.120><c> Rails</c><00:00:59.680><c> uh</c><00:00:59.840><c> shops</c><00:01:00.160><c> in</c><00:01:00.320><c> the</c>
+
+00:01:00.470 --> 00:01:00.480 align:start position:0%
+largest Ruby on Rails uh shops in the
+ 
+
+00:01:00.480 --> 00:01:03.990 align:start position:0%
+largest Ruby on Rails uh shops in the
+world.<00:01:01.600><c> Uh</c><00:01:02.399><c> our</c><00:01:02.719><c> main</c><00:01:03.039><c> application</c><00:01:03.680><c> we've</c>
+
+00:01:03.990 --> 00:01:04.000 align:start position:0%
+world. Uh our main application we've
+ 
+
+00:01:04.000 --> 00:01:06.550 align:start position:0%
+world. Uh our main application we've
+been<00:01:04.159><c> working</c><00:01:04.320><c> on</c><00:01:04.479><c> for</c><00:01:04.640><c> almost</c><00:01:04.960><c> 20</c><00:01:05.280><c> years.</c><00:01:06.320><c> Uh</c>
+
+00:01:06.550 --> 00:01:06.560 align:start position:0%
+been working on for almost 20 years. Uh
+ 
+
+00:01:06.560 --> 00:01:08.469 align:start position:0%
+been working on for almost 20 years. Uh
+and<00:01:06.880><c> has</c><00:01:07.119><c> millions</c><00:01:07.520><c> upon</c><00:01:07.840><c> millions</c><00:01:08.080><c> of</c><00:01:08.320><c> lines</c>
+
+00:01:08.469 --> 00:01:08.479 align:start position:0%
+and has millions upon millions of lines
+ 
+
+00:01:08.479 --> 00:01:11.670 align:start position:0%
+and has millions upon millions of lines
+of<00:01:08.720><c> code.</c><00:01:09.439><c> It's</c><00:01:09.680><c> probably</c><00:01:09.920><c> about</c><00:01:10.240><c> 5,000</c><00:01:11.439><c> uh</c>
+
+00:01:11.670 --> 00:01:11.680 align:start position:0%
+of code. It's probably about 5,000 uh
+ 
+
+00:01:11.680 --> 00:01:13.190 align:start position:0%
+of code. It's probably about 5,000 uh
+repos
+
+00:01:13.190 --> 00:01:13.200 align:start position:0%
+repos
+ 
+
+00:01:13.200 --> 00:01:14.950 align:start position:0%
+repos
+uh<00:01:13.360><c> in</c><00:01:13.600><c> our</c><00:01:13.760><c> organization</c><00:01:14.320><c> last</c><00:01:14.640><c> time</c><00:01:14.720><c> I</c>
+
+00:01:14.950 --> 00:01:14.960 align:start position:0%
+uh in our organization last time I
+ 
+
+00:01:14.960 --> 00:01:17.830 align:start position:0%
+uh in our organization last time I
+checked.<00:01:15.280><c> and</c><00:01:15.439><c> we're</c><00:01:15.680><c> generating</c><00:01:16.720><c> about</c><00:01:17.520><c> uh</c>
+
+00:01:17.830 --> 00:01:17.840 align:start position:0%
+checked. and we're generating about uh
+ 
+
+00:01:17.840 --> 00:01:20.870 align:start position:0%
+checked. and we're generating about uh
+half<00:01:18.000><c> a</c><00:01:18.240><c> million</c><00:01:18.560><c> PRs</c><00:01:19.040><c> a</c><00:01:19.200><c> year</c><00:01:20.000><c> at</c><00:01:20.240><c> last</c><00:01:20.560><c> count</c>
+
+00:01:20.870 --> 00:01:20.880 align:start position:0%
+half a million PRs a year at last count
+ 
+
+00:01:20.880 --> 00:01:24.870 align:start position:0%
+half a million PRs a year at last count
+which<00:01:21.040><c> is</c><00:01:21.280><c> a</c><00:01:21.600><c> significant</c><00:01:22.080><c> amount</c><00:01:23.119><c> of</c><00:01:23.920><c> um</c>
+
+00:01:24.870 --> 00:01:24.880 align:start position:0%
+which is a significant amount of um
+ 
+
+00:01:24.880 --> 00:01:28.149 align:start position:0%
+which is a significant amount of um
+stuff<00:01:25.600><c> to</c><00:01:25.920><c> take</c><00:01:26.080><c> into</c><00:01:26.479><c> account</c><00:01:27.280><c> when</c><00:01:27.600><c> you're</c>
+
+00:01:28.149 --> 00:01:28.159 align:start position:0%
+stuff to take into account when you're
+ 
+
+00:01:28.159 --> 00:01:31.270 align:start position:0%
+stuff to take into account when you're
+uh<00:01:28.640><c> you</c><00:01:28.880><c> know</c><00:01:28.960><c> doing</c><00:01:29.200><c> anything</c><00:01:29.520><c> with</c><00:01:29.680><c> AI</c><00:01:30.880><c> uh</c><00:01:31.040><c> in</c>
+
+00:01:31.270 --> 00:01:31.280 align:start position:0%
+uh you know doing anything with AI uh in
+ 
+
+00:01:31.280 --> 00:01:34.230 align:start position:0%
+uh you know doing anything with AI uh in
+terms<00:01:31.360><c> of</c><00:01:31.520><c> your</c><00:01:31.759><c> context</c><00:01:32.159><c> and</c><00:01:32.400><c> whatnot.</c><00:01:33.759><c> Um,</c>
+
+00:01:34.230 --> 00:01:34.240 align:start position:0%
+terms of your context and whatnot. Um,
+ 
+
+00:01:34.240 --> 00:01:37.270 align:start position:0%
+terms of your context and whatnot. Um,
+our<00:01:34.560><c> core</c><00:01:34.880><c> challenge</c><00:01:35.200><c> is</c><00:01:35.520><c> how</c><00:01:35.680><c> do</c><00:01:35.840><c> we</c><00:01:36.000><c> maintain</c>
+
+00:01:37.270 --> 00:01:37.280 align:start position:0%
+our core challenge is how do we maintain
+ 
+
+00:01:37.280 --> 00:01:39.910 align:start position:0%
+our core challenge is how do we maintain
+productivity<00:01:38.240><c> or</c><00:01:38.560><c> rather</c><00:01:38.880><c> that's</c><00:01:39.119><c> what</c><00:01:39.360><c> my</c><00:01:39.520><c> my</c>
+
+00:01:39.910 --> 00:01:39.920 align:start position:0%
+productivity or rather that's what my my
+ 
+
+00:01:39.920 --> 00:01:43.510 align:start position:0%
+productivity or rather that's what my my
+group<00:01:40.560><c> focuses</c><00:01:41.119><c> on</c><00:01:41.680><c> and</c><00:01:42.320><c> uh</c><00:01:42.799><c> I'm</c><00:01:43.119><c> here</c><00:01:43.200><c> to</c><00:01:43.360><c> kind</c>
+
+00:01:43.510 --> 00:01:43.520 align:start position:0%
+group focuses on and uh I'm here to kind
+ 
+
+00:01:43.520 --> 00:01:45.429 align:start position:0%
+group focuses on and uh I'm here to kind
+of<00:01:43.600><c> tell</c><00:01:43.759><c> you</c><00:01:44.400><c> some</c><00:01:44.640><c> of</c><00:01:44.640><c> the</c><00:01:44.799><c> solutions</c><00:01:45.119><c> we've</c>
+
+00:01:45.429 --> 00:01:45.439 align:start position:0%
+of tell you some of the solutions we've
+ 
+
+00:01:45.439 --> 00:01:47.350 align:start position:0%
+of tell you some of the solutions we've
+developed<00:01:45.759><c> and</c><00:01:46.000><c> how</c><00:01:46.159><c> those</c><00:01:46.399><c> interact</c><00:01:46.799><c> with</c><00:01:47.200><c> uh</c>
+
+00:01:47.350 --> 00:01:47.360 align:start position:0%
+developed and how those interact with uh
+ 
+
+00:01:47.360 --> 00:01:52.469 align:start position:0%
+developed and how those interact with uh
+cloud.
+
+00:01:52.469 --> 00:01:52.479 align:start position:0%
+ 
+ 
+
+00:01:52.479 --> 00:01:54.950 align:start position:0%
+ 
+the<00:01:52.799><c> the</c><00:01:53.200><c> key</c><00:01:53.600><c> really</c><00:01:53.920><c> to</c><00:01:54.159><c> understanding</c><00:01:54.799><c> kind</c>
+
+00:01:54.950 --> 00:01:54.960 align:start position:0%
+the the key really to understanding kind
+ 
+
+00:01:54.960 --> 00:01:57.350 align:start position:0%
+the the key really to understanding kind
+of<00:01:55.040><c> the</c><00:01:55.280><c> point</c><00:01:55.439><c> of</c><00:01:55.600><c> what</c><00:01:55.840><c> what</c><00:01:56.159><c> I'm</c><00:01:56.399><c> presenting</c>
+
+00:01:57.350 --> 00:01:57.360 align:start position:0%
+of the point of what what I'm presenting
+ 
+
+00:01:57.360 --> 00:01:59.749 align:start position:0%
+of the point of what what I'm presenting
+is<00:01:57.600><c> to</c><00:01:57.759><c> understand</c><00:01:58.000><c> that</c><00:01:58.240><c> there</c><00:01:58.399><c> there's</c><00:01:59.200><c> two</c>
+
+00:01:59.749 --> 00:01:59.759 align:start position:0%
+is to understand that there there's two
+ 
+
+00:01:59.759 --> 00:02:04.230 align:start position:0%
+is to understand that there there's two
+very<00:02:00.079><c> very</c><00:02:00.399><c> different</c><00:02:00.719><c> ways</c><00:02:01.200><c> of</c><00:02:01.759><c> using</c><00:02:02.640><c> AI</c><00:02:04.000><c> uh</c>
+
+00:02:04.230 --> 00:02:04.240 align:start position:0%
+very very different ways of using AI uh
+ 
+
+00:02:04.240 --> 00:02:06.149 align:start position:0%
+very very different ways of using AI uh
+one<00:02:04.719><c> which</c><00:02:05.040><c> we've</c><00:02:05.280><c> been</c><00:02:05.439><c> immersed</c><00:02:05.920><c> in</c>
+
+00:02:06.149 --> 00:02:06.159 align:start position:0%
+one which we've been immersed in
+ 
+
+00:02:06.159 --> 00:02:08.389 align:start position:0%
+one which we've been immersed in
+throughout<00:02:06.560><c> this</c><00:02:06.799><c> conference</c><00:02:07.200><c> today</c><00:02:08.160><c> are</c>
+
+00:02:08.389 --> 00:02:08.399 align:start position:0%
+throughout this conference today are
+ 
+
+00:02:08.399 --> 00:02:11.029 align:start position:0%
+throughout this conference today are
+agentic<00:02:08.959><c> tools</c><00:02:10.319><c> uh</c><00:02:10.479><c> when</c><00:02:10.720><c> we're</c><00:02:10.879><c> talking</c>
+
+00:02:11.029 --> 00:02:11.039 align:start position:0%
+agentic tools uh when we're talking
+ 
+
+00:02:11.039 --> 00:02:12.949 align:start position:0%
+agentic tools uh when we're talking
+about<00:02:11.280><c> how</c><00:02:11.440><c> to</c><00:02:11.520><c> leverage</c><00:02:11.840><c> AI</c><00:02:12.560><c> uh</c><00:02:12.640><c> as</c>
+
+00:02:12.949 --> 00:02:12.959 align:start position:0%
+about how to leverage AI uh as
+ 
+
+00:02:12.959 --> 00:02:15.990 align:start position:0%
+about how to leverage AI uh as
+assistants<00:02:14.080><c> and</c><00:02:14.400><c> tooling</c><00:02:15.520><c> there's</c><00:02:15.760><c> this</c>
+
+00:02:15.990 --> 00:02:16.000 align:start position:0%
+assistants and tooling there's this
+ 
+
+00:02:16.000 --> 00:02:18.070 align:start position:0%
+assistants and tooling there's this
+agentic<00:02:16.560><c> approach</c><00:02:17.200><c> which</c><00:02:17.440><c> are</c><00:02:17.599><c> ideal</c><00:02:17.920><c> for</c>
+
+00:02:18.070 --> 00:02:18.080 align:start position:0%
+agentic approach which are ideal for
+ 
+
+00:02:18.080 --> 00:02:20.790 align:start position:0%
+agentic approach which are ideal for
+scenarios<00:02:19.440><c> that</c><00:02:19.760><c> require</c><00:02:20.239><c> adaptive</c>
+
+00:02:20.790 --> 00:02:20.800 align:start position:0%
+scenarios that require adaptive
+ 
+
+00:02:20.800 --> 00:02:22.630 align:start position:0%
+scenarios that require adaptive
+decisionmaking
+
+00:02:22.630 --> 00:02:22.640 align:start position:0%
+decisionmaking
+ 
+
+00:02:22.640 --> 00:02:26.229 align:start position:0%
+decisionmaking
+uh<00:02:23.120><c> iteration</c><00:02:23.760><c> and</c><00:02:24.080><c> autonomy,</c><00:02:25.280><c> right?</c><00:02:25.920><c> They</c>
+
+00:02:26.229 --> 00:02:26.239 align:start position:0%
+uh iteration and autonomy, right? They
+ 
+
+00:02:26.239 --> 00:02:28.150 align:start position:0%
+uh iteration and autonomy, right? They
+shine<00:02:26.560><c> when</c><00:02:26.720><c> the</c><00:02:26.959><c> tasks</c><00:02:27.200><c> that</c><00:02:27.440><c> you're</c><00:02:27.760><c> you're</c>
+
+00:02:28.150 --> 00:02:28.160 align:start position:0%
+shine when the tasks that you're you're
+ 
+
+00:02:28.160 --> 00:02:31.510 align:start position:0%
+shine when the tasks that you're you're
+trying<00:02:28.400><c> to</c><00:02:28.800><c> accomplish</c><00:02:29.280><c> with</c><00:02:29.440><c> AI</c><00:02:29.840><c> help</c><00:02:30.879><c> uh</c><00:02:31.120><c> are</c>
+
+00:02:31.510 --> 00:02:31.520 align:start position:0%
+trying to accomplish with AI help uh are
+ 
+
+00:02:31.520 --> 00:02:35.110 align:start position:0%
+trying to accomplish with AI help uh are
+exploratory<00:02:32.400><c> or</c><00:02:32.879><c> ambiguous</c><00:02:33.519><c> in</c><00:02:33.680><c> some</c><00:02:33.920><c> way</c><00:02:34.640><c> and</c>
+
+00:02:35.110 --> 00:02:35.120 align:start position:0%
+exploratory or ambiguous in some way and
+ 
+
+00:02:35.120 --> 00:02:37.670 align:start position:0%
+exploratory or ambiguous in some way and
+you're<00:02:35.440><c> relying</c><00:02:36.000><c> on</c><00:02:36.239><c> the</c><00:02:36.400><c> LM's</c><00:02:36.959><c> reasoning</c><00:02:37.360><c> and</c>
+
+00:02:37.670 --> 00:02:37.680 align:start position:0%
+you're relying on the LM's reasoning and
+ 
+
+00:02:37.680 --> 00:02:40.390 align:start position:0%
+you're relying on the LM's reasoning and
+judgment<00:02:38.959><c> uh</c><00:02:39.120><c> because</c><00:02:39.440><c> your</c><00:02:39.680><c> path</c><00:02:39.920><c> to</c><00:02:40.160><c> the</c>
+
+00:02:40.390 --> 00:02:40.400 align:start position:0%
+judgment uh because your path to the
+ 
+
+00:02:40.400 --> 00:02:43.270 align:start position:0%
+judgment uh because your path to the
+solution<00:02:41.200><c> is</c><00:02:41.599><c> not</c><00:02:41.920><c> known</c><00:02:42.160><c> in</c><00:02:42.400><c> advance.</c><00:02:43.040><c> It</c>
+
+00:02:43.270 --> 00:02:43.280 align:start position:0%
+solution is not known in advance. It
+ 
+
+00:02:43.280 --> 00:02:45.430 align:start position:0%
+solution is not known in advance. It
+might<00:02:43.440><c> not</c><00:02:43.599><c> be</c><00:02:43.760><c> known</c><00:02:43.920><c> in</c><00:02:44.160><c> advance</c><00:02:45.040><c> because</c>
+
+00:02:45.430 --> 00:02:45.440 align:start position:0%
+might not be known in advance because
+ 
+
+00:02:45.440 --> 00:02:47.190 align:start position:0%
+might not be known in advance because
+it's<00:02:45.680><c> a</c><00:02:45.920><c> complex</c><00:02:46.400><c> domain</c><00:02:46.800><c> that</c><00:02:47.040><c> you're</c>
+
+00:02:47.190 --> 00:02:47.200 align:start position:0%
+it's a complex domain that you're
+ 
+
+00:02:47.200 --> 00:02:49.509 align:start position:0%
+it's a complex domain that you're
+dealing<00:02:47.440><c> with</c><00:02:48.239><c> that</c><00:02:48.560><c> has</c><00:02:48.800><c> factors</c><00:02:49.120><c> that</c><00:02:49.360><c> are</c>
+
+00:02:49.509 --> 00:02:49.519 align:start position:0%
+dealing with that has factors that are
+ 
+
+00:02:49.519 --> 00:02:51.509 align:start position:0%
+dealing with that has factors that are
+changing<00:02:49.760><c> all</c><00:02:50.000><c> the</c><00:02:50.160><c> time.</c><00:02:50.720><c> It</c><00:02:50.959><c> might</c><00:02:51.120><c> be</c><00:02:51.280><c> very</c>
+
+00:02:51.509 --> 00:02:51.519 align:start position:0%
+changing all the time. It might be very
+ 
+
+00:02:51.519 --> 00:02:53.990 align:start position:0%
+changing all the time. It might be very
+very<00:02:51.840><c> complicated</c><00:02:52.560><c> and</c><00:02:52.879><c> just</c><00:02:53.040><c> kind</c><00:02:53.200><c> of</c><00:02:53.360><c> beyond</c>
+
+00:02:53.990 --> 00:02:54.000 align:start position:0%
+very complicated and just kind of beyond
+ 
+
+00:02:54.000 --> 00:02:56.229 align:start position:0%
+very complicated and just kind of beyond
+what<00:02:54.319><c> you</c><00:02:54.480><c> know</c><00:02:55.120><c> or</c><00:02:55.360><c> it</c><00:02:55.599><c> might</c><00:02:55.760><c> be</c><00:02:55.920><c> like</c>
+
+00:02:56.229 --> 00:02:56.239 align:start position:0%
+what you know or it might be like
+ 
+
+00:02:56.239 --> 00:02:57.670 align:start position:0%
+what you know or it might be like
+something<00:02:56.560><c> as</c><00:02:56.800><c> simple</c><00:02:57.040><c> as</c><00:02:57.120><c> a</c><00:02:57.360><c> feature</c>
+
+00:02:57.670 --> 00:02:57.680 align:start position:0%
+something as simple as a feature
+ 
+
+00:02:57.680 --> 00:02:59.030 align:start position:0%
+something as simple as a feature
+development<00:02:58.160><c> where</c><00:02:58.400><c> you're</c><00:02:58.720><c> going</c><00:02:58.800><c> to</c><00:02:58.879><c> do</c>
+
+00:02:59.030 --> 00:02:59.040 align:start position:0%
+development where you're going to do
+ 
+
+00:02:59.040 --> 00:03:01.670 align:start position:0%
+development where you're going to do
+some<00:02:59.280><c> exploratory</c><00:03:00.080><c> work</c><00:03:00.640><c> to</c><00:03:00.959><c> figure</c><00:03:01.200><c> out</c><00:03:01.440><c> how</c>
+
+00:03:01.670 --> 00:03:01.680 align:start position:0%
+some exploratory work to figure out how
+ 
+
+00:03:01.680 --> 00:03:04.390 align:start position:0%
+some exploratory work to figure out how
+to<00:03:01.920><c> implement</c><00:03:02.319><c> that</c><00:03:02.560><c> feature.</c>
+
+00:03:04.390 --> 00:03:04.400 align:start position:0%
+to implement that feature.
+ 
+
+00:03:04.400 --> 00:03:07.670 align:start position:0%
+to implement that feature.
+Uh<00:03:05.680><c> those</c><00:03:06.000><c> kinds</c><00:03:06.239><c> of</c><00:03:06.400><c> use</c><00:03:06.800><c> cases</c><00:03:07.280><c> as</c><00:03:07.519><c> we've</c>
+
+00:03:07.670 --> 00:03:07.680 align:start position:0%
+Uh those kinds of use cases as we've
+ 
+
+00:03:07.680 --> 00:03:09.110 align:start position:0%
+Uh those kinds of use cases as we've
+seen<00:03:07.920><c> again</c><00:03:08.080><c> and</c><00:03:08.319><c> again</c><00:03:08.560><c> today</c><00:03:08.800><c> in</c><00:03:08.959><c> the</c>
+
+00:03:09.110 --> 00:03:09.120 align:start position:0%
+seen again and again today in the
+ 
+
+00:03:09.120 --> 00:03:11.030 align:start position:0%
+seen again and again today in the
+various<00:03:09.440><c> sessions</c><00:03:09.840><c> are</c><00:03:10.080><c> perfect</c><00:03:10.400><c> for</c><00:03:10.720><c> tools</c>
+
+00:03:11.030 --> 00:03:11.040 align:start position:0%
+various sessions are perfect for tools
+ 
+
+00:03:11.040 --> 00:03:13.990 align:start position:0%
+various sessions are perfect for tools
+like<00:03:11.280><c> cloud</c><00:03:11.680><c> code.</c><00:03:12.959><c> um</c><00:03:13.360><c> anything</c><00:03:13.680><c> that</c>
+
+00:03:13.990 --> 00:03:14.000 align:start position:0%
+like cloud code. um anything that
+ 
+
+00:03:14.000 --> 00:03:17.030 align:start position:0%
+like cloud code. um anything that
+involves<00:03:14.560><c> ongoing</c><00:03:15.040><c> adaptation</c><00:03:16.480><c> uh</c><00:03:16.640><c> debugging</c>
+
+00:03:17.030 --> 00:03:17.040 align:start position:0%
+involves ongoing adaptation uh debugging
+ 
+
+00:03:17.040 --> 00:03:20.309 align:start position:0%
+involves ongoing adaptation uh debugging
+and<00:03:17.200><c> iteration</c><00:03:18.400><c> perfectly</c><00:03:19.519><c> fantastic</c><00:03:20.080><c> to</c>
+
+00:03:20.309 --> 00:03:20.319 align:start position:0%
+and iteration perfectly fantastic to
+ 
+
+00:03:20.319 --> 00:03:22.710 align:start position:0%
+and iteration perfectly fantastic to
+give<00:03:20.400><c> that</c><00:03:20.560><c> to</c><00:03:20.720><c> an</c><00:03:20.879><c> agentic</c><00:03:21.360><c> tool</c><00:03:22.159><c> and</c><00:03:22.560><c> see</c>
+
+00:03:22.710 --> 00:03:22.720 align:start position:0%
+give that to an agentic tool and see
+ 
+
+00:03:22.720 --> 00:03:25.589 align:start position:0%
+give that to an agentic tool and see
+what<00:03:22.879><c> it</c><00:03:23.040><c> can</c><00:03:23.200><c> do.</c>
+
+00:03:25.589 --> 00:03:25.599 align:start position:0%
+what it can do.
+ 
+
+00:03:25.599 --> 00:03:27.430 align:start position:0%
+what it can do.
+Um
+
+00:03:27.430 --> 00:03:27.440 align:start position:0%
+Um
+ 
+
+00:03:27.440 --> 00:03:29.589 align:start position:0%
+Um
+in<00:03:27.680><c> contrast</c>
+
+00:03:29.589 --> 00:03:29.599 align:start position:0%
+in contrast
+ 
+
+00:03:29.599 --> 00:03:32.630 align:start position:0%
+in contrast
+um<00:03:30.640><c> structured</c><00:03:31.120><c> workflow</c><00:03:31.519><c> orchestration</c>
+
+00:03:32.630 --> 00:03:32.640 align:start position:0%
+um structured workflow orchestration
+ 
+
+00:03:32.640 --> 00:03:35.990 align:start position:0%
+um structured workflow orchestration
+including<00:03:33.360><c> what</c><00:03:33.680><c> we</c><00:03:33.840><c> can</c><00:03:34.000><c> do</c><00:03:34.959><c> with</c><00:03:35.440><c> this</c><00:03:35.760><c> open</c>
+
+00:03:35.990 --> 00:03:36.000 align:start position:0%
+including what we can do with this open
+ 
+
+00:03:36.000 --> 00:03:37.830 align:start position:0%
+including what we can do with this open
+source<00:03:36.239><c> tool</c><00:03:36.480><c> that</c><00:03:36.879><c> I'm</c><00:03:37.120><c> going</c><00:03:37.200><c> to</c><00:03:37.440><c> present</c><00:03:37.760><c> to</c>
+
+00:03:37.830 --> 00:03:37.840 align:start position:0%
+source tool that I'm going to present to
+ 
+
+00:03:37.840 --> 00:03:39.670 align:start position:0%
+source tool that I'm going to present to
+you<00:03:38.000><c> in</c><00:03:38.159><c> this</c><00:03:38.480><c> uh</c><00:03:38.640><c> presentation</c><00:03:39.280><c> which</c><00:03:39.519><c> we</c>
+
+00:03:39.670 --> 00:03:39.680 align:start position:0%
+you in this uh presentation which we
+ 
+
+00:03:39.680 --> 00:03:41.589 align:start position:0%
+you in this uh presentation which we
+call<00:03:39.920><c> roast</c>
+
+00:03:41.589 --> 00:03:41.599 align:start position:0%
+call roast
+ 
+
+00:03:41.599 --> 00:03:44.149 align:start position:0%
+call roast
+um<00:03:42.159><c> are</c><00:03:42.480><c> better</c><00:03:42.720><c> for</c><00:03:43.360><c> tasks</c><00:03:43.680><c> that</c><00:03:43.920><c> have</c>
+
+00:03:44.149 --> 00:03:44.159 align:start position:0%
+um are better for tasks that have
+ 
+
+00:03:44.159 --> 00:03:47.350 align:start position:0%
+um are better for tasks that have
+predictable<00:03:44.959><c> well-</c><00:03:45.200><c> definfined</c><00:03:45.680><c> steps</c>
+
+00:03:47.350 --> 00:03:47.360 align:start position:0%
+predictable well- definfined steps
+ 
+
+00:03:47.360 --> 00:03:51.030 align:start position:0%
+predictable well- definfined steps
+uh<00:03:47.599><c> cases</c><00:03:48.000><c> where</c><00:03:48.239><c> you</c><00:03:48.480><c> seek</c><00:03:49.680><c> uh</c><00:03:50.000><c> consistency</c>
+
+00:03:51.030 --> 00:03:51.040 align:start position:0%
+uh cases where you seek uh consistency
+ 
+
+00:03:51.040 --> 00:03:55.350 align:start position:0%
+uh cases where you seek uh consistency
+repeatability<00:03:52.480><c> and</c><00:03:52.879><c> clear</c><00:03:53.280><c> oversight.</c>
+
+00:03:55.350 --> 00:03:55.360 align:start position:0%
+repeatability and clear oversight.
+ 
+
+00:03:55.360 --> 00:03:58.229 align:start position:0%
+repeatability and clear oversight.
+you<00:03:55.599><c> want</c><00:03:55.760><c> to</c><00:03:56.319><c> leverage</c><00:03:56.879><c> AI</c><00:03:57.439><c> and</c><00:03:57.599><c> these</c><00:03:57.920><c> kind</c>
+
+00:03:58.229 --> 00:03:58.239 align:start position:0%
+you want to leverage AI and these kind
+ 
+
+00:03:58.239 --> 00:04:00.710 align:start position:0%
+you want to leverage AI and these kind
+and<00:03:58.319><c> this</c><00:03:58.560><c> kind</c><00:03:58.640><c> of</c><00:03:58.799><c> work</c><00:03:59.599><c> for</c><00:04:00.000><c> intelligent</c>
+
+00:04:00.710 --> 00:04:00.720 align:start position:0%
+and this kind of work for intelligent
+ 
+
+00:04:00.720 --> 00:04:03.190 align:start position:0%
+and this kind of work for intelligent
+completion<00:04:01.439><c> of</c><00:04:01.920><c> components</c><00:04:02.400><c> of</c><00:04:02.640><c> that</c><00:04:02.879><c> bigger</c>
+
+00:04:03.190 --> 00:04:03.200 align:start position:0%
+completion of components of that bigger
+ 
+
+00:04:03.200 --> 00:04:05.350 align:start position:0%
+completion of components of that bigger
+workflow.<00:04:04.239><c> So</c><00:04:04.400><c> far,</c><00:04:04.560><c> I</c><00:04:04.799><c> don't</c><00:04:04.879><c> think</c><00:04:05.040><c> I'm</c>
+
+00:04:05.350 --> 00:04:05.360 align:start position:0%
+workflow. So far, I don't think I'm
+ 
+
+00:04:05.360 --> 00:04:07.509 align:start position:0%
+workflow. So far, I don't think I'm
+saying<00:04:05.680><c> anything</c><00:04:05.920><c> that</c><00:04:06.159><c> is</c><00:04:06.400><c> super</c><00:04:06.879><c> exotic</c><00:04:07.360><c> or</c>
+
+00:04:07.509 --> 00:04:07.519 align:start position:0%
+saying anything that is super exotic or
+ 
+
+00:04:07.519 --> 00:04:09.830 align:start position:0%
+saying anything that is super exotic or
+or<00:04:07.920><c> wild.</c><00:04:08.799><c> It's</c><00:04:09.040><c> really</c><00:04:09.280><c> the</c><00:04:09.519><c> difference</c>
+
+00:04:09.830 --> 00:04:09.840 align:start position:0%
+or wild. It's really the difference
+ 
+
+00:04:09.840 --> 00:04:11.429 align:start position:0%
+or wild. It's really the difference
+between<00:04:10.239><c> non-deterministic</c><00:04:11.280><c> and</c>
+
+00:04:11.429 --> 00:04:11.439 align:start position:0%
+between non-deterministic and
+ 
+
+00:04:11.439 --> 00:04:15.110 align:start position:0%
+between non-deterministic and
+deterministic<00:04:12.319><c> kind</c><00:04:12.560><c> of</c><00:04:12.799><c> behavior.</c><00:04:14.239><c> Um,</c><00:04:14.959><c> and</c>
+
+00:04:15.110 --> 00:04:15.120 align:start position:0%
+deterministic kind of behavior. Um, and
+ 
+
+00:04:15.120 --> 00:04:17.030 align:start position:0%
+deterministic kind of behavior. Um, and
+it<00:04:15.360><c> turns</c><00:04:15.519><c> out</c><00:04:15.680><c> that</c><00:04:16.000><c> like</c><00:04:16.320><c> peanut</c><00:04:16.639><c> butter</c><00:04:16.799><c> and</c>
+
+00:04:17.030 --> 00:04:17.040 align:start position:0%
+it turns out that like peanut butter and
+ 
+
+00:04:17.040 --> 00:04:19.270 align:start position:0%
+it turns out that like peanut butter and
+chocolate,<00:04:18.079><c> you</c><00:04:18.239><c> know,</c><00:04:18.400><c> these</c><00:04:18.720><c> make</c><00:04:18.880><c> a</c><00:04:19.040><c> great</c>
+
+00:04:19.270 --> 00:04:19.280 align:start position:0%
+chocolate, you know, these make a great
+ 
+
+00:04:19.280 --> 00:04:20.870 align:start position:0%
+chocolate, you know, these make a great
+combination.
+
+00:04:20.870 --> 00:04:20.880 align:start position:0%
+combination.
+ 
+
+00:04:20.880 --> 00:04:22.710 align:start position:0%
+combination.
+Sometimes<00:04:21.280><c> you</c><00:04:21.440><c> want</c><00:04:21.600><c> one,</c><00:04:22.079><c> sometimes</c><00:04:22.479><c> you</c>
+
+00:04:22.710 --> 00:04:22.720 align:start position:0%
+Sometimes you want one, sometimes you
+ 
+
+00:04:22.720 --> 00:04:25.909 align:start position:0%
+Sometimes you want one, sometimes you
+want<00:04:23.120><c> the</c><00:04:23.360><c> other.</c><00:04:24.479><c> And</c><00:04:24.880><c> examples</c><00:04:25.440><c> of</c><00:04:25.680><c> what</c>
+
+00:04:25.909 --> 00:04:25.919 align:start position:0%
+want the other. And examples of what
+ 
+
+00:04:25.919 --> 00:04:27.510 align:start position:0%
+want the other. And examples of what
+these<00:04:26.160><c> structured</c><00:04:26.479><c> workflows</c><00:04:26.960><c> are</c><00:04:27.120><c> great</c><00:04:27.280><c> for</c>
+
+00:04:27.510 --> 00:04:27.520 align:start position:0%
+these structured workflows are great for
+ 
+
+00:04:27.520 --> 00:04:29.670 align:start position:0%
+these structured workflows are great for
+are<00:04:27.840><c> things</c><00:04:28.080><c> like</c><00:04:28.320><c> migrating</c><00:04:28.960><c> legacy</c><00:04:29.360><c> code</c>
+
+00:04:29.670 --> 00:04:29.680 align:start position:0%
+are things like migrating legacy code
+ 
+
+00:04:29.680 --> 00:04:31.670 align:start position:0%
+are things like migrating legacy code
+bases.<00:04:30.479><c> So</c><00:04:30.720><c> for</c><00:04:30.880><c> instance,</c><00:04:31.199><c> going</c><00:04:31.440><c> from</c>
+
+00:04:31.670 --> 00:04:31.680 align:start position:0%
+bases. So for instance, going from
+ 
+
+00:04:31.680 --> 00:04:34.950 align:start position:0%
+bases. So for instance, going from
+Python<00:04:32.160><c> 2</c><00:04:32.320><c> to</c><00:04:32.479><c> Python</c><00:04:33.040><c> 3,</c><00:04:34.240><c> uh</c><00:04:34.400><c> from</c><00:04:34.639><c> going</c>
+
+00:04:34.950 --> 00:04:34.960 align:start position:0%
+Python 2 to Python 3, uh from going
+ 
+
+00:04:34.960 --> 00:04:36.870 align:start position:0%
+Python 2 to Python 3, uh from going
+whatever<00:04:35.600><c> your</c><00:04:36.080><c> current,</c><00:04:36.560><c> you</c><00:04:36.720><c> know,</c>
+
+00:04:36.870 --> 00:04:36.880 align:start position:0%
+whatever your current, you know,
+ 
+
+00:04:36.880 --> 00:04:38.950 align:start position:0%
+whatever your current, you know,
+JavaScript<00:04:37.520><c> implementation</c><00:04:38.160><c> is</c><00:04:38.320><c> based</c><00:04:38.560><c> on</c><00:04:38.800><c> to</c>
+
+00:04:38.950 --> 00:04:38.960 align:start position:0%
+JavaScript implementation is based on to
+ 
+
+00:04:38.960 --> 00:04:41.590 align:start position:0%
+JavaScript implementation is based on to
+whatever<00:04:39.280><c> the</c><00:04:39.440><c> new</c><00:04:39.600><c> flavor</c><00:04:39.919><c> of</c><00:04:40.000><c> the</c><00:04:40.160><c> month</c><00:04:40.400><c> is.</c>
+
+00:04:41.590 --> 00:04:41.600 align:start position:0%
+whatever the new flavor of the month is.
+ 
+
+00:04:41.600 --> 00:04:44.310 align:start position:0%
+whatever the new flavor of the month is.
+uh<00:04:41.840><c> or</c><00:04:42.479><c> as</c><00:04:42.720><c> is</c><00:04:42.960><c> the</c><00:04:43.199><c> case</c><00:04:43.600><c> uh</c><00:04:43.759><c> with</c><00:04:43.919><c> a</c><00:04:44.080><c> lot</c><00:04:44.160><c> of</c>
+
+00:04:44.310 --> 00:04:44.320 align:start position:0%
+uh or as is the case uh with a lot of
+ 
+
+00:04:44.320 --> 00:04:45.990 align:start position:0%
+uh or as is the case uh with a lot of
+things<00:04:44.400><c> that</c><00:04:44.639><c> my</c><00:04:44.880><c> team</c><00:04:45.040><c> deals</c><00:04:45.360><c> with</c>
+
+00:04:45.990 --> 00:04:46.000 align:start position:0%
+things that my team deals with
+ 
+
+00:04:46.000 --> 00:04:49.909 align:start position:0%
+things that my team deals with
+refactoring<00:04:46.720><c> large</c><00:04:47.040><c> systems</c><00:04:48.240><c> where</c><00:04:49.199><c> it</c><00:04:49.520><c> isn't</c>
+
+00:04:49.909 --> 00:04:49.919 align:start position:0%
+refactoring large systems where it isn't
+ 
+
+00:04:49.919 --> 00:04:52.710 align:start position:0%
+refactoring large systems where it isn't
+really<00:04:50.320><c> an</c><00:04:50.639><c> exploratory</c><00:04:51.360><c> task</c><00:04:51.840><c> like</c><00:04:52.160><c> we</c><00:04:52.400><c> know</c>
+
+00:04:52.710 --> 00:04:52.720 align:start position:0%
+really an exploratory task like we know
+ 
+
+00:04:52.720 --> 00:04:54.790 align:start position:0%
+really an exploratory task like we know
+what<00:04:53.040><c> we</c><00:04:53.280><c> want</c><00:04:53.440><c> to</c><00:04:53.680><c> do.</c><00:04:54.320><c> Maybe</c><00:04:54.560><c> we're</c>
+
+00:04:54.790 --> 00:04:54.800 align:start position:0%
+what we want to do. Maybe we're
+ 
+
+00:04:54.800 --> 00:04:56.870 align:start position:0%
+what we want to do. Maybe we're
+addressing<00:04:55.280><c> performance,</c><00:04:56.400><c> maybe</c><00:04:56.639><c> we're</c>
+
+00:04:56.870 --> 00:04:56.880 align:start position:0%
+addressing performance, maybe we're
+ 
+
+00:04:56.880 --> 00:04:58.950 align:start position:0%
+addressing performance, maybe we're
+addressing<00:04:57.680><c> technical</c><00:04:58.080><c> debt</c><00:04:58.400><c> that</c><00:04:58.639><c> we</c>
+
+00:04:58.950 --> 00:04:58.960 align:start position:0%
+addressing technical debt that we
+ 
+
+00:04:58.960 --> 00:05:01.030 align:start position:0%
+addressing technical debt that we
+understand<00:04:59.520><c> kind</c><00:04:59.759><c> of</c><00:04:59.840><c> what</c><00:05:00.000><c> the</c><00:05:00.160><c> basis</c><00:05:00.479><c> is.</c><00:05:00.880><c> So</c>
+
+00:05:01.030 --> 00:05:01.040 align:start position:0%
+understand kind of what the basis is. So
+ 
+
+00:05:01.040 --> 00:05:03.270 align:start position:0%
+understand kind of what the basis is. So
+we<00:05:01.280><c> know</c><00:05:01.440><c> that</c><00:05:01.680><c> we</c><00:05:01.840><c> want</c><00:05:01.919><c> to</c><00:05:02.320><c> go</c><00:05:02.560><c> through</c><00:05:02.960><c> a</c>
+
+00:05:03.270 --> 00:05:03.280 align:start position:0%
+we know that we want to go through a
+ 
+
+00:05:03.280 --> 00:05:06.310 align:start position:0%
+we know that we want to go through a
+certain<00:05:03.520><c> amount</c><00:05:03.680><c> of</c><00:05:03.840><c> steps.</c>
+
+00:05:06.310 --> 00:05:06.320 align:start position:0%
+certain amount of steps.
+ 
+
+00:05:06.320 --> 00:05:08.950 align:start position:0%
+certain amount of steps.
+uh<00:05:06.720><c> specifically</c><00:05:07.919><c> the</c><00:05:08.240><c> kinds</c><00:05:08.479><c> of</c><00:05:08.639><c> things</c><00:05:08.800><c> that</c>
+
+00:05:08.950 --> 00:05:08.960 align:start position:0%
+uh specifically the kinds of things that
+ 
+
+00:05:08.960 --> 00:05:12.469 align:start position:0%
+uh specifically the kinds of things that
+that<00:05:09.360><c> we</c><00:05:09.520><c> do</c><00:05:09.759><c> at</c><00:05:10.000><c> Shopify</c><00:05:10.560><c> using</c><00:05:10.880><c> roast</c>
+
+00:05:12.469 --> 00:05:12.479 align:start position:0%
+that we do at Shopify using roast
+ 
+
+00:05:12.479 --> 00:05:14.950 align:start position:0%
+that we do at Shopify using roast
+uh<00:05:13.280><c> which</c><00:05:13.520><c> is</c><00:05:13.680><c> really</c><00:05:13.919><c> what</c><00:05:14.160><c> we</c><00:05:14.400><c> extracted</c>
+
+00:05:14.950 --> 00:05:14.960 align:start position:0%
+uh which is really what we extracted
+ 
+
+00:05:14.960 --> 00:05:17.990 align:start position:0%
+uh which is really what we extracted
+this<00:05:15.280><c> open</c><00:05:15.520><c> source</c><00:05:15.919><c> library</c><00:05:16.320><c> out</c><00:05:16.479><c> of</c><00:05:17.600><c> started</c>
+
+00:05:17.990 --> 00:05:18.000 align:start position:0%
+this open source library out of started
+ 
+
+00:05:18.000 --> 00:05:20.790 align:start position:0%
+this open source library out of started
+with<00:05:18.240><c> automated</c><00:05:18.800><c> testing</c><00:05:19.680><c> generation</c><00:05:20.400><c> and</c>
+
+00:05:20.790 --> 00:05:20.800 align:start position:0%
+with automated testing generation and
+ 
+
+00:05:20.800 --> 00:05:22.710 align:start position:0%
+with automated testing generation and
+test<00:05:21.199><c> optimization.</c>
+
+00:05:22.710 --> 00:05:22.720 align:start position:0%
+test optimization.
+ 
+
+00:05:22.720 --> 00:05:25.430 align:start position:0%
+test optimization.
+So<00:05:23.199><c> we</c><00:05:23.440><c> looked</c><00:05:23.680><c> at</c><00:05:23.919><c> our</c><00:05:24.400><c> over</c><00:05:24.720><c> half</c><00:05:24.960><c> a</c><00:05:25.120><c> million</c>
+
+00:05:25.430 --> 00:05:25.440 align:start position:0%
+So we looked at our over half a million
+ 
+
+00:05:25.440 --> 00:05:28.150 align:start position:0%
+So we looked at our over half a million
+tests<00:05:26.000><c> associated</c><00:05:26.560><c> with</c><00:05:26.800><c> our</c><00:05:26.960><c> main</c><00:05:27.280><c> monolith</c>
+
+00:05:28.150 --> 00:05:28.160 align:start position:0%
+tests associated with our main monolith
+ 
+
+00:05:28.160 --> 00:05:30.629 align:start position:0%
+tests associated with our main monolith
+and<00:05:28.560><c> said</c><00:05:29.440><c> we</c><00:05:29.680><c> would</c><00:05:29.840><c> really</c><00:05:30.080><c> like</c><00:05:30.240><c> to</c><00:05:30.400><c> address</c>
+
+00:05:30.629 --> 00:05:30.639 align:start position:0%
+and said we would really like to address
+ 
+
+00:05:30.639 --> 00:05:32.310 align:start position:0%
+and said we would really like to address
+some<00:05:30.800><c> of</c><00:05:30.880><c> the</c><00:05:31.039><c> coverage</c><00:05:31.360><c> gaps</c><00:05:31.840><c> in</c><00:05:32.160><c> this</c>
+
+00:05:32.310 --> 00:05:32.320 align:start position:0%
+some of the coverage gaps in this
+ 
+
+00:05:32.320 --> 00:05:35.029 align:start position:0%
+some of the coverage gaps in this
+codebase.<00:05:33.520><c> So</c><00:05:34.080><c> how</c><00:05:34.240><c> do</c><00:05:34.320><c> we</c><00:05:34.479><c> go</c><00:05:34.639><c> about</c><00:05:34.880><c> doing</c>
+
+00:05:35.029 --> 00:05:35.039 align:start position:0%
+codebase. So how do we go about doing
+ 
+
+00:05:35.039 --> 00:05:36.950 align:start position:0%
+codebase. So how do we go about doing
+that?<00:05:35.680><c> Of</c><00:05:35.840><c> course,</c><00:05:36.080><c> one</c><00:05:36.320><c> approach</c><00:05:36.639><c> would</c><00:05:36.800><c> be</c>
+
+00:05:36.950 --> 00:05:36.960 align:start position:0%
+that? Of course, one approach would be
+ 
+
+00:05:36.960 --> 00:05:39.350 align:start position:0%
+that? Of course, one approach would be
+to<00:05:37.120><c> simply</c><00:05:37.520><c> open</c><00:05:37.759><c> up</c><00:05:38.160><c> that</c><00:05:38.479><c> project</c><00:05:38.800><c> in</c><00:05:39.039><c> cloud</c>
+
+00:05:39.350 --> 00:05:39.360 align:start position:0%
+to simply open up that project in cloud
+ 
+
+00:05:39.360 --> 00:05:41.990 align:start position:0%
+to simply open up that project in cloud
+code<00:05:39.520><c> and</c><00:05:39.680><c> say,</c><00:05:39.840><c> "Hey,</c><00:05:40.880><c> I</c><00:05:41.039><c> want</c><00:05:41.199><c> to</c><00:05:41.280><c> address</c>
+
+00:05:41.990 --> 00:05:42.000 align:start position:0%
+code and say, "Hey, I want to address
+ 
+
+00:05:42.000 --> 00:05:44.550 align:start position:0%
+code and say, "Hey, I want to address
+coverage<00:05:42.400><c> gaps</c><00:05:42.720><c> in</c><00:05:42.960><c> this</c><00:05:43.120><c> place."</c><00:05:43.919><c> However,</c>
+
+00:05:44.550 --> 00:05:44.560 align:start position:0%
+coverage gaps in this place." However,
+ 
+
+00:05:44.560 --> 00:05:47.590 align:start position:0%
+coverage gaps in this place." However,
+in<00:05:44.880><c> practice,</c><00:05:46.080><c> it</c><00:05:46.400><c> really</c><00:05:46.800><c> it's</c><00:05:46.960><c> it's</c><00:05:47.360><c> really</c>
+
+00:05:47.590 --> 00:05:47.600 align:start position:0%
+in practice, it really it's it's really
+ 
+
+00:05:47.600 --> 00:05:51.189 align:start position:0%
+in practice, it really it's it's really
+helpful<00:05:48.160><c> to</c><00:05:49.520><c> break</c><00:05:49.840><c> down</c><00:05:50.080><c> that</c><00:05:50.320><c> problem</c><00:05:50.960><c> in</c>
+
+00:05:51.189 --> 00:05:51.199 align:start position:0%
+helpful to break down that problem in
+ 
+
+00:05:51.199 --> 00:05:52.390 align:start position:0%
+helpful to break down that problem in
+the<00:05:51.360><c> way</c><00:05:51.440><c> that</c><00:05:51.600><c> you</c><00:05:51.759><c> would</c><00:05:51.840><c> do</c><00:05:51.919><c> it</c><00:05:52.080><c> manually</c>
+
+00:05:52.390 --> 00:05:52.400 align:start position:0%
+the way that you would do it manually
+ 
+
+00:05:52.400 --> 00:05:55.029 align:start position:0%
+the way that you would do it manually
+and<00:05:52.639><c> say,</c><00:05:52.720><c> "Okay,</c><00:05:53.120><c> well,</c><00:05:53.360><c> what</c><00:05:53.600><c> would</c><00:05:53.759><c> I</c><00:05:53.919><c> do</c><00:05:54.720><c> if</c>
+
+00:05:55.029 --> 00:05:55.039 align:start position:0%
+and say, "Okay, well, what would I do if
+ 
+
+00:05:55.039 --> 00:05:57.830 align:start position:0%
+and say, "Okay, well, what would I do if
+I<00:05:55.199><c> was</c><00:05:55.440><c> going</c><00:05:55.600><c> to</c><00:05:56.800><c> work</c><00:05:57.039><c> on</c><00:05:57.199><c> test</c><00:05:57.440><c> coverage?"</c>
+
+00:05:57.830 --> 00:05:57.840 align:start position:0%
+I was going to work on test coverage?"
+ 
+
+00:05:57.840 --> 00:05:59.189 align:start position:0%
+I was going to work on test coverage?"
+Well,<00:05:58.080><c> first</c><00:05:58.160><c> of</c><00:05:58.320><c> all,</c><00:05:58.400><c> I</c><00:05:58.560><c> need</c><00:05:58.720><c> to</c><00:05:58.800><c> know</c><00:05:58.960><c> what</c>
+
+00:05:59.189 --> 00:05:59.199 align:start position:0%
+Well, first of all, I need to know what
+ 
+
+00:05:59.199 --> 00:06:01.590 align:start position:0%
+Well, first of all, I need to know what
+the<00:05:59.360><c> test</c><00:05:59.600><c> coverage</c><00:06:00.000><c> is.</c><00:06:00.880><c> If</c><00:06:01.120><c> we</c><00:06:01.280><c> know</c><00:06:01.360><c> that</c>
+
+00:06:01.590 --> 00:06:01.600 align:start position:0%
+the test coverage is. If we know that
+ 
+
+00:06:01.600 --> 00:06:03.909 align:start position:0%
+the test coverage is. If we know that
+every<00:06:01.840><c> time</c><00:06:02.080><c> we're</c><00:06:02.320><c> going</c><00:06:02.400><c> to</c><00:06:02.560><c> do</c><00:06:02.880><c> a</c><00:06:03.440><c> series</c><00:06:03.759><c> of</c>
+
+00:06:03.909 --> 00:06:03.919 align:start position:0%
+every time we're going to do a series of
+ 
+
+00:06:03.919 --> 00:06:05.749 align:start position:0%
+every time we're going to do a series of
+steps<00:06:04.560><c> that</c><00:06:04.800><c> calls</c><00:06:05.120><c> for</c><00:06:05.199><c> a</c><00:06:05.360><c> structured</c>
+
+00:06:05.749 --> 00:06:05.759 align:start position:0%
+steps that calls for a structured
+ 
+
+00:06:05.759 --> 00:06:08.070 align:start position:0%
+steps that calls for a structured
+workflow.<00:06:06.800><c> For</c><00:06:06.960><c> instance,</c><00:06:07.600><c> running</c><00:06:07.840><c> the</c>
+
+00:06:08.070 --> 00:06:08.080 align:start position:0%
+workflow. For instance, running the
+ 
+
+00:06:08.080 --> 00:06:09.909 align:start position:0%
+workflow. For instance, running the
+coverage<00:06:08.479><c> tool,</c><00:06:08.960><c> running</c><00:06:09.199><c> the</c><00:06:09.440><c> test,</c><00:06:09.759><c> you</c>
+
+00:06:09.909 --> 00:06:09.919 align:start position:0%
+coverage tool, running the test, you
+ 
+
+00:06:09.919 --> 00:06:12.150 align:start position:0%
+coverage tool, running the test, you
+know,<00:06:10.000><c> to</c><00:06:10.240><c> generate</c><00:06:10.560><c> the</c><00:06:10.720><c> report</c><00:06:11.520><c> of</c><00:06:11.759><c> what</c>
+
+00:06:12.150 --> 00:06:12.160 align:start position:0%
+know, to generate the report of what
+ 
+
+00:06:12.160 --> 00:06:14.950 align:start position:0%
+know, to generate the report of what
+needs<00:06:12.400><c> to</c><00:06:12.560><c> be</c><00:06:12.639><c> covered.</c><00:06:13.360><c> So,</c><00:06:14.319><c> taking</c><00:06:14.560><c> a</c><00:06:14.800><c> step</c>
+
+00:06:14.950 --> 00:06:14.960 align:start position:0%
+needs to be covered. So, taking a step
+ 
+
+00:06:14.960 --> 00:06:17.510 align:start position:0%
+needs to be covered. So, taking a step
+back<00:06:15.120><c> for</c><00:06:15.280><c> a</c><00:06:15.440><c> second,</c><00:06:16.880><c> we've</c><00:06:17.199><c> been</c><00:06:17.280><c> using</c>
+
+00:06:17.510 --> 00:06:17.520 align:start position:0%
+back for a second, we've been using
+ 
+
+00:06:17.520 --> 00:06:19.270 align:start position:0%
+back for a second, we've been using
+Cloud<00:06:17.840><c> Code</c><00:06:18.160><c> for</c><00:06:18.240><c> a</c><00:06:18.400><c> while.</c><00:06:18.720><c> We</c><00:06:18.960><c> were</c><00:06:19.120><c> one</c><00:06:19.199><c> of</c>
+
+00:06:19.270 --> 00:06:19.280 align:start position:0%
+Cloud Code for a while. We were one of
+ 
+
+00:06:19.280 --> 00:06:21.189 align:start position:0%
+Cloud Code for a while. We were one of
+the<00:06:19.520><c> early</c><00:06:19.759><c> shops</c><00:06:20.080><c> that</c><00:06:20.479><c> actually</c><00:06:20.800><c> adopted</c>
+
+00:06:21.189 --> 00:06:21.199 align:start position:0%
+the early shops that actually adopted
+ 
+
+00:06:21.199 --> 00:06:22.870 align:start position:0%
+the early shops that actually adopted
+it.<00:06:21.520><c> As</c><00:06:21.759><c> soon</c><00:06:21.840><c> as</c><00:06:22.000><c> it</c><00:06:22.160><c> launched,</c><00:06:22.560><c> there</c><00:06:22.720><c> was</c>
+
+00:06:22.870 --> 00:06:22.880 align:start position:0%
+it. As soon as it launched, there was
+ 
+
+00:06:22.880 --> 00:06:24.950 align:start position:0%
+it. As soon as it launched, there was
+interest<00:06:23.039><c> in</c><00:06:23.280><c> using</c><00:06:23.520><c> it.</c><00:06:24.160><c> And</c><00:06:24.319><c> as</c><00:06:24.639><c> soon</c><00:06:24.800><c> as</c>
+
+00:06:24.950 --> 00:06:24.960 align:start position:0%
+interest in using it. And as soon as
+ 
+
+00:06:24.960 --> 00:06:26.390 align:start position:0%
+interest in using it. And as soon as
+people<00:06:25.199><c> started</c><00:06:25.520><c> using</c><00:06:25.759><c> it,</c><00:06:26.000><c> we</c><00:06:26.160><c> started</c>
+
+00:06:26.390 --> 00:06:26.400 align:start position:0%
+people started using it, we started
+ 
+
+00:06:26.400 --> 00:06:28.150 align:start position:0%
+people started using it, we started
+seeing<00:06:26.639><c> a</c><00:06:26.800><c> lot</c><00:06:26.880><c> of</c><00:06:27.039><c> excitement</c><00:06:27.360><c> in</c><00:06:27.520><c> our</c><00:06:27.759><c> Slack,</c>
+
+00:06:28.150 --> 00:06:28.160 align:start position:0%
+seeing a lot of excitement in our Slack,
+ 
+
+00:06:28.160 --> 00:06:32.390 align:start position:0%
+seeing a lot of excitement in our Slack,
+right?<00:06:28.800><c> So,</c><00:06:29.039><c> I</c><00:06:29.600><c> copied</c><00:06:30.080><c> some</c><00:06:30.319><c> of</c><00:06:30.479><c> the</c><00:06:31.919><c> earliest</c>
+
+00:06:32.390 --> 00:06:32.400 align:start position:0%
+right? So, I copied some of the earliest
+ 
+
+00:06:32.400 --> 00:06:34.070 align:start position:0%
+right? So, I copied some of the earliest
+comments<00:06:32.720><c> I</c><00:06:32.960><c> could</c><00:06:33.039><c> find</c><00:06:33.199><c> there</c><00:06:33.440><c> from</c><00:06:33.680><c> March,</c>
+
+00:06:34.070 --> 00:06:34.080 align:start position:0%
+comments I could find there from March,
+ 
+
+00:06:34.080 --> 00:06:36.469 align:start position:0%
+comments I could find there from March,
+you<00:06:34.160><c> know,</c><00:06:34.319><c> from</c><00:06:34.479><c> from</c><00:06:34.800><c> some</c><00:06:35.039><c> of</c><00:06:35.120><c> our</c><00:06:35.360><c> folks.</c>
+
+00:06:36.469 --> 00:06:36.479 align:start position:0%
+you know, from from some of our folks.
+ 
+
+00:06:36.479 --> 00:06:41.029 align:start position:0%
+you know, from from some of our folks.
+And<00:06:37.600><c> I</c><00:06:38.800><c> pulled</c><00:06:39.120><c> this</c><00:06:39.360><c> graph</c><00:06:39.759><c> from</c><00:06:40.000><c> from</c><00:06:40.400><c> our</c><00:06:40.639><c> AI</c>
+
+00:06:41.029 --> 00:06:41.039 align:start position:0%
+And I pulled this graph from from our AI
+ 
+
+00:06:41.039 --> 00:06:43.830 align:start position:0%
+And I pulled this graph from from our AI
+proxy<00:06:41.520><c> that</c><00:06:41.759><c> Cloud</c><00:06:42.160><c> Code</c><00:06:42.400><c> runs</c><00:06:42.639><c> through.</c><00:06:43.600><c> And</c>
+
+00:06:43.830 --> 00:06:43.840 align:start position:0%
+proxy that Cloud Code runs through. And
+ 
+
+00:06:43.840 --> 00:06:46.070 align:start position:0%
+proxy that Cloud Code runs through. And
+I<00:06:44.080><c> think</c><00:06:44.160><c> it's</c><00:06:44.479><c> actually</c><00:06:44.639><c> a</c><00:06:44.880><c> pretty</c><00:06:45.440><c> a</c><00:06:45.680><c> fairly</c>
+
+00:06:46.070 --> 00:06:46.080 align:start position:0%
+I think it's actually a pretty a fairly
+ 
+
+00:06:46.080 --> 00:06:49.909 align:start position:0%
+I think it's actually a pretty a fairly
+impressive<00:06:46.639><c> amount</c><00:06:46.960><c> of</c><00:06:47.199><c> usage.</c><00:06:48.639><c> We</c><00:06:48.880><c> have</c><00:06:49.600><c> at</c>
+
+00:06:49.909 --> 00:06:49.919 align:start position:0%
+impressive amount of usage. We have at
+ 
+
+00:06:49.919 --> 00:06:52.230 align:start position:0%
+impressive amount of usage. We have at
+peak<00:06:50.240><c> now</c><00:06:50.560><c> about</c><00:06:50.880><c> 500</c><00:06:51.280><c> daily</c><00:06:51.600><c> active</c><00:06:51.919><c> users</c>
+
+00:06:52.230 --> 00:06:52.240 align:start position:0%
+peak now about 500 daily active users
+ 
+
+00:06:52.240 --> 00:06:55.270 align:start position:0%
+peak now about 500 daily active users
+and<00:06:52.400><c> that</c><00:06:52.639><c> number</c><00:06:52.720><c> is</c><00:06:52.960><c> growing</c><00:06:53.199><c> rapidly.</c><00:06:54.479><c> And</c>
+
+00:06:55.270 --> 00:06:55.280 align:start position:0%
+and that number is growing rapidly. And
+ 
+
+00:06:55.280 --> 00:06:58.230 align:start position:0%
+and that number is growing rapidly. And
+as<00:06:55.520><c> of</c><00:06:55.759><c> lately,</c><00:06:56.080><c> we</c><00:06:56.319><c> hit</c><00:06:56.800><c> 250,000</c><00:06:57.919><c> requests</c>
+
+00:06:58.230 --> 00:06:58.240 align:start position:0%
+as of lately, we hit 250,000 requests
+ 
+
+00:06:58.240 --> 00:07:00.390 align:start position:0%
+as of lately, we hit 250,000 requests
+per<00:06:58.560><c> second</c><00:06:58.880><c> at</c><00:06:59.039><c> at</c><00:06:59.280><c> peak,</c><00:06:59.680><c> which</c><00:06:59.840><c> is</c><00:06:59.919><c> is</c><00:07:00.240><c> an</c>
+
+00:07:00.390 --> 00:07:00.400 align:start position:0%
+per second at at peak, which is is an
+ 
+
+00:07:00.400 --> 00:07:03.670 align:start position:0%
+per second at at peak, which is is an
+impressive<00:07:00.800><c> amount,</c><00:07:01.199><c> I</c><00:07:01.440><c> believe.</c><00:07:02.560><c> Um,</c><00:07:03.199><c> and</c><00:07:03.440><c> in</c>
+
+00:07:03.670 --> 00:07:03.680 align:start position:0%
+impressive amount, I believe. Um, and in
+ 
+
+00:07:03.680 --> 00:07:05.670 align:start position:0%
+impressive amount, I believe. Um, and in
+fact,
+
+00:07:05.670 --> 00:07:05.680 align:start position:0%
+fact,
+ 
+
+00:07:05.680 --> 00:07:08.629 align:start position:0%
+fact,
+ROST<00:07:06.560><c> itself,</c><00:07:07.280><c> which</c><00:07:07.520><c> is</c><00:07:07.680><c> this</c><00:07:08.080><c> open</c><00:07:08.319><c> source</c>
+
+00:07:08.629 --> 00:07:08.639 align:start position:0%
+ROST itself, which is this open source
+ 
+
+00:07:08.639 --> 00:07:11.189 align:start position:0%
+ROST itself, which is this open source
+framework<00:07:09.039><c> that</c><00:07:09.199><c> I</c><00:07:09.360><c> was</c><00:07:09.520><c> telling</c><00:07:09.680><c> you</c><00:07:09.840><c> about,</c>
+
+00:07:11.189 --> 00:07:11.199 align:start position:0%
+framework that I was telling you about,
+ 
+
+00:07:11.199 --> 00:07:12.870 align:start position:0%
+framework that I was telling you about,
+is<00:07:11.440><c> called</c><00:07:11.680><c> ROS</c><00:07:12.000><c> because</c><00:07:12.240><c> it</c><00:07:12.400><c> helps</c><00:07:12.560><c> you</c><00:07:12.720><c> set</c>
+
+00:07:12.870 --> 00:07:12.880 align:start position:0%
+is called ROS because it helps you set
+ 
+
+00:07:12.880 --> 00:07:15.029 align:start position:0%
+is called ROS because it helps you set
+your<00:07:13.039><c> money</c><00:07:13.280><c> on</c><00:07:13.520><c> fire.</c><00:07:14.240><c> Yeah,</c><00:07:14.560><c> think</c><00:07:14.800><c> about</c>
+
+00:07:15.029 --> 00:07:15.039 align:start position:0%
+your money on fire. Yeah, think about
+ 
+
+00:07:15.039 --> 00:07:18.150 align:start position:0%
+your money on fire. Yeah, think about
+it.<00:07:15.919><c> So,</c><00:07:16.479><c> anyway,</c><00:07:17.120><c> what</c><00:07:17.360><c> does</c><00:07:17.440><c> it</c><00:07:17.680><c> look</c><00:07:17.840><c> like?</c>
+
+00:07:18.150 --> 00:07:18.160 align:start position:0%
+it. So, anyway, what does it look like?
+ 
+
+00:07:18.160 --> 00:07:20.629 align:start position:0%
+it. So, anyway, what does it look like?
+I<00:07:18.639><c> uh</c><00:07:18.880><c> I</c><00:07:19.120><c> let</c><00:07:19.280><c> this</c><00:07:19.520><c> video</c><00:07:19.840><c> kind</c><00:07:20.000><c> of</c><00:07:20.080><c> stay</c><00:07:20.319><c> here</c>
+
+00:07:20.629 --> 00:07:20.639 align:start position:0%
+I uh I let this video kind of stay here
+ 
+
+00:07:20.639 --> 00:07:23.110 align:start position:0%
+I uh I let this video kind of stay here
+at<00:07:21.199><c> uh</c><00:07:21.360><c> a</c><00:07:21.599><c> workflow</c><00:07:22.080><c> definition.</c><00:07:22.639><c> So</c><00:07:22.880><c> this</c><00:07:23.039><c> is</c>
+
+00:07:23.110 --> 00:07:23.120 align:start position:0%
+at uh a workflow definition. So this is
+ 
+
+00:07:23.120 --> 00:07:25.029 align:start position:0%
+at uh a workflow definition. So this is
+a<00:07:23.280><c> workflow</c><00:07:23.680><c> orchestration</c><00:07:24.400><c> tool.</c><00:07:24.800><c> There's</c>
+
+00:07:25.029 --> 00:07:25.039 align:start position:0%
+a workflow orchestration tool. There's
+ 
+
+00:07:25.039 --> 00:07:28.150 align:start position:0%
+a workflow orchestration tool. There's
+nothing<00:07:25.280><c> super</c><00:07:25.680><c> super</c><00:07:26.000><c> exotic</c><00:07:26.479><c> about</c><00:07:26.720><c> it.</c><00:07:27.680><c> Uh</c>
+
+00:07:28.150 --> 00:07:28.160 align:start position:0%
+nothing super super exotic about it. Uh
+ 
+
+00:07:28.160 --> 00:07:29.909 align:start position:0%
+nothing super super exotic about it. Uh
+probably<00:07:28.479><c> the</c><00:07:28.720><c> most</c><00:07:29.360><c> one</c><00:07:29.520><c> of</c><00:07:29.599><c> the</c><00:07:29.759><c> most</c>
+
+00:07:29.909 --> 00:07:29.919 align:start position:0%
+probably the most one of the most
+ 
+
+00:07:29.919 --> 00:07:31.430 align:start position:0%
+probably the most one of the most
+interesting<00:07:30.240><c> things</c><00:07:30.479><c> about</c><00:07:30.639><c> it</c><00:07:30.800><c> is</c><00:07:30.960><c> that</c><00:07:31.199><c> it's</c>
+
+00:07:31.430 --> 00:07:31.440 align:start position:0%
+interesting things about it is that it's
+ 
+
+00:07:31.440 --> 00:07:33.029 align:start position:0%
+interesting things about it is that it's
+implemented<00:07:31.840><c> in</c><00:07:32.080><c> Ruby,</c><00:07:32.479><c> which</c><00:07:32.639><c> is</c><00:07:32.720><c> a</c><00:07:32.880><c> bit</c><00:07:32.960><c> of</c>
+
+00:07:33.029 --> 00:07:33.039 align:start position:0%
+implemented in Ruby, which is a bit of
+ 
+
+00:07:33.039 --> 00:07:35.350 align:start position:0%
+implemented in Ruby, which is a bit of
+an<00:07:33.199><c> oddity</c><00:07:34.000><c> in</c><00:07:34.319><c> this</c><00:07:34.560><c> world</c><00:07:34.720><c> where</c><00:07:35.039><c> everyone</c>
+
+00:07:35.350 --> 00:07:35.360 align:start position:0%
+an oddity in this world where everyone
+ 
+
+00:07:35.360 --> 00:07:37.350 align:start position:0%
+an oddity in this world where everyone
+uses<00:07:35.599><c> py</c><00:07:36.160><c> python</c><00:07:36.560><c> and</c><00:07:36.720><c> typescript</c>
+
+00:07:37.350 --> 00:07:37.360 align:start position:0%
+uses py python and typescript
+ 
+
+00:07:37.360 --> 00:07:40.469 align:start position:0%
+uses py python and typescript
+unfortunately.<00:07:38.720><c> Uh</c><00:07:39.280><c> however,</c><00:07:40.080><c> you</c><00:07:40.319><c> don't</c>
+
+00:07:40.469 --> 00:07:40.479 align:start position:0%
+unfortunately. Uh however, you don't
+ 
+
+00:07:40.479 --> 00:07:42.550 align:start position:0%
+unfortunately. Uh however, you don't
+need<00:07:40.639><c> to</c><00:07:40.960><c> implement</c><00:07:41.440><c> anything</c><00:07:41.680><c> in</c><00:07:41.919><c> Ruby</c><00:07:42.240><c> to</c>
+
+00:07:42.550 --> 00:07:42.560 align:start position:0%
+need to implement anything in Ruby to
+ 
+
+00:07:42.560 --> 00:07:45.670 align:start position:0%
+need to implement anything in Ruby to
+use<00:07:43.360><c> uh</c><00:07:43.599><c> roast</c><00:07:44.160><c> for</c><00:07:44.479><c> your</c><00:07:44.720><c> own</c><00:07:45.039><c> things.</c><00:07:45.440><c> This</c>
+
+00:07:45.670 --> 00:07:45.680 align:start position:0%
+use uh roast for your own things. This
+ 
+
+00:07:45.680 --> 00:07:49.189 align:start position:0%
+use uh roast for your own things. This
+can<00:07:46.639><c> actually</c><00:07:47.039><c> help</c><00:07:47.280><c> you</c><00:07:47.680><c> interle</c>
+
+00:07:49.189 --> 00:07:49.199 align:start position:0%
+can actually help you interle
+ 
+
+00:07:49.199 --> 00:07:51.990 align:start position:0%
+can actually help you interle
+uh<00:07:49.360><c> prompt</c><00:07:50.160><c> oriented</c><00:07:50.560><c> kind</c><00:07:50.800><c> of</c><00:07:50.880><c> tasks</c><00:07:51.440><c> with</c>
+
+00:07:51.990 --> 00:07:52.000 align:start position:0%
+uh prompt oriented kind of tasks with
+ 
+
+00:07:52.000 --> 00:07:53.990 align:start position:0%
+uh prompt oriented kind of tasks with
+bash<00:07:52.400><c> scripts</c><00:07:52.800><c> or</c><00:07:53.199><c> you</c><00:07:53.360><c> know</c><00:07:53.599><c> whatever</c>
+
+00:07:53.990 --> 00:07:54.000 align:start position:0%
+bash scripts or you know whatever
+ 
+
+00:07:54.000 --> 00:07:57.589 align:start position:0%
+bash scripts or you know whatever
+whatever<00:07:54.400><c> you</c><00:07:54.639><c> want</c><00:07:54.800><c> to</c><00:07:55.120><c> invoke.</c><00:07:56.479><c> Um</c><00:07:57.360><c> so</c>
+
+00:07:57.589 --> 00:07:57.599 align:start position:0%
+whatever you want to invoke. Um so
+ 
+
+00:07:57.599 --> 00:07:59.589 align:start position:0%
+whatever you want to invoke. Um so
+anyway
+
+00:07:59.589 --> 00:07:59.599 align:start position:0%
+anyway
+ 
+
+00:07:59.599 --> 00:08:01.589 align:start position:0%
+anyway
+why<00:07:59.840><c> did</c><00:08:00.160><c> why</c><00:08:00.400><c> did</c><00:08:00.560><c> we</c><00:08:00.800><c> go</c><00:08:01.120><c> through</c><00:08:01.360><c> the</c>
+
+00:08:01.589 --> 00:08:01.599 align:start position:0%
+why did why did we go through the
+ 
+
+00:08:01.599 --> 00:08:03.430 align:start position:0%
+why did why did we go through the
+trouble<00:08:01.919><c> of</c><00:08:02.240><c> writing</c><00:08:02.560><c> roast</c><00:08:02.960><c> and</c><00:08:03.120><c> open</c>
+
+00:08:03.430 --> 00:08:03.440 align:start position:0%
+trouble of writing roast and open
+ 
+
+00:08:03.440 --> 00:08:05.909 align:start position:0%
+trouble of writing roast and open
+sourcing<00:08:03.840><c> it</c><00:08:04.000><c> on</c><00:08:04.240><c> my</c><00:08:04.400><c> team?</c><00:08:05.280><c> Well</c><00:08:05.520><c> the</c><00:08:05.759><c> thing</c>
+
+00:08:05.909 --> 00:08:05.919 align:start position:0%
+sourcing it on my team? Well the thing
+ 
+
+00:08:05.919 --> 00:08:10.550 align:start position:0%
+sourcing it on my team? Well the thing
+is<00:08:06.639><c> uh</c><00:08:06.800><c> our</c><00:08:07.199><c> illustrious</c><00:08:07.680><c> CEO</c><00:08:08.479><c> uh</c><00:08:08.639><c> Toby</c><00:08:09.280><c> Licki</c>
+
+00:08:10.550 --> 00:08:10.560 align:start position:0%
+is uh our illustrious CEO uh Toby Licki
+ 
+
+00:08:10.560 --> 00:08:12.469 align:start position:0%
+is uh our illustrious CEO uh Toby Licki
+has<00:08:10.879><c> instilled</c><00:08:11.520><c> throughout</c><00:08:11.840><c> the</c><00:08:12.000><c> years</c><00:08:12.240><c> a</c>
+
+00:08:12.469 --> 00:08:12.479 align:start position:0%
+has instilled throughout the years a
+ 
+
+00:08:12.479 --> 00:08:16.150 align:start position:0%
+has instilled throughout the years a
+culture<00:08:12.800><c> of</c><00:08:12.960><c> tinkering</c><00:08:13.919><c> in</c><00:08:14.240><c> the</c><00:08:14.400><c> company.</c><00:08:14.960><c> So</c>
+
+00:08:16.150 --> 00:08:16.160 align:start position:0%
+culture of tinkering in the company. So
+ 
+
+00:08:16.160 --> 00:08:19.110 align:start position:0%
+culture of tinkering in the company. So
+even<00:08:16.479><c> without</c><00:08:16.879><c> AI</c><00:08:17.680><c> uh</c><00:08:17.840><c> we</c><00:08:18.080><c> have</c><00:08:18.160><c> a</c><00:08:18.720><c> culture</c>
+
+00:08:19.110 --> 00:08:19.120 align:start position:0%
+even without AI uh we have a culture
+ 
+
+00:08:19.120 --> 00:08:21.029 align:start position:0%
+even without AI uh we have a culture
+where<00:08:19.520><c> people</c><00:08:19.840><c> are</c><00:08:20.080><c> constantly</c><00:08:20.639><c> working</c><00:08:20.800><c> on</c>
+
+00:08:21.029 --> 00:08:21.039 align:start position:0%
+where people are constantly working on
+ 
+
+00:08:21.039 --> 00:08:23.589 align:start position:0%
+where people are constantly working on
+homegrown<00:08:22.080><c> projects</c><00:08:22.639><c> little</c><00:08:22.879><c> skunk</c><00:08:23.199><c> works</c>
+
+00:08:23.589 --> 00:08:23.599 align:start position:0%
+homegrown projects little skunk works
+ 
+
+00:08:23.599 --> 00:08:25.749 align:start position:0%
+homegrown projects little skunk works
+little<00:08:23.840><c> research</c><00:08:24.400><c> uh</c><00:08:24.639><c> you</c><00:08:24.800><c> know</c><00:08:24.960><c> things</c>
+
+00:08:25.749 --> 00:08:25.759 align:start position:0%
+little research uh you know things
+ 
+
+00:08:25.759 --> 00:08:27.510 align:start position:0%
+little research uh you know things
+within<00:08:26.080><c> their</c><00:08:26.319><c> departments</c><00:08:26.800><c> and</c><00:08:26.960><c> this</c><00:08:27.120><c> is</c><00:08:27.280><c> not</c>
+
+00:08:27.510 --> 00:08:27.520 align:start position:0%
+within their departments and this is not
+ 
+
+00:08:27.520 --> 00:08:29.749 align:start position:0%
+within their departments and this is not
+only<00:08:27.759><c> limited</c><00:08:28.080><c> to</c><00:08:28.319><c> engineering</c><00:08:29.199><c> it's</c><00:08:29.440><c> across</c>
+
+00:08:29.749 --> 00:08:29.759 align:start position:0%
+only limited to engineering it's across
+ 
+
+00:08:29.759 --> 00:08:31.510 align:start position:0%
+only limited to engineering it's across
+the<00:08:30.000><c> board</c><00:08:30.319><c> you</c><00:08:30.479><c> know</c><00:08:30.639><c> I've</c><00:08:30.879><c> seen</c><00:08:31.039><c> people</c><00:08:31.280><c> in</c>
+
+00:08:31.510 --> 00:08:31.520 align:start position:0%
+the board you know I've seen people in
+ 
+
+00:08:31.520 --> 00:08:33.190 align:start position:0%
+the board you know I've seen people in
+sales<00:08:31.840><c> and</c><00:08:32.080><c> support</c><00:08:32.399><c> and</c><00:08:32.640><c> things</c><00:08:32.800><c> like</c><00:08:32.959><c> that</c>
+
+00:08:33.190 --> 00:08:33.200 align:start position:0%
+sales and support and things like that
+ 
+
+00:08:33.200 --> 00:08:35.750 align:start position:0%
+sales and support and things like that
+working<00:08:33.440><c> on</c><00:08:33.599><c> their</c><00:08:33.760><c> own</c><00:08:33.839><c> tooling</c><00:08:34.719><c> AI</c><00:08:35.200><c> exploded</c>
+
+00:08:35.750 --> 00:08:35.760 align:start position:0%
+working on their own tooling AI exploded
+ 
+
+00:08:35.760 --> 00:08:39.589 align:start position:0%
+working on their own tooling AI exploded
+that<00:08:36.959><c> so</c><00:08:37.440><c> you</c><00:08:37.599><c> know</c><00:08:37.839><c> as</c><00:08:38.000><c> soon</c><00:08:38.240><c> as</c><00:08:38.880><c> uh</c><00:08:39.279><c> you</c><00:08:39.440><c> know</c>
+
+00:08:39.589 --> 00:08:39.599 align:start position:0%
+that so you know as soon as uh you know
+ 
+
+00:08:39.599 --> 00:08:42.149 align:start position:0%
+that so you know as soon as uh you know
+vibe<00:08:40.000><c> coding</c><00:08:40.320><c> became</c><00:08:40.640><c> a</c><00:08:40.800><c> thing</c><00:08:41.200><c> curs</c><00:08:41.680><c> you</c><00:08:41.839><c> know</c>
+
+00:08:42.149 --> 00:08:42.159 align:start position:0%
+vibe coding became a thing curs you know
+ 
+
+00:08:42.159 --> 00:08:44.949 align:start position:0%
+vibe coding became a thing curs you know
+uh<00:08:42.640><c> different</c><00:08:42.959><c> kinds</c><00:08:43.120><c> of</c><00:08:43.279><c> tools</c><00:08:44.320><c> came</c><00:08:44.560><c> about</c>
+
+00:08:44.949 --> 00:08:44.959 align:start position:0%
+uh different kinds of tools came about
+ 
+
+00:08:44.959 --> 00:08:48.389 align:start position:0%
+uh different kinds of tools came about
+and<00:08:45.600><c> were</c><00:08:45.920><c> available</c><00:08:46.560><c> like</c><00:08:46.800><c> cloud</c><00:08:47.200><c> code</c><00:08:48.240><c> and</c>
+
+00:08:48.389 --> 00:08:48.399 align:start position:0%
+and were available like cloud code and
+ 
+
+00:08:48.399 --> 00:08:50.310 align:start position:0%
+and were available like cloud code and
+and<00:08:48.959><c> all</c><00:08:49.120><c> the</c><00:08:49.360><c> different</c><00:08:49.600><c> kinds</c><00:08:49.839><c> of</c><00:08:50.080><c> you</c><00:08:50.240><c> know</c>
+
+00:08:50.310 --> 00:08:50.320 align:start position:0%
+and all the different kinds of you know
+ 
+
+00:08:50.320 --> 00:08:51.829 align:start position:0%
+and all the different kinds of you know
+chat<00:08:50.640><c> completion.</c><00:08:51.200><c> All</c><00:08:51.360><c> of</c><00:08:51.360><c> a</c><00:08:51.519><c> sudden</c>
+
+00:08:51.829 --> 00:08:51.839 align:start position:0%
+chat completion. All of a sudden
+ 
+
+00:08:51.839 --> 00:08:54.470 align:start position:0%
+chat completion. All of a sudden
+everyone<00:08:52.240><c> was</c><00:08:52.560><c> coding</c><00:08:53.279><c> across</c><00:08:53.680><c> the</c><00:08:53.920><c> company</c>
+
+00:08:54.470 --> 00:08:54.480 align:start position:0%
+everyone was coding across the company
+ 
+
+00:08:54.480 --> 00:08:55.910 align:start position:0%
+everyone was coding across the company
+and<00:08:54.720><c> specifically</c><00:08:55.279><c> when</c><00:08:55.440><c> it</c><00:08:55.600><c> came</c><00:08:55.760><c> to</c>
+
+00:08:55.910 --> 00:08:55.920 align:start position:0%
+and specifically when it came to
+ 
+
+00:08:55.920 --> 00:08:57.829 align:start position:0%
+and specifically when it came to
+anything<00:08:56.240><c> that</c><00:08:56.640><c> looks</c><00:08:56.959><c> like</c><00:08:57.120><c> a</c><00:08:57.360><c> structured</c>
+
+00:08:57.829 --> 00:08:57.839 align:start position:0%
+anything that looks like a structured
+ 
+
+00:08:57.839 --> 00:08:59.910 align:start position:0%
+anything that looks like a structured
+workflow<00:08:58.560><c> or</c><00:08:58.959><c> essentially</c><00:08:59.279><c> a</c><00:08:59.440><c> script</c><00:08:59.680><c> that</c>
+
+00:08:59.910 --> 00:08:59.920 align:start position:0%
+workflow or essentially a script that
+ 
+
+00:08:59.920 --> 00:09:01.430 align:start position:0%
+workflow or essentially a script that
+puts<00:09:00.160><c> together</c><00:09:00.399><c> a</c><00:09:00.640><c> number</c><00:09:00.800><c> of</c><00:09:00.959><c> prompts</c><00:09:01.279><c> or</c>
+
+00:09:01.430 --> 00:09:01.440 align:start position:0%
+puts together a number of prompts or
+ 
+
+00:09:01.440 --> 00:09:03.829 align:start position:0%
+puts together a number of prompts or
+chains<00:09:01.760><c> them</c><00:09:01.920><c> together.</c><00:09:03.279><c> I</c><00:09:03.519><c> think</c><00:09:03.600><c> that</c>
+
+00:09:03.829 --> 00:09:03.839 align:start position:0%
+chains them together. I think that
+ 
+
+00:09:03.839 --> 00:09:05.110 align:start position:0%
+chains them together. I think that
+there's<00:09:04.080><c> probably</c><00:09:04.399><c> safe</c><00:09:04.640><c> to</c><00:09:04.800><c> say</c><00:09:04.959><c> that</c>
+
+00:09:05.110 --> 00:09:05.120 align:start position:0%
+there's probably safe to say that
+ 
+
+00:09:05.120 --> 00:09:06.710 align:start position:0%
+there's probably safe to say that
+there's<00:09:05.440><c> hundreds</c><00:09:05.920><c> of</c><00:09:06.080><c> different</c><00:09:06.320><c> ways</c><00:09:06.560><c> that</c>
+
+00:09:06.710 --> 00:09:06.720 align:start position:0%
+there's hundreds of different ways that
+ 
+
+00:09:06.720 --> 00:09:08.310 align:start position:0%
+there's hundreds of different ways that
+this<00:09:06.880><c> has</c><00:09:07.120><c> been</c><00:09:07.279><c> implemented</c><00:09:07.760><c> across</c><00:09:08.080><c> your</c>
+
+00:09:08.310 --> 00:09:08.320 align:start position:0%
+this has been implemented across your
+ 
+
+00:09:08.320 --> 00:09:09.990 align:start position:0%
+this has been implemented across your
+company.<00:09:08.560><c> And</c><00:09:08.720><c> if</c><00:09:09.120><c> I</c><00:09:09.360><c> see</c><00:09:09.519><c> some</c><00:09:09.680><c> of</c><00:09:09.839><c> you</c>
+
+00:09:09.990 --> 00:09:10.000 align:start position:0%
+company. And if I see some of you
+ 
+
+00:09:10.000 --> 00:09:12.470 align:start position:0%
+company. And if I see some of you
+nodding<00:09:10.560><c> like</c><00:09:10.800><c> you</c><00:09:11.279><c> if</c><00:09:11.600><c> you</c><00:09:11.839><c> work</c><00:09:12.080><c> at</c><00:09:12.240><c> big</c>
+
+00:09:12.470 --> 00:09:12.480 align:start position:0%
+nodding like you if you work at big
+ 
+
+00:09:12.480 --> 00:09:15.030 align:start position:0%
+nodding like you if you work at big
+companies<00:09:12.959><c> you</c><00:09:13.200><c> probably</c><00:09:14.160><c> have</c><00:09:14.399><c> seen</c><00:09:14.720><c> this</c>
+
+00:09:15.030 --> 00:09:15.040 align:start position:0%
+companies you probably have seen this
+ 
+
+00:09:15.040 --> 00:09:17.750 align:start position:0%
+companies you probably have seen this
+like<00:09:15.519><c> constant</c><00:09:16.000><c> reinventing</c><00:09:16.640><c> of</c><00:09:16.800><c> the</c><00:09:16.959><c> wheel.</c>
+
+00:09:17.750 --> 00:09:17.760 align:start position:0%
+like constant reinventing of the wheel.
+ 
+
+00:09:17.760 --> 00:09:20.550 align:start position:0%
+like constant reinventing of the wheel.
+You<00:09:17.920><c> know</c><00:09:18.160><c> some</c><00:09:18.399><c> people</c><00:09:18.640><c> are</c><00:09:18.959><c> using</c>
+
+00:09:20.550 --> 00:09:20.560 align:start position:0%
+You know some people are using
+ 
+
+00:09:20.560 --> 00:09:23.110 align:start position:0%
+You know some people are using
+um<00:09:21.040><c> you</c><00:09:21.200><c> know</c><00:09:21.440><c> one</c><00:09:21.680><c> frameworks</c><00:09:22.480><c> you</c><00:09:22.640><c> know</c><00:09:22.880><c> some</c>
+
+00:09:23.110 --> 00:09:23.120 align:start position:0%
+um you know one frameworks you know some
+ 
+
+00:09:23.120 --> 00:09:24.710 align:start position:0%
+um you know one frameworks you know some
+people<00:09:23.200><c> are</c><00:09:23.360><c> using</c><00:09:23.600><c> lang</c><00:09:24.000><c> chain</c><00:09:24.399><c> some</c><00:09:24.640><c> people</c>
+
+00:09:24.710 --> 00:09:24.720 align:start position:0%
+people are using lang chain some people
+ 
+
+00:09:24.720 --> 00:09:27.350 align:start position:0%
+people are using lang chain some people
+are<00:09:24.880><c> just</c><00:09:25.040><c> writing</c><00:09:25.279><c> their</c><00:09:25.519><c> own</c><00:09:25.680><c> scripts</c><00:09:26.880><c> etc</c>
+
+00:09:27.350 --> 00:09:27.360 align:start position:0%
+are just writing their own scripts etc
+ 
+
+00:09:27.360 --> 00:09:29.350 align:start position:0%
+are just writing their own scripts etc
+etc.
+
+00:09:29.350 --> 00:09:29.360 align:start position:0%
+etc.
+ 
+
+00:09:29.360 --> 00:09:31.750 align:start position:0%
+etc.
+That's<00:09:30.160><c> cool</c><00:09:30.399><c> and</c><00:09:30.640><c> all,</c><00:09:30.800><c> but</c><00:09:31.040><c> it's</c><00:09:31.360><c> better,</c>
+
+00:09:31.750 --> 00:09:31.760 align:start position:0%
+That's cool and all, but it's better,
+ 
+
+00:09:31.760 --> 00:09:33.430 align:start position:0%
+That's cool and all, but it's better,
+you<00:09:31.920><c> know,</c><00:09:32.080><c> if</c><00:09:32.240><c> you</c><00:09:32.399><c> start</c><00:09:32.800><c> identifying</c><00:09:33.200><c> the</c>
+
+00:09:33.430 --> 00:09:33.440 align:start position:0%
+you know, if you start identifying the
+ 
+
+00:09:33.440 --> 00:09:35.829 align:start position:0%
+you know, if you start identifying the
+common<00:09:33.680><c> needs</c><00:09:34.560><c> across</c><00:09:34.880><c> the</c><00:09:35.120><c> organization</c><00:09:35.600><c> and</c>
+
+00:09:35.829 --> 00:09:35.839 align:start position:0%
+common needs across the organization and
+ 
+
+00:09:35.839 --> 00:09:37.509 align:start position:0%
+common needs across the organization and
+you<00:09:36.000><c> you</c><00:09:36.320><c> put</c><00:09:36.480><c> something</c><00:09:36.720><c> together</c><00:09:37.040><c> to</c><00:09:37.200><c> to</c>
+
+00:09:37.509 --> 00:09:37.519 align:start position:0%
+you you put something together to to
+ 
+
+00:09:37.519 --> 00:09:39.350 align:start position:0%
+you you put something together to to
+really<00:09:37.760><c> help</c><00:09:37.920><c> them</c><00:09:38.160><c> out.</c><00:09:38.399><c> So</c><00:09:38.959><c> that's</c><00:09:39.120><c> where</c>
+
+00:09:39.350 --> 00:09:39.360 align:start position:0%
+really help them out. So that's where
+ 
+
+00:09:39.360 --> 00:09:41.910 align:start position:0%
+really help them out. So that's where
+ROS<00:09:39.760><c> came</c><00:09:39.920><c> from.</c><00:09:41.200><c> And</c><00:09:41.360><c> I</c><00:09:41.519><c> want</c><00:09:41.600><c> to</c><00:09:41.680><c> tell</c><00:09:41.760><c> you</c>
+
+00:09:41.910 --> 00:09:41.920 align:start position:0%
+ROS came from. And I want to tell you
+ 
+
+00:09:41.920 --> 00:09:43.430 align:start position:0%
+ROS came from. And I want to tell you
+about<00:09:42.080><c> the</c><00:09:42.320><c> relationship</c><00:09:42.720><c> with</c><00:09:42.959><c> cloud</c><00:09:43.200><c> code</c>
+
+00:09:43.430 --> 00:09:43.440 align:start position:0%
+about the relationship with cloud code
+ 
+
+00:09:43.440 --> 00:09:45.030 align:start position:0%
+about the relationship with cloud code
+and<00:09:43.600><c> roast</c><00:09:43.920><c> because</c><00:09:44.080><c> it's</c><00:09:44.240><c> a</c><00:09:44.320><c> birectional</c>
+
+00:09:45.030 --> 00:09:45.040 align:start position:0%
+and roast because it's a birectional
+ 
+
+00:09:45.040 --> 00:09:48.150 align:start position:0%
+and roast because it's a birectional
+thing<00:09:45.279><c> which</c><00:09:45.519><c> is</c><00:09:45.760><c> really</c><00:09:46.000><c> really</c><00:09:46.320><c> cool.</c><00:09:47.680><c> So</c>
+
+00:09:48.150 --> 00:09:48.160 align:start position:0%
+thing which is really really cool. So
+ 
+
+00:09:48.160 --> 00:09:50.150 align:start position:0%
+thing which is really really cool. So
+like<00:09:48.320><c> I</c><00:09:48.560><c> said</c><00:09:48.720><c> earlier,</c><00:09:49.279><c> you</c><00:09:49.519><c> could</c><00:09:49.760><c> try</c><00:09:49.920><c> to</c>
+
+00:09:50.150 --> 00:09:50.160 align:start position:0%
+like I said earlier, you could try to
+ 
+
+00:09:50.160 --> 00:09:54.230 align:start position:0%
+like I said earlier, you could try to
+get<00:09:50.640><c> cloud</c><00:09:51.040><c> code</c><00:09:51.279><c> to</c><00:09:51.519><c> execute</c><00:09:52.320><c> a</c><00:09:52.640><c> workflow</c>
+
+00:09:54.230 --> 00:09:54.240 align:start position:0%
+get cloud code to execute a workflow
+ 
+
+00:09:54.240 --> 00:09:56.150 align:start position:0%
+get cloud code to execute a workflow
+uh<00:09:54.560><c> a</c><00:09:54.720><c> predefined</c><00:09:55.279><c> workflow.</c><00:09:55.760><c> You</c><00:09:55.839><c> could</c><00:09:56.000><c> set</c>
+
+00:09:56.150 --> 00:09:56.160 align:start position:0%
+uh a predefined workflow. You could set
+ 
+
+00:09:56.160 --> 00:09:57.829 align:start position:0%
+uh a predefined workflow. You could set
+up<00:09:56.399><c> commands.</c><00:09:56.959><c> You</c><00:09:57.120><c> could</c><00:09:57.200><c> set</c><00:09:57.360><c> up</c><00:09:57.440><c> a</c><00:09:57.600><c> bunch</c><00:09:57.680><c> of</c>
+
+00:09:57.829 --> 00:09:57.839 align:start position:0%
+up commands. You could set up a bunch of
+ 
+
+00:09:57.839 --> 00:10:00.710 align:start position:0%
+up commands. You could set up a bunch of
+CloudMD<00:09:58.480><c> files.</c><00:09:59.760><c> All</c><00:10:00.000><c> that's</c><00:10:00.240><c> well</c><00:10:00.399><c> and</c><00:10:00.560><c> good,</c>
+
+00:10:00.710 --> 00:10:00.720 align:start position:0%
+CloudMD files. All that's well and good,
+ 
+
+00:10:00.720 --> 00:10:02.310 align:start position:0%
+CloudMD files. All that's well and good,
+and<00:10:00.880><c> I'm</c><00:10:01.120><c> not</c><00:10:01.279><c> telling</c><00:10:01.519><c> you,</c><00:10:01.760><c> I'm</c><00:10:01.920><c> not</c><00:10:02.080><c> here</c><00:10:02.160><c> to</c>
+
+00:10:02.310 --> 00:10:02.320 align:start position:0%
+and I'm not telling you, I'm not here to
+ 
+
+00:10:02.320 --> 00:10:04.389 align:start position:0%
+and I'm not telling you, I'm not here to
+tell<00:10:02.399><c> you,</c><00:10:02.640><c> hey,</c><00:10:02.880><c> don't</c><00:10:03.200><c> try</c><00:10:03.360><c> to</c><00:10:03.519><c> do</c><00:10:03.680><c> that.</c>
+
+00:10:04.389 --> 00:10:04.399 align:start position:0%
+tell you, hey, don't try to do that.
+ 
+
+00:10:04.399 --> 00:10:06.389 align:start position:0%
+tell you, hey, don't try to do that.
+It's<00:10:04.640><c> just</c><00:10:04.800><c> that</c><00:10:05.440><c> no</c><00:10:05.600><c> matter</c><00:10:05.839><c> how</c><00:10:06.000><c> good</c><00:10:06.160><c> the</c>
+
+00:10:06.389 --> 00:10:06.399 align:start position:0%
+It's just that no matter how good the
+ 
+
+00:10:06.399 --> 00:10:08.230 align:start position:0%
+It's just that no matter how good the
+state-of-the-art<00:10:06.959><c> models</c><00:10:07.360><c> get</c><00:10:07.519><c> at</c><00:10:07.920><c> following</c>
+
+00:10:08.230 --> 00:10:08.240 align:start position:0%
+state-of-the-art models get at following
+ 
+
+00:10:08.240 --> 00:10:09.990 align:start position:0%
+state-of-the-art models get at following
+instructions,<00:10:08.959><c> they're</c><00:10:09.200><c> still</c><00:10:09.440><c> inherently</c>
+
+00:10:09.990 --> 00:10:10.000 align:start position:0%
+instructions, they're still inherently
+ 
+
+00:10:10.000 --> 00:10:11.829 align:start position:0%
+instructions, they're still inherently
+non-deterministic.
+
+00:10:11.829 --> 00:10:11.839 align:start position:0%
+non-deterministic.
+ 
+
+00:10:11.839 --> 00:10:13.910 align:start position:0%
+non-deterministic.
+And<00:10:12.320><c> you</c><00:10:12.560><c> have</c><00:10:12.720><c> something</c><00:10:12.959><c> else</c><00:10:13.279><c> which</c><00:10:13.519><c> is</c><00:10:13.680><c> the</c>
+
+00:10:13.910 --> 00:10:13.920 align:start position:0%
+And you have something else which is the
+ 
+
+00:10:13.920 --> 00:10:16.790 align:start position:0%
+And you have something else which is the
+accumulation<00:10:14.560><c> of</c><00:10:14.880><c> entropy.</c>
+
+00:10:16.790 --> 00:10:16.800 align:start position:0%
+accumulation of entropy.
+ 
+
+00:10:16.800 --> 00:10:18.790 align:start position:0%
+accumulation of entropy.
+Uh<00:10:17.120><c> and</c><00:10:17.279><c> what</c><00:10:17.440><c> I</c><00:10:17.600><c> mean</c><00:10:17.760><c> by</c><00:10:17.920><c> that</c><00:10:18.160><c> is</c><00:10:18.399><c> that</c><00:10:18.560><c> at</c>
+
+00:10:18.790 --> 00:10:18.800 align:start position:0%
+Uh and what I mean by that is that at
+ 
+
+00:10:18.800 --> 00:10:20.790 align:start position:0%
+Uh and what I mean by that is that at
+every<00:10:19.040><c> step</c><00:10:19.200><c> of</c><00:10:19.440><c> a</c><00:10:19.600><c> given</c><00:10:19.839><c> workflow</c><00:10:20.320><c> that</c><00:10:20.560><c> you</c>
+
+00:10:20.790 --> 00:10:20.800 align:start position:0%
+every step of a given workflow that you
+ 
+
+00:10:20.800 --> 00:10:22.790 align:start position:0%
+every step of a given workflow that you
+just<00:10:20.959><c> give</c><00:10:21.120><c> an</c><00:10:21.360><c> agent</c><00:10:21.680><c> to</c><00:10:21.839><c> to</c><00:10:22.240><c> work</c><00:10:22.399><c> on</c>
+
+00:10:22.790 --> 00:10:22.800 align:start position:0%
+just give an agent to to work on
+ 
+
+00:10:22.800 --> 00:10:24.470 align:start position:0%
+just give an agent to to work on
+independently,
+
+00:10:24.470 --> 00:10:24.480 align:start position:0%
+independently,
+ 
+
+00:10:24.480 --> 00:10:28.550 align:start position:0%
+independently,
+errors<00:10:24.959><c> and</c><00:10:25.839><c> uh</c><00:10:26.399><c> you</c><00:10:26.560><c> know</c><00:10:26.720><c> misdirection</c><00:10:27.839><c> and</c>
+
+00:10:28.550 --> 00:10:28.560 align:start position:0%
+errors and uh you know misdirection and
+ 
+
+00:10:28.560 --> 00:10:31.030 align:start position:0%
+errors and uh you know misdirection and
+uh<00:10:28.800><c> lack</c><00:10:29.040><c> of</c><00:10:29.440><c> you</c><00:10:29.600><c> know</c><00:10:30.399><c> problems</c><00:10:30.800><c> with</c>
+
+00:10:31.030 --> 00:10:31.040 align:start position:0%
+uh lack of you know problems with
+ 
+
+00:10:31.040 --> 00:10:34.790 align:start position:0%
+uh lack of you know problems with
+judgment<00:10:31.920><c> mistakes</c><00:10:32.800><c> add</c><00:10:33.040><c> up</c><00:10:34.000><c> right</c><00:10:34.240><c> I'm</c><00:10:34.560><c> sure</c>
+
+00:10:34.790 --> 00:10:34.800 align:start position:0%
+judgment mistakes add up right I'm sure
+ 
+
+00:10:34.800 --> 00:10:36.310 align:start position:0%
+judgment mistakes add up right I'm sure
+if<00:10:35.040><c> you've</c><00:10:35.200><c> done</c><00:10:35.360><c> any</c><00:10:35.600><c> amount</c><00:10:35.839><c> of</c><00:10:36.000><c> prompt</c>
+
+00:10:36.310 --> 00:10:36.320 align:start position:0%
+if you've done any amount of prompt
+ 
+
+00:10:36.320 --> 00:10:38.389 align:start position:0%
+if you've done any amount of prompt
+chaining<00:10:36.640><c> you've</c><00:10:36.880><c> seen</c><00:10:37.120><c> this</c><00:10:37.680><c> like</c><00:10:38.000><c> basically</c>
+
+00:10:38.389 --> 00:10:38.399 align:start position:0%
+chaining you've seen this like basically
+ 
+
+00:10:38.399 --> 00:10:40.470 align:start position:0%
+chaining you've seen this like basically
+something<00:10:38.720><c> goes</c><00:10:39.040><c> slightly</c><00:10:39.440><c> wrong</c><00:10:40.079><c> that</c><00:10:40.320><c> makes</c>
+
+00:10:40.470 --> 00:10:40.480 align:start position:0%
+something goes slightly wrong that makes
+ 
+
+00:10:40.480 --> 00:10:43.269 align:start position:0%
+something goes slightly wrong that makes
+the<00:10:40.720><c> next</c><00:10:40.880><c> step</c><00:10:41.440><c> work</c><00:10:41.839><c> a</c><00:10:42.079><c> little</c><00:10:42.240><c> bit</c><00:10:42.399><c> worse</c><00:10:42.959><c> or</c>
+
+00:10:43.269 --> 00:10:43.279 align:start position:0%
+the next step work a little bit worse or
+ 
+
+00:10:43.279 --> 00:10:44.870 align:start position:0%
+the next step work a little bit worse or
+the<00:10:43.440><c> model</c><00:10:43.760><c> has</c><00:10:43.920><c> to</c><00:10:44.079><c> do</c><00:10:44.160><c> more</c><00:10:44.399><c> work</c><00:10:44.560><c> to</c>
+
+00:10:44.870 --> 00:10:44.880 align:start position:0%
+the model has to do more work to
+ 
+
+00:10:44.880 --> 00:10:47.910 align:start position:0%
+the model has to do more work to
+recover.<00:10:46.079><c> uh</c><00:10:46.240><c> it's</c><00:10:46.480><c> not</c><00:10:46.640><c> ideal.</c><00:10:47.440><c> What</c><00:10:47.680><c> we're</c>
+
+00:10:47.910 --> 00:10:47.920 align:start position:0%
+recover. uh it's not ideal. What we're
+ 
+
+00:10:47.920 --> 00:10:49.829 align:start position:0%
+recover. uh it's not ideal. What we're
+finding<00:10:48.320><c> is</c><00:10:48.640><c> that</c><00:10:48.959><c> interle</c>
+
+00:10:49.829 --> 00:10:49.839 align:start position:0%
+finding is that interle
+ 
+
+00:10:49.839 --> 00:10:51.590 align:start position:0%
+finding is that interle
+non-deterministic
+
+00:10:51.590 --> 00:10:51.600 align:start position:0%
+non-deterministic
+ 
+
+00:10:51.600 --> 00:10:55.430 align:start position:0%
+non-deterministic
+kinds<00:10:51.920><c> of</c><00:10:52.160><c> structured</c><00:10:52.720><c> workflow</c><00:10:53.200><c> with</c><00:10:54.240><c> uh</c>
+
+00:10:55.430 --> 00:10:55.440 align:start position:0%
+kinds of structured workflow with uh
+ 
+
+00:10:55.440 --> 00:10:57.750 align:start position:0%
+kinds of structured workflow with uh
+sorry<00:10:55.839><c> nondeterministic</c><00:10:56.720><c> agentic</c><00:10:57.279><c> workflows</c>
+
+00:10:57.750 --> 00:10:57.760 align:start position:0%
+sorry nondeterministic agentic workflows
+ 
+
+00:10:57.760 --> 00:11:00.870 align:start position:0%
+sorry nondeterministic agentic workflows
+with<00:10:58.880><c> uh</c><00:10:59.200><c> deterministic</c><00:11:00.000><c> kind</c><00:11:00.240><c> of</c><00:11:00.399><c> structured</c>
+
+00:11:00.870 --> 00:11:00.880 align:start position:0%
+with uh deterministic kind of structured
+ 
+
+00:11:00.880 --> 00:11:02.949 align:start position:0%
+with uh deterministic kind of structured
+workflows<00:11:01.360><c> and</c><00:11:01.519><c> scripts</c><00:11:02.079><c> is</c><00:11:02.399><c> actually</c><00:11:02.720><c> the</c>
+
+00:11:02.949 --> 00:11:02.959 align:start position:0%
+workflows and scripts is actually the
+ 
+
+00:11:02.959 --> 00:11:04.790 align:start position:0%
+workflows and scripts is actually the
+perfect<00:11:03.279><c> combination.</c><00:11:04.079><c> So</c><00:11:04.240><c> what</c><00:11:04.480><c> I</c><00:11:04.560><c> mean</c><00:11:04.720><c> by</c>
+
+00:11:04.790 --> 00:11:04.800 align:start position:0%
+perfect combination. So what I mean by
+ 
+
+00:11:04.800 --> 00:11:06.630 align:start position:0%
+perfect combination. So what I mean by
+that<00:11:04.959><c> is</c><00:11:05.120><c> that</c><00:11:05.279><c> you</c><00:11:05.440><c> take</c><00:11:05.600><c> a</c><00:11:05.760><c> workflow,</c><00:11:06.240><c> a</c><00:11:06.399><c> big</c>
+
+00:11:06.630 --> 00:11:06.640 align:start position:0%
+that is that you take a workflow, a big
+ 
+
+00:11:06.640 --> 00:11:09.509 align:start position:0%
+that is that you take a workflow, a big
+workflow<00:11:07.519><c> like</c><00:11:07.839><c> let's</c><00:11:08.079><c> say</c><00:11:08.399><c> optimizing</c><00:11:09.279><c> a</c>
+
+00:11:09.509 --> 00:11:09.519 align:start position:0%
+workflow like let's say optimizing a
+ 
+
+00:11:09.519 --> 00:11:11.670 align:start position:0%
+workflow like let's say optimizing a
+test<00:11:09.760><c> suite</c><00:11:10.480><c> and</c><00:11:10.720><c> you</c><00:11:10.959><c> break</c><00:11:11.120><c> it</c><00:11:11.279><c> down</c><00:11:11.440><c> into</c>
+
+00:11:11.670 --> 00:11:11.680 align:start position:0%
+test suite and you break it down into
+ 
+
+00:11:11.680 --> 00:11:14.310 align:start position:0%
+test suite and you break it down into
+component<00:11:12.160><c> parts</c><00:11:13.120><c> and</c><00:11:13.360><c> you</c><00:11:13.600><c> minimize</c><00:11:14.079><c> the</c>
+
+00:11:14.310 --> 00:11:14.320 align:start position:0%
+component parts and you minimize the
+ 
+
+00:11:14.320 --> 00:11:15.829 align:start position:0%
+component parts and you minimize the
+amount<00:11:14.560><c> of</c><00:11:14.640><c> instructions</c><00:11:15.120><c> that</c><00:11:15.440><c> you</c><00:11:15.600><c> have</c><00:11:15.680><c> to</c>
+
+00:11:15.829 --> 00:11:15.839 align:start position:0%
+amount of instructions that you have to
+ 
+
+00:11:15.839 --> 00:11:18.150 align:start position:0%
+amount of instructions that you have to
+give<00:11:16.000><c> the</c><00:11:16.160><c> agent</c><00:11:16.560><c> to</c><00:11:16.880><c> work</c><00:11:17.040><c> on</c><00:11:17.279><c> at</c><00:11:17.600><c> any</c><00:11:17.839><c> given</c>
+
+00:11:18.150 --> 00:11:18.160 align:start position:0%
+give the agent to work on at any given
+ 
+
+00:11:18.160 --> 00:11:21.269 align:start position:0%
+give the agent to work on at any given
+step.
+
+00:11:21.269 --> 00:11:21.279 align:start position:0%
+ 
+ 
+
+00:11:21.279 --> 00:11:25.350 align:start position:0%
+ 
+That<00:11:21.600><c> looks</c><00:11:21.839><c> like</c><00:11:22.959><c> giving</c><00:11:24.000><c> claude</c><00:11:24.480><c> code</c><00:11:24.959><c> roast</c>
+
+00:11:25.350 --> 00:11:25.360 align:start position:0%
+That looks like giving claude code roast
+ 
+
+00:11:25.360 --> 00:11:26.870 align:start position:0%
+That looks like giving claude code roast
+workflows
+
+00:11:26.870 --> 00:11:26.880 align:start position:0%
+workflows
+ 
+
+00:11:26.880 --> 00:11:29.190 align:start position:0%
+workflows
+um<00:11:27.440><c> on</c><00:11:27.680><c> the</c><00:11:28.000><c> on</c><00:11:28.160><c> the</c><00:11:28.320><c> one</c><00:11:28.480><c> side.</c><00:11:28.800><c> So</c><00:11:28.959><c> on</c><00:11:29.120><c> the</c>
+
+00:11:29.190 --> 00:11:29.200 align:start position:0%
+um on the on the one side. So on the
+ 
+
+00:11:29.200 --> 00:11:31.430 align:start position:0%
+um on the on the one side. So on the
+left<00:11:29.360><c> side</c><00:11:29.519><c> of</c><00:11:29.600><c> the</c><00:11:29.760><c> slide</c><00:11:30.000><c> here,</c><00:11:31.040><c> what</c><00:11:31.279><c> I'm</c>
+
+00:11:31.430 --> 00:11:31.440 align:start position:0%
+left side of the slide here, what I'm
+ 
+
+00:11:31.440 --> 00:11:32.949 align:start position:0%
+left side of the slide here, what I'm
+describing<00:11:31.760><c> is</c><00:11:32.000><c> like</c><00:11:32.240><c> basically</c><00:11:32.560><c> you</c><00:11:32.720><c> tell</c>
+
+00:11:32.949 --> 00:11:32.959 align:start position:0%
+describing is like basically you tell
+ 
+
+00:11:32.959 --> 00:11:35.190 align:start position:0%
+describing is like basically you tell
+claude,<00:11:33.600><c> hey,</c><00:11:34.320><c> I</c><00:11:34.560><c> want</c><00:11:34.640><c> to</c><00:11:34.800><c> work</c><00:11:34.959><c> on</c>
+
+00:11:35.190 --> 00:11:35.200 align:start position:0%
+claude, hey, I want to work on
+ 
+
+00:11:35.200 --> 00:11:37.670 align:start position:0%
+claude, hey, I want to work on
+optimizing<00:11:36.079><c> uh</c><00:11:36.240><c> my</c><00:11:36.480><c> tests,</c><00:11:37.040><c> but</c><00:11:37.279><c> I</c><00:11:37.440><c> have</c><00:11:37.519><c> a</c>
+
+00:11:37.670 --> 00:11:37.680 align:start position:0%
+optimizing uh my tests, but I have a
+ 
+
+00:11:37.680 --> 00:11:40.550 align:start position:0%
+optimizing uh my tests, but I have a
+workflow<00:11:38.240><c> tool</c><00:11:38.720><c> that</c><00:11:39.360><c> handles</c><00:11:39.760><c> the</c><00:11:40.000><c> grading.</c>
+
+00:11:40.550 --> 00:11:40.560 align:start position:0%
+workflow tool that handles the grading.
+ 
+
+00:11:40.560 --> 00:11:43.509 align:start position:0%
+workflow tool that handles the grading.
+So<00:11:40.720><c> go</c><00:11:40.800><c> ahead</c><00:11:41.040><c> and</c><00:11:41.200><c> call</c><00:11:41.440><c> roast</c><00:11:42.480><c> test</c><00:11:42.800><c> grade</c>
+
+00:11:43.509 --> 00:11:43.519 align:start position:0%
+So go ahead and call roast test grade
+ 
+
+00:11:43.519 --> 00:11:45.990 align:start position:0%
+So go ahead and call roast test grade
+with<00:11:43.839><c> this</c><00:11:44.079><c> file</c><00:11:44.320><c> or</c><00:11:44.640><c> this</c><00:11:44.880><c> directory</c><00:11:45.760><c> and</c>
+
+00:11:45.990 --> 00:11:46.000 align:start position:0%
+with this file or this directory and
+ 
+
+00:11:46.000 --> 00:11:47.829 align:start position:0%
+with this file or this directory and
+then<00:11:46.240><c> take</c><00:11:46.480><c> its</c><00:11:46.720><c> recommendations</c><00:11:47.360><c> and</c><00:11:47.680><c> work</c>
+
+00:11:47.829 --> 00:11:47.839 align:start position:0%
+then take its recommendations and work
+ 
+
+00:11:47.839 --> 00:11:50.150 align:start position:0%
+then take its recommendations and work
+on<00:11:48.000><c> them.</c><00:11:48.560><c> So</c><00:11:48.720><c> that's</c><00:11:49.040><c> one</c><00:11:49.360><c> way</c><00:11:49.519><c> of</c><00:11:49.839><c> using</c>
+
+00:11:50.150 --> 00:11:50.160 align:start position:0%
+on them. So that's one way of using
+ 
+
+00:11:50.160 --> 00:11:54.550 align:start position:0%
+on them. So that's one way of using
+roast<00:11:50.640><c> as</c><00:11:50.959><c> a</c><00:11:51.600><c> tool</c><00:11:52.399><c> for</c><00:11:52.959><c> cloud</c><00:11:53.360><c> code.</c><00:11:54.079><c> On</c><00:11:54.399><c> the</c>
+
+00:11:54.550 --> 00:11:54.560 align:start position:0%
+roast as a tool for cloud code. On the
+ 
+
+00:11:54.560 --> 00:11:58.150 align:start position:0%
+roast as a tool for cloud code. On the
+other<00:11:54.880><c> side,</c><00:11:55.839><c> ROSE</c><00:11:56.560><c> includes</c><00:11:57.040><c> a</c><00:11:57.279><c> coding</c><00:11:57.600><c> agent</c>
+
+00:11:58.150 --> 00:11:58.160 align:start position:0%
+other side, ROSE includes a coding agent
+ 
+
+00:11:58.160 --> 00:12:00.790 align:start position:0%
+other side, ROSE includes a coding agent
+tool<00:11:59.040><c> that</c><00:11:59.360><c> you</c><00:11:59.519><c> can</c><00:11:59.680><c> add</c><00:11:59.839><c> to</c><00:12:00.079><c> your</c><00:12:00.240><c> workflows</c>
+
+00:12:00.790 --> 00:12:00.800 align:start position:0%
+tool that you can add to your workflows
+ 
+
+00:12:00.800 --> 00:12:02.630 align:start position:0%
+tool that you can add to your workflows
+in<00:12:01.040><c> as</c><00:12:01.279><c> part</c><00:12:01.440><c> of</c><00:12:01.519><c> its</c><00:12:01.760><c> configuration</c><00:12:02.320><c> which</c>
+
+00:12:02.630 --> 00:12:02.640 align:start position:0%
+in as part of its configuration which
+ 
+
+00:12:02.640 --> 00:12:06.069 align:start position:0%
+in as part of its configuration which
+wraps<00:12:03.040><c> claude</c><00:12:03.440><c> code.</c><00:12:04.480><c> So</c><00:12:04.800><c> you</c><00:12:05.040><c> could</c><00:12:05.680><c> kick</c><00:12:05.920><c> off</c>
+
+00:12:06.069 --> 00:12:06.079 align:start position:0%
+wraps claude code. So you could kick off
+ 
+
+00:12:06.079 --> 00:12:08.150 align:start position:0%
+wraps claude code. So you could kick off
+a<00:12:06.320><c> workflow</c><00:12:06.720><c> in</c><00:12:06.880><c> an</c><00:12:07.120><c> automated</c><00:12:07.519><c> fashion</c><00:12:07.839><c> that</c>
+
+00:12:08.150 --> 00:12:08.160 align:start position:0%
+a workflow in an automated fashion that
+ 
+
+00:12:08.160 --> 00:12:11.829 align:start position:0%
+a workflow in an automated fashion that
+let's<00:12:08.320><c> say</c><00:12:08.639><c> grades</c><00:12:08.959><c> a</c><00:12:09.200><c> test</c><00:12:10.560><c> uh</c><00:12:10.800><c> and</c><00:12:11.040><c> as</c><00:12:11.600><c> part</c>
+
+00:12:11.829 --> 00:12:11.839 align:start position:0%
+let's say grades a test uh and as part
+ 
+
+00:12:11.839 --> 00:12:14.629 align:start position:0%
+let's say grades a test uh and as part
+of<00:12:11.920><c> the</c><00:12:12.160><c> steps</c><00:12:12.480><c> in</c><00:12:12.800><c> that</c><00:12:13.200><c> workflow</c><00:12:13.760><c> you</c><00:12:14.000><c> can</c>
+
+00:12:14.629 --> 00:12:14.639 align:start position:0%
+of the steps in that workflow you can
+ 
+
+00:12:14.639 --> 00:12:18.230 align:start position:0%
+of the steps in that workflow you can
+kick<00:12:14.880><c> off</c><00:12:15.200><c> cloud</c><00:12:15.519><c> code</c><00:12:15.760><c> in</c><00:12:16.000><c> SDK</c><00:12:16.560><c> mode</c><00:12:17.519><c> and</c>
+
+00:12:18.230 --> 00:12:18.240 align:start position:0%
+kick off cloud code in SDK mode and
+ 
+
+00:12:18.240 --> 00:12:20.150 align:start position:0%
+kick off cloud code in SDK mode and
+provide<00:12:19.120><c> something</c><00:12:19.440><c> that</c><00:12:19.760><c> you</c><00:12:19.920><c> want</c><00:12:20.000><c> the</c>
+
+00:12:20.150 --> 00:12:20.160 align:start position:0%
+provide something that you want the
+ 
+
+00:12:20.160 --> 00:12:22.069 align:start position:0%
+provide something that you want the
+agent<00:12:20.480><c> to</c><00:12:20.560><c> work</c><00:12:20.720><c> on</c><00:12:20.880><c> but</c><00:12:21.120><c> on</c><00:12:21.279><c> a</c><00:12:21.440><c> narrow</c>
+
+00:12:22.069 --> 00:12:22.079 align:start position:0%
+agent to work on but on a narrow
+ 
+
+00:12:22.079 --> 00:12:24.629 align:start position:0%
+agent to work on but on a narrow
+narrower<00:12:22.959><c> scope</c><00:12:23.680><c> than</c><00:12:23.839><c> to</c><00:12:24.079><c> giving</c><00:12:24.320><c> it</c><00:12:24.480><c> the</c>
+
+00:12:24.629 --> 00:12:24.639 align:start position:0%
+narrower scope than to giving it the
+ 
+
+00:12:24.639 --> 00:12:28.069 align:start position:0%
+narrower scope than to giving it the
+whole<00:12:24.880><c> thing.</c>
+
+00:12:28.069 --> 00:12:28.079 align:start position:0%
+ 
+ 
+
+00:12:28.079 --> 00:12:29.910 align:start position:0%
+ 
+I've<00:12:28.399><c> already</c><00:12:28.560><c> talked</c><00:12:28.880><c> about</c><00:12:29.040><c> test</c><00:12:29.360><c> grading,</c>
+
+00:12:29.910 --> 00:12:29.920 align:start position:0%
+I've already talked about test grading,
+ 
+
+00:12:29.920 --> 00:12:33.509 align:start position:0%
+I've already talked about test grading,
+but<00:12:30.160><c> to</c><00:12:30.480><c> give</c><00:12:30.560><c> you</c><00:12:31.040><c> another</c><00:12:31.760><c> example,</c>
+
+00:12:33.509 --> 00:12:33.519 align:start position:0%
+but to give you another example,
+ 
+
+00:12:33.519 --> 00:12:36.870 align:start position:0%
+but to give you another example,
+um<00:12:34.800><c> the</c>
+
+00:12:36.870 --> 00:12:36.880 align:start position:0%
+um the
+ 
+
+00:12:36.880 --> 00:12:38.949 align:start position:0%
+um the
+the<00:12:37.279><c> main</c><00:12:37.519><c> application</c><00:12:38.160><c> that</c><00:12:38.480><c> we</c><00:12:38.639><c> use</c><00:12:38.800><c> at</c>
+
+00:12:38.949 --> 00:12:38.959 align:start position:0%
+the main application that we use at
+ 
+
+00:12:38.959 --> 00:12:40.949 align:start position:0%
+the main application that we use at
+Shopify,<00:12:39.839><c> like</c><00:12:40.000><c> I</c><00:12:40.160><c> said</c><00:12:40.320><c> before,</c><00:12:40.480><c> is</c><00:12:40.639><c> a</c><00:12:40.800><c> big</c>
+
+00:12:40.949 --> 00:12:40.959 align:start position:0%
+Shopify, like I said before, is a big
+ 
+
+00:12:40.959 --> 00:12:43.350 align:start position:0%
+Shopify, like I said before, is a big
+Ruby<00:12:41.200><c> on</c><00:12:41.360><c> Rails</c><00:12:41.600><c> monolith.</c><00:12:42.160><c> Ruby</c><00:12:42.959><c> is</c><00:12:43.200><c> a</c>
+
+00:12:43.350 --> 00:12:43.360 align:start position:0%
+Ruby on Rails monolith. Ruby is a
+ 
+
+00:12:43.360 --> 00:12:45.430 align:start position:0%
+Ruby on Rails monolith. Ruby is a
+dynamic<00:12:43.760><c> language</c><00:12:44.079><c> that</c><00:12:44.399><c> doesn't</c><00:12:44.880><c> natively</c>
+
+00:12:45.430 --> 00:12:45.440 align:start position:0%
+dynamic language that doesn't natively
+ 
+
+00:12:45.440 --> 00:12:47.990 align:start position:0%
+dynamic language that doesn't natively
+have<00:12:45.760><c> typing.</c><00:12:46.320><c> So,</c><00:12:46.480><c> we</c><00:12:46.720><c> use</c><00:12:46.880><c> an</c><00:12:47.120><c> add-on</c><00:12:47.600><c> typing</c>
+
+00:12:47.990 --> 00:12:48.000 align:start position:0%
+have typing. So, we use an add-on typing
+ 
+
+00:12:48.000 --> 00:12:50.870 align:start position:0%
+have typing. So, we use an add-on typing
+system<00:12:48.240><c> called</c><00:12:48.560><c> Sorbet.</c><00:12:49.760><c> Sorbet</c><00:12:50.320><c> is</c><00:12:50.560><c> not</c>
+
+00:12:50.870 --> 00:12:50.880 align:start position:0%
+system called Sorbet. Sorbet is not
+ 
+
+00:12:50.880 --> 00:12:54.150 align:start position:0%
+system called Sorbet. Sorbet is not
+something<00:12:52.000><c> that</c><00:12:52.399><c> is</c><00:12:52.880><c> super</c><00:12:53.360><c> super</c><00:12:53.760><c> wellknown</c>
+
+00:12:54.150 --> 00:12:54.160 align:start position:0%
+something that is super super wellknown
+ 
+
+00:12:54.160 --> 00:12:55.910 align:start position:0%
+something that is super super wellknown
+by<00:12:54.399><c> the</c><00:12:54.560><c> models.</c><00:12:55.120><c> certainly</c><00:12:55.360><c> has</c><00:12:55.519><c> a</c><00:12:55.760><c> little</c>
+
+00:12:55.910 --> 00:12:55.920 align:start position:0%
+by the models. certainly has a little
+ 
+
+00:12:55.920 --> 00:12:59.509 align:start position:0%
+by the models. certainly has a little
+bit<00:12:56.160><c> of</c><00:12:56.560><c> knowledge</c><00:12:56.880><c> of</c><00:12:57.120><c> it,</c><00:12:57.839><c> but</c>
+
+00:12:59.509 --> 00:12:59.519 align:start position:0%
+bit of knowledge of it, but
+ 
+
+00:12:59.519 --> 00:13:02.150 align:start position:0%
+bit of knowledge of it, but
+the<00:12:59.680><c> the</c><00:13:00.240><c> kinds</c><00:13:00.560><c> of</c><00:13:00.639><c> tools</c><00:13:01.040><c> that</c><00:13:01.279><c> you</c><00:13:01.680><c> invoke</c>
+
+00:13:02.150 --> 00:13:02.160 align:start position:0%
+the the kinds of tools that you invoke
+ 
+
+00:13:02.160 --> 00:13:04.550 align:start position:0%
+the the kinds of tools that you invoke
+when<00:13:02.399><c> you're</c><00:13:02.560><c> doing</c><00:13:02.800><c> type</c><00:13:03.120><c> checking</c><00:13:04.160><c> and</c>
+
+00:13:04.550 --> 00:13:04.560 align:start position:0%
+when you're doing type checking and
+ 
+
+00:13:04.560 --> 00:13:06.310 align:start position:0%
+when you're doing type checking and
+preparation<00:13:05.120><c> of</c><00:13:05.360><c> type</c><00:13:05.680><c> files</c><00:13:06.000><c> and</c><00:13:06.160><c> things</c>
+
+00:13:06.310 --> 00:13:06.320 align:start position:0%
+preparation of type files and things
+ 
+
+00:13:06.320 --> 00:13:09.269 align:start position:0%
+preparation of type files and things
+like<00:13:06.480><c> that</c><00:13:07.040><c> is</c><00:13:07.600><c> not</c><00:13:07.920><c> something</c><00:13:08.160><c> that</c><00:13:08.639><c> is</c><00:13:09.040><c> let's</c>
+
+00:13:09.269 --> 00:13:09.279 align:start position:0%
+like that is not something that is let's
+ 
+
+00:13:09.279 --> 00:13:11.829 align:start position:0%
+like that is not something that is let's
+call<00:13:09.440><c> it</c><00:13:09.680><c> quote</c><00:13:09.920><c> unquote</c><00:13:10.399><c> intuitive</c><00:13:11.440><c> to</c><00:13:11.680><c> the</c>
+
+00:13:11.829 --> 00:13:11.839 align:start position:0%
+call it quote unquote intuitive to the
+ 
+
+00:13:11.839 --> 00:13:15.350 align:start position:0%
+call it quote unquote intuitive to the
+models.<00:13:13.200><c> very</c><00:13:13.440><c> very</c><00:13:13.760><c> helpful</c><00:13:14.639><c> to</c><00:13:15.040><c> break</c>
+
+00:13:15.350 --> 00:13:15.360 align:start position:0%
+models. very very helpful to break
+ 
+
+00:13:15.360 --> 00:13:16.949 align:start position:0%
+models. very very helpful to break
+anything<00:13:15.760><c> up</c><00:13:15.920><c> that</c><00:13:16.160><c> has</c><00:13:16.320><c> to</c><00:13:16.480><c> do</c><00:13:16.560><c> with</c><00:13:16.800><c> like</c>
+
+00:13:16.949 --> 00:13:16.959 align:start position:0%
+anything up that has to do with like
+ 
+
+00:13:16.959 --> 00:13:19.509 align:start position:0%
+anything up that has to do with like
+type<00:13:17.360><c> checking</c><00:13:17.680><c> or</c><00:13:18.000><c> imp</c><00:13:18.399><c> improving</c><00:13:19.200><c> the</c>
+
+00:13:19.509 --> 00:13:19.519 align:start position:0%
+type checking or imp improving the
+ 
+
+00:13:19.519 --> 00:13:21.269 align:start position:0%
+type checking or imp improving the
+application<00:13:19.920><c> of</c><00:13:20.079><c> types</c><00:13:20.399><c> in</c><00:13:20.560><c> our</c><00:13:20.720><c> codebase</c>
+
+00:13:21.269 --> 00:13:21.279 align:start position:0%
+application of types in our codebase
+ 
+
+00:13:21.279 --> 00:13:24.230 align:start position:0%
+application of types in our codebase
+into<00:13:21.600><c> these</c><00:13:21.920><c> roast</c><00:13:22.240><c> workflows</c><00:13:23.360><c> where</c><00:13:23.920><c> we</c>
+
+00:13:24.230 --> 00:13:24.240 align:start position:0%
+into these roast workflows where we
+ 
+
+00:13:24.240 --> 00:13:26.710 align:start position:0%
+into these roast workflows where we
+actually<00:13:24.639><c> interle</c><00:13:25.360><c> calls</c><00:13:25.760><c> to</c><00:13:26.000><c> the</c><00:13:26.160><c> sorbet</c>
+
+00:13:26.710 --> 00:13:26.720 align:start position:0%
+actually interle calls to the sorbet
+ 
+
+00:13:26.720 --> 00:13:29.990 align:start position:0%
+actually interle calls to the sorbet
+tools<00:13:27.920><c> that</c><00:13:28.320><c> are</c><00:13:28.560><c> predefined</c><00:13:29.440><c> like</c><00:13:29.680><c> we're</c>
+
+00:13:29.990 --> 00:13:30.000 align:start position:0%
+tools that are predefined like we're
+ 
+
+00:13:30.000 --> 00:13:32.310 align:start position:0%
+tools that are predefined like we're
+always<00:13:30.320><c> going</c><00:13:30.560><c> to</c><00:13:30.880><c> run</c><00:13:31.120><c> the</c><00:13:31.279><c> type</c><00:13:31.600><c> checking</c><00:13:32.000><c> in</c>
+
+00:13:32.310 --> 00:13:32.320 align:start position:0%
+always going to run the type checking in
+ 
+
+00:13:32.320 --> 00:13:34.629 align:start position:0%
+always going to run the type checking in
+this<00:13:32.560><c> way</c><00:13:32.959><c> with</c><00:13:33.120><c> a</c><00:13:33.360><c> command</c><00:13:33.600><c> line</c><00:13:34.160><c> and</c><00:13:34.320><c> then</c><00:13:34.480><c> we</c>
+
+00:13:34.629 --> 00:13:34.639 align:start position:0%
+this way with a command line and then we
+ 
+
+00:13:34.639 --> 00:13:36.470 align:start position:0%
+this way with a command line and then we
+interle<00:13:35.200><c> that</c><00:13:35.360><c> with</c><00:13:35.600><c> giving</c><00:13:35.839><c> the</c><00:13:36.079><c> results</c><00:13:36.320><c> of</c>
+
+00:13:36.470 --> 00:13:36.480 align:start position:0%
+interle that with giving the results of
+ 
+
+00:13:36.480 --> 00:13:39.269 align:start position:0%
+interle that with giving the results of
+the<00:13:36.560><c> type</c><00:13:36.880><c> checking</c><00:13:37.519><c> to</c><00:13:37.839><c> claude</c><00:13:38.720><c> and</c><00:13:39.040><c> saying</c>
+
+00:13:39.269 --> 00:13:39.279 align:start position:0%
+the type checking to claude and saying
+ 
+
+00:13:39.279 --> 00:13:41.750 align:start position:0%
+the type checking to claude and saying
+hey<00:13:39.920><c> uh</c><00:13:40.320><c> please</c><00:13:40.639><c> address</c><00:13:40.959><c> the</c><00:13:41.200><c> deficiencies</c>
+
+00:13:41.750 --> 00:13:41.760 align:start position:0%
+hey uh please address the deficiencies
+ 
+
+00:13:41.760 --> 00:13:45.350 align:start position:0%
+hey uh please address the deficiencies
+that<00:13:42.000><c> we</c><00:13:42.240><c> found</c><00:13:42.399><c> in</c><00:13:42.720><c> this</c><00:13:42.959><c> manual</c><00:13:43.440><c> step.</c>
+
+00:13:45.350 --> 00:13:45.360 align:start position:0%
+that we found in this manual step.
+ 
+
+00:13:45.360 --> 00:13:47.430 align:start position:0%
+that we found in this manual step.
+This<00:13:45.519><c> is</c><00:13:45.680><c> not</c><00:13:45.839><c> a</c><00:13:46.079><c> super</c><00:13:46.480><c> compelling</c><00:13:46.959><c> video.</c><00:13:47.279><c> I</c>
+
+00:13:47.430 --> 00:13:47.440 align:start position:0%
+This is not a super compelling video. I
+ 
+
+00:13:47.440 --> 00:13:48.790 align:start position:0%
+This is not a super compelling video. I
+didn't<00:13:47.600><c> have</c><00:13:47.680><c> a</c><00:13:47.839><c> ton</c><00:13:48.000><c> of</c><00:13:48.160><c> time</c><00:13:48.320><c> to</c><00:13:48.480><c> prepare</c>
+
+00:13:48.790 --> 00:13:48.800 align:start position:0%
+didn't have a ton of time to prepare
+ 
+
+00:13:48.800 --> 00:13:51.269 align:start position:0%
+didn't have a ton of time to prepare
+this<00:13:49.040><c> talk,</c><00:13:49.279><c> but</c><00:13:49.519><c> like</c><00:13:49.760><c> basically</c>
+
+00:13:51.269 --> 00:13:51.279 align:start position:0%
+this talk, but like basically
+ 
+
+00:13:51.279 --> 00:13:53.269 align:start position:0%
+this talk, but like basically
+um<00:13:51.680><c> if</c><00:13:51.920><c> the</c><00:13:52.160><c> video</c><00:13:52.480><c> starts</c><00:13:52.720><c> here,</c><00:13:52.959><c> what</c><00:13:53.120><c> you'll</c>
+
+00:13:53.269 --> 00:13:53.279 align:start position:0%
+um if the video starts here, what you'll
+ 
+
+00:13:53.279 --> 00:13:55.030 align:start position:0%
+um if the video starts here, what you'll
+see<00:13:53.440><c> is</c><00:13:53.600><c> like</c><00:13:53.839><c> the</c><00:13:54.079><c> result</c><00:13:54.320><c> of</c><00:13:54.560><c> running</c><00:13:54.800><c> one</c><00:13:54.959><c> of</c>
+
+00:13:55.030 --> 00:13:55.040 align:start position:0%
+see is like the result of running one of
+ 
+
+00:13:55.040 --> 00:13:56.790 align:start position:0%
+see is like the result of running one of
+these<00:13:55.279><c> workflows</c>
+
+00:13:56.790 --> 00:13:56.800 align:start position:0%
+these workflows
+ 
+
+00:13:56.800 --> 00:14:00.949 align:start position:0%
+these workflows
+um<00:13:57.360><c> to</c><00:13:57.680><c> generate</c><00:13:58.160><c> tests.</c><00:13:59.440><c> So,</c><00:14:00.240><c> it</c><00:14:00.480><c> gets</c><00:14:00.720><c> stuck</c>
+
+00:14:00.949 --> 00:14:00.959 align:start position:0%
+um to generate tests. So, it gets stuck
+ 
+
+00:14:00.959 --> 00:14:02.629 align:start position:0%
+um to generate tests. So, it gets stuck
+here<00:14:01.199><c> running</c><00:14:01.440><c> coding</c><00:14:01.839><c> agent.</c><00:14:02.240><c> I'm</c><00:14:02.399><c> talking</c>
+
+00:14:02.629 --> 00:14:02.639 align:start position:0%
+here running coding agent. I'm talking
+ 
+
+00:14:02.639 --> 00:14:05.030 align:start position:0%
+here running coding agent. I'm talking
+to<00:14:02.800><c> the</c><00:14:03.600><c> uh</c><00:14:03.760><c> cloud</c><00:14:04.079><c> code</c><00:14:04.320><c> team</c><00:14:04.560><c> about</c><00:14:04.800><c> maybe</c>
+
+00:14:05.030 --> 00:14:05.040 align:start position:0%
+to the uh cloud code team about maybe
+ 
+
+00:14:05.040 --> 00:14:07.189 align:start position:0%
+to the uh cloud code team about maybe
+giving<00:14:05.279><c> us</c><00:14:05.440><c> some</c><00:14:05.680><c> ability</c><00:14:06.079><c> to</c><00:14:06.560><c> output</c><00:14:07.040><c> what</c>
+
+00:14:07.189 --> 00:14:07.199 align:start position:0%
+giving us some ability to output what
+ 
+
+00:14:07.199 --> 00:14:09.350 align:start position:0%
+giving us some ability to output what
+the<00:14:07.360><c> coding</c><00:14:07.680><c> agent</c><00:14:08.000><c> is</c><00:14:08.160><c> doing.</c><00:14:08.959><c> But</c><00:14:09.040><c> we</c><00:14:09.279><c> see</c>
+
+00:14:09.350 --> 00:14:09.360 align:start position:0%
+the coding agent is doing. But we see
+ 
+
+00:14:09.360 --> 00:14:11.509 align:start position:0%
+the coding agent is doing. But we see
+that<00:14:09.519><c> it's</c><00:14:09.760><c> generating</c><00:14:10.160><c> tests.</c><00:14:10.880><c> I'm</c><00:14:11.199><c> actually</c>
+
+00:14:11.509 --> 00:14:11.519 align:start position:0%
+that it's generating tests. I'm actually
+ 
+
+00:14:11.519 --> 00:14:13.110 align:start position:0%
+that it's generating tests. I'm actually
+flipping<00:14:11.839><c> over</c><00:14:12.079><c> and</c><00:14:12.320><c> running</c><00:14:12.560><c> the</c><00:14:12.720><c> test</c><00:14:12.959><c> to</c>
+
+00:14:13.110 --> 00:14:13.120 align:start position:0%
+flipping over and running the test to
+ 
+
+00:14:13.120 --> 00:14:15.829 align:start position:0%
+flipping over and running the test to
+verify<00:14:13.920><c> that</c><00:14:14.240><c> they</c><00:14:14.480><c> run,</c><00:14:14.720><c> or</c><00:14:15.040><c> rather</c><00:14:15.360><c> to</c><00:14:15.600><c> show</c>
+
+00:14:15.829 --> 00:14:15.839 align:start position:0%
+verify that they run, or rather to show
+ 
+
+00:14:15.839 --> 00:14:19.509 align:start position:0%
+verify that they run, or rather to show
+you<00:14:16.720><c> that</c><00:14:16.959><c> they</c><00:14:17.199><c> run,</c><00:14:18.160><c> but</c><00:14:18.880><c> this</c><00:14:19.120><c> is</c><00:14:19.279><c> kind</c><00:14:19.440><c> of</c>
+
+00:14:19.509 --> 00:14:19.519 align:start position:0%
+you that they run, but this is kind of
+ 
+
+00:14:19.519 --> 00:14:21.590 align:start position:0%
+you that they run, but this is kind of
+what<00:14:19.680><c> it</c><00:14:19.839><c> looks</c><00:14:20.000><c> like</c><00:14:20.160><c> at</c><00:14:20.399><c> scale.</c><00:14:21.040><c> It's</c><00:14:21.279><c> a</c><00:14:21.440><c> bit</c>
+
+00:14:21.590 --> 00:14:21.600 align:start position:0%
+what it looks like at scale. It's a bit
+ 
+
+00:14:21.600 --> 00:14:23.910 align:start position:0%
+what it looks like at scale. It's a bit
+messy.<00:14:22.399><c> I</c><00:14:22.639><c> should</c><00:14:22.800><c> add</c><00:14:23.120><c> if</c><00:14:23.279><c> you</c><00:14:23.440><c> want</c><00:14:23.519><c> to</c><00:14:23.600><c> try</c>
+
+00:14:23.910 --> 00:14:23.920 align:start position:0%
+messy. I should add if you want to try
+ 
+
+00:14:23.920 --> 00:14:27.269 align:start position:0%
+messy. I should add if you want to try
+roast,<00:14:24.720><c> um,</c><00:14:25.680><c> it</c><00:14:25.920><c> is</c><00:14:26.079><c> a</c><00:14:26.240><c> very</c><00:14:26.480><c> early</c><00:14:26.800><c> version.</c>
+
+00:14:27.269 --> 00:14:27.279 align:start position:0%
+roast, um, it is a very early version.
+ 
+
+00:14:27.279 --> 00:14:28.790 align:start position:0%
+roast, um, it is a very early version.
+It<00:14:27.519><c> does</c><00:14:27.680><c> work.</c><00:14:27.920><c> It</c><00:14:28.079><c> has</c><00:14:28.160><c> a</c><00:14:28.320><c> cool</c><00:14:28.560><c> set</c><00:14:28.639><c> of</c>
+
+00:14:28.790 --> 00:14:28.800 align:start position:0%
+It does work. It has a cool set of
+ 
+
+00:14:28.800 --> 00:14:30.949 align:start position:0%
+It does work. It has a cool set of
+tools.<00:14:29.279><c> It</c><00:14:29.440><c> has</c><00:14:29.680><c> cool</c><00:14:29.920><c> features</c><00:14:30.399><c> like</c><00:14:30.720><c> being</c>
+
+00:14:30.949 --> 00:14:30.959 align:start position:0%
+tools. It has cool features like being
+ 
+
+00:14:30.959 --> 00:14:33.990 align:start position:0%
+tools. It has cool features like being
+able<00:14:31.199><c> to</c><00:14:32.000><c> save</c><00:14:32.320><c> your</c><00:14:32.720><c> your</c><00:14:33.199><c> session</c><00:14:33.760><c> every</c>
+
+00:14:33.990 --> 00:14:34.000 align:start position:0%
+able to save your your session every
+ 
+
+00:14:34.000 --> 00:14:36.470 align:start position:0%
+able to save your your session every
+time<00:14:34.160><c> you</c><00:14:34.399><c> run</c><00:14:34.800><c> a</c><00:14:34.959><c> workflow.</c>
+
+00:14:36.470 --> 00:14:36.480 align:start position:0%
+time you run a workflow.
+ 
+
+00:14:36.480 --> 00:14:38.310 align:start position:0%
+time you run a workflow.
+If<00:14:36.720><c> any</c><00:14:36.880><c> of</c><00:14:37.040><c> you</c><00:14:37.120><c> have</c><00:14:37.360><c> tried</c><00:14:37.519><c> to</c><00:14:37.680><c> do</c><00:14:37.839><c> workflow</c>
+
+00:14:38.310 --> 00:14:38.320 align:start position:0%
+If any of you have tried to do workflow
+ 
+
+00:14:38.320 --> 00:14:40.310 align:start position:0%
+If any of you have tried to do workflow
+kinds<00:14:38.560><c> of</c><00:14:38.800><c> things,</c>
+
+00:14:40.310 --> 00:14:40.320 align:start position:0%
+kinds of things,
+ 
+
+00:14:40.320 --> 00:14:42.150 align:start position:0%
+kinds of things,
+uh,<00:14:40.639><c> one</c><00:14:40.800><c> of</c><00:14:40.880><c> the</c><00:14:40.959><c> key</c><00:14:41.199><c> benefits</c><00:14:41.519><c> of</c><00:14:41.760><c> using</c><00:14:41.920><c> a</c>
+
+00:14:42.150 --> 00:14:42.160 align:start position:0%
+uh, one of the key benefits of using a
+ 
+
+00:14:42.160 --> 00:14:44.629 align:start position:0%
+uh, one of the key benefits of using a
+tool<00:14:42.320><c> like</c><00:14:42.639><c> roast</c><00:14:43.279><c> is</c><00:14:43.519><c> that</c><00:14:43.839><c> for</c><00:14:44.000><c> instance,</c><00:14:44.399><c> if</c>
+
+00:14:44.629 --> 00:14:44.639 align:start position:0%
+tool like roast is that for instance, if
+ 
+
+00:14:44.639 --> 00:14:48.470 align:start position:0%
+tool like roast is that for instance, if
+you<00:14:44.800><c> have</c><00:14:44.959><c> a</c><00:14:45.440><c> five-step</c><00:14:46.639><c> workflow,</c>
+
+00:14:48.470 --> 00:14:48.480 align:start position:0%
+you have a five-step workflow,
+ 
+
+00:14:48.480 --> 00:14:50.310 align:start position:0%
+you have a five-step workflow,
+you<00:14:48.720><c> don't</c><00:14:48.880><c> have</c><00:14:49.040><c> to</c><00:14:49.199><c> run</c><00:14:49.519><c> the</c><00:14:49.839><c> first</c><00:14:50.079><c> four</c>
+
+00:14:50.310 --> 00:14:50.320 align:start position:0%
+you don't have to run the first four
+ 
+
+00:14:50.320 --> 00:14:52.790 align:start position:0%
+you don't have to run the first four
+steps<00:14:50.800><c> over</c><00:14:51.040><c> and</c><00:14:51.279><c> over</c><00:14:51.519><c> again</c><00:14:51.920><c> just</c><00:14:52.160><c> to</c><00:14:52.399><c> debug</c>
+
+00:14:52.790 --> 00:14:52.800 align:start position:0%
+steps over and over again just to debug
+ 
+
+00:14:52.800 --> 00:14:54.870 align:start position:0%
+steps over and over again just to debug
+the<00:14:53.040><c> fifth</c><00:14:53.279><c> step.</c><00:14:54.000><c> You</c><00:14:54.240><c> can</c><00:14:54.399><c> just</c><00:14:54.560><c> go</c><00:14:54.639><c> ahead</c>
+
+00:14:54.870 --> 00:14:54.880 align:start position:0%
+the fifth step. You can just go ahead
+ 
+
+00:14:54.880 --> 00:14:56.870 align:start position:0%
+the fifth step. You can just go ahead
+and<00:14:55.040><c> replay</c><00:14:55.440><c> from</c><00:14:55.760><c> the</c><00:14:55.920><c> fourth</c><00:14:56.240><c> step</c>
+
+00:14:56.870 --> 00:14:56.880 align:start position:0%
+and replay from the fourth step
+ 
+
+00:14:56.880 --> 00:14:58.870 align:start position:0%
+and replay from the fourth step
+afterwards<00:14:57.440><c> and</c><00:14:57.680><c> then,</c><00:14:58.079><c> you</c><00:14:58.240><c> know,</c><00:14:58.480><c> work</c><00:14:58.720><c> on</c>
+
+00:14:58.870 --> 00:14:58.880 align:start position:0%
+afterwards and then, you know, work on
+ 
+
+00:14:58.880 --> 00:15:02.069 align:start position:0%
+afterwards and then, you know, work on
+it.<00:14:59.440><c> Big</c><00:14:59.760><c> big</c><00:15:00.000><c> timesaver.</c><00:15:01.199><c> We</c><00:15:01.440><c> also</c><00:15:01.680><c> do</c><00:15:01.920><c> things</c>
+
+00:15:02.069 --> 00:15:02.079 align:start position:0%
+it. Big big timesaver. We also do things
+ 
+
+00:15:02.079 --> 00:15:03.990 align:start position:0%
+it. Big big timesaver. We also do things
+like<00:15:02.320><c> incorporate</c><00:15:03.120><c> function</c><00:15:03.600><c> uh</c><00:15:03.680><c> tool</c>
+
+00:15:03.990 --> 00:15:04.000 align:start position:0%
+like incorporate function uh tool
+ 
+
+00:15:04.000 --> 00:15:07.430 align:start position:0%
+like incorporate function uh tool
+function<00:15:04.399><c> caching.</c><00:15:05.680><c> Uh</c><00:15:06.639><c> a</c><00:15:06.800><c> lot</c><00:15:06.880><c> of</c><00:15:07.040><c> times</c><00:15:07.199><c> when</c>
+
+00:15:07.430 --> 00:15:07.440 align:start position:0%
+function caching. Uh a lot of times when
+ 
+
+00:15:07.440 --> 00:15:08.710 align:start position:0%
+function caching. Uh a lot of times when
+you're<00:15:07.600><c> developing</c><00:15:07.920><c> these</c><00:15:08.160><c> workflows,</c>
+
+00:15:08.710 --> 00:15:08.720 align:start position:0%
+you're developing these workflows,
+ 
+
+00:15:08.720 --> 00:15:10.310 align:start position:0%
+you're developing these workflows,
+you're<00:15:08.880><c> kind</c><00:15:09.040><c> of</c><00:15:09.199><c> working</c><00:15:09.360><c> on</c><00:15:09.600><c> the</c><00:15:09.760><c> same</c><00:15:10.000><c> data</c>
+
+00:15:10.310 --> 00:15:10.320 align:start position:0%
+you're kind of working on the same data
+ 
+
+00:15:10.320 --> 00:15:12.470 align:start position:0%
+you're kind of working on the same data
+set.<00:15:11.199><c> If</c><00:15:11.440><c> you're</c><00:15:11.680><c> only</c><00:15:11.920><c> working</c><00:15:12.160><c> in</c><00:15:12.320><c> an</c>
+
+00:15:12.470 --> 00:15:12.480 align:start position:0%
+set. If you're only working in an
+ 
+
+00:15:12.480 --> 00:15:14.870 align:start position:0%
+set. If you're only working in an
+agentic<00:15:13.040><c> tool,</c><00:15:13.760><c> you</c><00:15:14.000><c> kind</c><00:15:14.160><c> of</c><00:15:14.240><c> have</c><00:15:14.480><c> to</c><00:15:14.639><c> give</c>
+
+00:15:14.870 --> 00:15:14.880 align:start position:0%
+agentic tool, you kind of have to give
+ 
+
+00:15:14.880 --> 00:15:16.790 align:start position:0%
+agentic tool, you kind of have to give
+it<00:15:15.199><c> the</c><00:15:15.440><c> whole</c><00:15:15.680><c> thing</c><00:15:15.839><c> and</c><00:15:16.079><c> let</c><00:15:16.160><c> it</c><00:15:16.399><c> run</c><00:15:16.560><c> from</c>
+
+00:15:16.790 --> 00:15:16.800 align:start position:0%
+it the whole thing and let it run from
+ 
+
+00:15:16.800 --> 00:15:19.590 align:start position:0%
+it the whole thing and let it run from
+the<00:15:17.040><c> beginning</c><00:15:17.279><c> and</c><00:15:17.600><c> do</c><00:15:18.000><c> all</c><00:15:18.240><c> the</c><00:15:18.959><c> tool</c><00:15:19.360><c> things</c>
+
+00:15:19.590 --> 00:15:19.600 align:start position:0%
+the beginning and do all the tool things
+ 
+
+00:15:19.600 --> 00:15:20.949 align:start position:0%
+the beginning and do all the tool things
+that<00:15:19.760><c> it's</c><00:15:20.000><c> going</c><00:15:20.079><c> to</c><00:15:20.160><c> do</c><00:15:20.320><c> all</c><00:15:20.480><c> the</c><00:15:20.639><c> function</c>
+
+00:15:20.949 --> 00:15:20.959 align:start position:0%
+that it's going to do all the function
+ 
+
+00:15:20.959 --> 00:15:23.590 align:start position:0%
+that it's going to do all the function
+calling.<00:15:22.160><c> Uh</c><00:15:22.480><c> if</c><00:15:22.720><c> you're</c><00:15:22.800><c> using</c><00:15:22.959><c> a</c><00:15:23.199><c> tool</c><00:15:23.360><c> like</c>
+
+00:15:23.590 --> 00:15:23.600 align:start position:0%
+calling. Uh if you're using a tool like
+ 
+
+00:15:23.600 --> 00:15:26.310 align:start position:0%
+calling. Uh if you're using a tool like
+roast,<00:15:24.560><c> you</c><00:15:24.800><c> can</c><00:15:24.959><c> do</c><00:15:25.120><c> that</c><00:15:25.360><c> and</c><00:15:25.600><c> have</c><00:15:25.920><c> all</c><00:15:26.079><c> your</c>
+
+00:15:26.310 --> 00:15:26.320 align:start position:0%
+roast, you can do that and have all your
+ 
+
+00:15:26.320 --> 00:15:29.350 align:start position:0%
+roast, you can do that and have all your
+function<00:15:26.800><c> to</c><00:15:27.279><c> uh</c><00:15:27.519><c> you</c><00:15:27.680><c> know</c><00:15:27.839><c> calls</c><00:15:28.320><c> cached</c><00:15:29.120><c> at</c>
+
+00:15:29.350 --> 00:15:29.360 align:start position:0%
+function to uh you know calls cached at
+ 
+
+00:15:29.360 --> 00:15:31.030 align:start position:0%
+function to uh you know calls cached at
+the<00:15:29.519><c> roast</c><00:15:29.920><c> level</c><00:15:30.160><c> so</c><00:15:30.399><c> that</c><00:15:30.560><c> they</c><00:15:30.800><c> just</c>
+
+00:15:31.030 --> 00:15:31.040 align:start position:0%
+the roast level so that they just
+ 
+
+00:15:31.040 --> 00:15:37.269 align:start position:0%
+the roast level so that they just
+execute<00:15:31.519><c> super</c><00:15:31.839><c> super</c><00:15:32.240><c> fast.</c>
+
+00:15:37.269 --> 00:15:37.279 align:start position:0%
+ 
+ 
+
+00:15:37.279 --> 00:15:40.790 align:start position:0%
+ 
+I<00:15:37.600><c> mentioned</c><00:15:38.000><c> before</c><00:15:39.199><c> um</c><00:15:40.079><c> but</c><00:15:40.320><c> just</c><00:15:40.480><c> to</c><00:15:40.639><c> bring</c>
+
+00:15:40.790 --> 00:15:40.800 align:start position:0%
+I mentioned before um but just to bring
+ 
+
+00:15:40.800 --> 00:15:44.150 align:start position:0%
+I mentioned before um but just to bring
+it<00:15:41.040><c> home</c><00:15:42.160><c> we</c><00:15:42.399><c> are</c><00:15:42.560><c> using</c><00:15:42.720><c> cloud</c><00:15:43.120><c> SDK</c><00:15:43.600><c> as</c><00:15:43.760><c> a</c><00:15:43.920><c> tool</c>
+
+00:15:44.150 --> 00:15:44.160 align:start position:0%
+it home we are using cloud SDK as a tool
+ 
+
+00:15:44.160 --> 00:15:47.590 align:start position:0%
+it home we are using cloud SDK as a tool
+for<00:15:44.320><c> roast.</c><00:15:45.600><c> So</c><00:15:46.399><c> specifically</c><00:15:47.040><c> the</c><00:15:47.279><c> kinds</c><00:15:47.519><c> of</c>
+
+00:15:47.590 --> 00:15:47.600 align:start position:0%
+for roast. So specifically the kinds of
+ 
+
+00:15:47.600 --> 00:15:50.710 align:start position:0%
+for roast. So specifically the kinds of
+things<00:15:47.760><c> that</c><00:15:48.000><c> we're</c><00:15:48.240><c> using</c><00:15:48.399><c> that</c><00:15:48.639><c> for</c><00:15:49.920><c> um</c><00:15:50.399><c> is</c>
+
+00:15:50.710 --> 00:15:50.720 align:start position:0%
+things that we're using that for um is
+ 
+
+00:15:50.720 --> 00:15:52.949 align:start position:0%
+things that we're using that for um is
+that<00:15:51.279><c> the</c><00:15:51.519><c> configured</c><00:15:52.079><c> roast</c><00:15:52.399><c> workflow</c>
+
+00:15:52.949 --> 00:15:52.959 align:start position:0%
+that the configured roast workflow
+ 
+
+00:15:52.959 --> 00:15:55.670 align:start position:0%
+that the configured roast workflow
+oneshots<00:15:54.320><c> uh</c><00:15:54.560><c> a</c><00:15:54.720><c> code</c><00:15:54.959><c> migration</c><00:15:55.519><c> for</c>
+
+00:15:55.670 --> 00:15:55.680 align:start position:0%
+oneshots uh a code migration for
+ 
+
+00:15:55.680 --> 00:15:57.990 align:start position:0%
+oneshots uh a code migration for
+instance<00:15:56.079><c> because</c><00:15:56.320><c> it's</c><00:15:56.639><c> kind</c><00:15:56.720><c> of</c><00:15:56.800><c> like</c><00:15:57.680><c> we</c>
+
+00:15:57.990 --> 00:15:58.000 align:start position:0%
+instance because it's kind of like we
+ 
+
+00:15:58.000 --> 00:15:59.910 align:start position:0%
+instance because it's kind of like we
+know<00:15:58.240><c> exactly</c><00:15:58.800><c> what</c><00:15:59.040><c> we</c><00:15:59.199><c> want</c><00:15:59.360><c> to</c><00:15:59.440><c> do.</c><00:15:59.680><c> We</c>
+
+00:15:59.910 --> 00:15:59.920 align:start position:0%
+know exactly what we want to do. We
+ 
+
+00:15:59.920 --> 00:16:01.430 align:start position:0%
+know exactly what we want to do. We
+don't<00:16:00.079><c> want</c><00:16:00.160><c> to</c><00:16:00.320><c> beat</c><00:16:00.560><c> around</c><00:16:00.800><c> the</c><00:16:00.959><c> bush</c><00:16:01.199><c> or</c>
+
+00:16:01.430 --> 00:16:01.440 align:start position:0%
+don't want to beat around the bush or
+ 
+
+00:16:01.440 --> 00:16:03.030 align:start position:0%
+don't want to beat around the bush or
+have<00:16:01.680><c> to</c><00:16:01.839><c> discuss</c><00:16:02.320><c> what</c><00:16:02.480><c> it</c><00:16:02.639><c> is</c><00:16:02.800><c> we're</c><00:16:03.040><c> going</c>
+
+00:16:03.030 --> 00:16:03.040 align:start position:0%
+have to discuss what it is we're going
+ 
+
+00:16:03.040 --> 00:16:05.350 align:start position:0%
+have to discuss what it is we're going
+to<00:16:03.199><c> do</c><00:16:03.279><c> with</c><00:16:03.519><c> Claude.</c><00:16:04.560><c> So</c><00:16:04.880><c> we're</c><00:16:05.120><c> just</c><00:16:05.279><c> going</c>
+
+00:16:05.350 --> 00:16:05.360 align:start position:0%
+to do with Claude. So we're just going
+ 
+
+00:16:05.360 --> 00:16:07.189 align:start position:0%
+to do with Claude. So we're just going
+to<00:16:05.440><c> go</c><00:16:05.600><c> ahead</c><00:16:05.759><c> and</c><00:16:05.920><c> do</c><00:16:06.079><c> that</c><00:16:06.480><c> just</c><00:16:06.800><c> using</c>
+
+00:16:07.189 --> 00:16:07.199 align:start position:0%
+to go ahead and do that just using
+ 
+
+00:16:07.199 --> 00:16:09.749 align:start position:0%
+to go ahead and do that just using
+regular<00:16:07.600><c> chat</c><00:16:07.920><c> completion</c><00:16:08.480><c> style</c><00:16:09.600><c> uh</c>
+
+00:16:09.749 --> 00:16:09.759 align:start position:0%
+regular chat completion style uh
+ 
+
+00:16:09.759 --> 00:16:12.150 align:start position:0%
+regular chat completion style uh
+prompting.<00:16:10.880><c> And</c><00:16:11.120><c> then</c><00:16:11.360><c> once</c><00:16:11.600><c> we</c><00:16:11.839><c> have</c><00:16:11.920><c> a</c>
+
+00:16:12.150 --> 00:16:12.160 align:start position:0%
+prompting. And then once we have a
+ 
+
+00:16:12.160 --> 00:16:14.629 align:start position:0%
+prompting. And then once we have a
+starting<00:16:12.560><c> place,</c><00:16:13.199><c> we</c><00:16:13.440><c> hand</c><00:16:13.680><c> that</c><00:16:13.920><c> over</c><00:16:14.399><c> to</c>
+
+00:16:14.629 --> 00:16:14.639 align:start position:0%
+starting place, we hand that over to
+ 
+
+00:16:14.639 --> 00:16:16.949 align:start position:0%
+starting place, we hand that over to
+Claude<00:16:15.040><c> using</c><00:16:15.199><c> the</c><00:16:15.360><c> SDK</c><00:16:15.839><c> command</c><00:16:16.240><c> line</c><00:16:16.720><c> and</c>
+
+00:16:16.949 --> 00:16:16.959 align:start position:0%
+Claude using the SDK command line and
+ 
+
+00:16:16.959 --> 00:16:20.150 align:start position:0%
+Claude using the SDK command line and
+say,<00:16:17.120><c> "Hey,</c><00:16:18.320><c> uh,</c><00:16:18.560><c> run</c><00:16:18.800><c> the</c><00:16:19.040><c> test</c><00:16:19.360><c> for</c><00:16:19.600><c> this."</c>
+
+00:16:20.150 --> 00:16:20.160 align:start position:0%
+say, "Hey, uh, run the test for this."
+ 
+
+00:16:20.160 --> 00:16:22.870 align:start position:0%
+say, "Hey, uh, run the test for this."
+And<00:16:20.399><c> then</c><00:16:20.880><c> if</c><00:16:21.120><c> it's</c><00:16:21.360><c> broken,</c><00:16:21.920><c> fix</c><00:16:22.160><c> it,</c><00:16:22.399><c> iterate</c>
+
+00:16:22.870 --> 00:16:22.880 align:start position:0%
+And then if it's broken, fix it, iterate
+ 
+
+00:16:22.880 --> 00:16:25.670 align:start position:0%
+And then if it's broken, fix it, iterate
+on<00:16:23.120><c> on</c><00:16:23.199><c> on</c><00:16:23.839><c> doing</c><00:16:24.000><c> it.</c><00:16:24.560><c> Again,</c><00:16:25.120><c> these</c><00:16:25.440><c> are</c>
+
+00:16:25.670 --> 00:16:25.680 align:start position:0%
+on on on doing it. Again, these are
+ 
+
+00:16:25.680 --> 00:16:28.550 align:start position:0%
+on on on doing it. Again, these are
+these<00:16:26.000><c> are</c><00:16:26.399><c> these</c><00:16:26.639><c> are</c><00:16:26.880><c> things</c><00:16:27.120><c> that</c><00:16:27.360><c> are</c><00:16:27.519><c> not</c>
+
+00:16:28.550 --> 00:16:28.560 align:start position:0%
+these are these are things that are not
+ 
+
+00:16:28.560 --> 00:16:30.710 align:start position:0%
+these are these are things that are not
+necessarily<00:16:29.199><c> that</c><00:16:29.519><c> useful</c><00:16:29.839><c> to</c><00:16:30.000><c> the</c><00:16:30.240><c> indiv,</c>
+
+00:16:30.710 --> 00:16:30.720 align:start position:0%
+necessarily that useful to the indiv,
+ 
+
+00:16:30.720 --> 00:16:32.389 align:start position:0%
+necessarily that useful to the indiv,
+you<00:16:30.800><c> know,</c><00:16:30.959><c> to</c><00:16:31.120><c> the</c><00:16:31.279><c> individual</c><00:16:31.839><c> developer,</c>
+
+00:16:32.389 --> 00:16:32.399 align:start position:0%
+you know, to the individual developer,
+ 
+
+00:16:32.399 --> 00:16:34.310 align:start position:0%
+you know, to the individual developer,
+like<00:16:32.720><c> as</c><00:16:32.959><c> they're</c><00:16:33.199><c> going</c><00:16:33.360><c> about</c><00:16:33.600><c> their</c><00:16:33.839><c> day,</c>
+
+00:16:34.310 --> 00:16:34.320 align:start position:0%
+like as they're going about their day,
+ 
+
+00:16:34.320 --> 00:16:35.749 align:start position:0%
+like as they're going about their day,
+probably<00:16:34.639><c> they're</c><00:16:34.880><c> just</c><00:16:35.040><c> going</c><00:16:35.120><c> to</c><00:16:35.199><c> use</c><00:16:35.440><c> cloud</c>
+
+00:16:35.749 --> 00:16:35.759 align:start position:0%
+probably they're just going to use cloud
+ 
+
+00:16:35.759 --> 00:16:37.910 align:start position:0%
+probably they're just going to use cloud
+code.<00:16:36.240><c> But</c><00:16:36.399><c> if</c><00:16:36.560><c> you're</c><00:16:36.720><c> doing</c><00:16:36.880><c> this</c><00:16:37.040><c> at</c><00:16:37.279><c> scale</c>
+
+00:16:37.910 --> 00:16:37.920 align:start position:0%
+code. But if you're doing this at scale
+ 
+
+00:16:37.920 --> 00:16:40.389 align:start position:0%
+code. But if you're doing this at scale
+or<00:16:38.240><c> as</c><00:16:38.399><c> part</c><00:16:38.560><c> of</c><00:16:38.720><c> repeatable</c><00:16:39.279><c> processes</c><00:16:39.839><c> or</c><00:16:40.160><c> as</c>
+
+00:16:40.389 --> 00:16:40.399 align:start position:0%
+or as part of repeatable processes or as
+ 
+
+00:16:40.399 --> 00:16:43.269 align:start position:0%
+or as part of repeatable processes or as
+part<00:16:40.480><c> of</c><00:16:40.720><c> reacting</c><00:16:41.199><c> to</c><00:16:41.440><c> PRs</c><00:16:42.480><c> or</c><00:16:42.800><c> anything</c><00:16:43.040><c> like</c>
+
+00:16:43.269 --> 00:16:43.279 align:start position:0%
+part of reacting to PRs or anything like
+ 
+
+00:16:43.279 --> 00:16:44.949 align:start position:0%
+part of reacting to PRs or anything like
+that<00:16:43.759><c> uh</c><00:16:43.920><c> you</c><00:16:44.079><c> know</c><00:16:44.160><c> as</c><00:16:44.320><c> part</c><00:16:44.480><c> of</c><00:16:44.639><c> data</c>
+
+00:16:44.949 --> 00:16:44.959 align:start position:0%
+that uh you know as part of data
+ 
+
+00:16:44.959 --> 00:16:49.910 align:start position:0%
+that uh you know as part of data
+pipelines<00:16:45.680><c> becomes</c><00:16:46.079><c> super</c><00:16:46.399><c> super</c><00:16:46.800><c> useful.</c>
+
+00:16:49.910 --> 00:16:49.920 align:start position:0%
+ 
+ 
+
+00:16:49.920 --> 00:16:51.350 align:start position:0%
+ 
+I<00:16:50.079><c> want</c><00:16:50.160><c> to</c><00:16:50.320><c> leave</c><00:16:50.480><c> some</c><00:16:50.639><c> time</c><00:16:50.800><c> for</c><00:16:51.040><c> questions.</c>
+
+00:16:51.350 --> 00:16:51.360 align:start position:0%
+I want to leave some time for questions.
+ 
+
+00:16:51.360 --> 00:16:52.550 align:start position:0%
+I want to leave some time for questions.
+So<00:16:51.519><c> I'm</c><00:16:51.680><c> just</c><00:16:51.839><c> going</c><00:16:51.920><c> to</c><00:16:52.000><c> move</c><00:16:52.079><c> on</c><00:16:52.320><c> a</c><00:16:52.480><c> little</c>
+
+00:16:52.550 --> 00:16:52.560 align:start position:0%
+So I'm just going to move on a little
+ 
+
+00:16:52.560 --> 00:16:55.670 align:start position:0%
+So I'm just going to move on a little
+bit<00:16:52.959><c> uh</c><00:16:53.120><c> faster.</c><00:16:54.000><c> I</c><00:16:54.240><c> wanted</c><00:16:54.399><c> to</c><00:16:54.639><c> mention</c><00:16:54.880><c> that</c>
+
+00:16:55.670 --> 00:16:55.680 align:start position:0%
+bit uh faster. I wanted to mention that
+ 
+
+00:16:55.680 --> 00:16:58.870 align:start position:0%
+bit uh faster. I wanted to mention that
+uh<00:16:56.560><c> from</c><00:16:56.959><c> experience</c>
+
+00:16:58.870 --> 00:16:58.880 align:start position:0%
+uh from experience
+ 
+
+00:16:58.880 --> 00:17:01.350 align:start position:0%
+uh from experience
+um<00:17:00.320><c> one</c><00:17:00.480><c> of</c><00:17:00.560><c> the</c><00:17:00.639><c> things</c><00:17:00.800><c> that's</c><00:17:00.959><c> a</c><00:17:01.120><c> little</c><00:17:01.199><c> bit</c>
+
+00:17:01.350 --> 00:17:01.360 align:start position:0%
+um one of the things that's a little bit
+ 
+
+00:17:01.360 --> 00:17:03.189 align:start position:0%
+um one of the things that's a little bit
+tricky<00:17:01.600><c> when</c><00:17:01.839><c> you're</c><00:17:02.000><c> using</c><00:17:02.480><c> uh</c><00:17:02.560><c> cloud</c><00:17:02.959><c> code</c>
+
+00:17:03.189 --> 00:17:03.199 align:start position:0%
+tricky when you're using uh cloud code
+ 
+
+00:17:03.199 --> 00:17:05.189 align:start position:0%
+tricky when you're using uh cloud code
+SDK<00:17:03.680><c> is</c><00:17:03.920><c> kind</c><00:17:04.000><c> of</c><00:17:04.079><c> figuring</c><00:17:04.400><c> out</c><00:17:04.559><c> what</c><00:17:04.799><c> tools</c>
+
+00:17:05.189 --> 00:17:05.199 align:start position:0%
+SDK is kind of figuring out what tools
+ 
+
+00:17:05.199 --> 00:17:09.750 align:start position:0%
+SDK is kind of figuring out what tools
+you<00:17:05.439><c> need.</c><00:17:06.480><c> Um</c><00:17:07.600><c> however</c><00:17:08.959><c> an</c><00:17:09.199><c> option</c><00:17:09.439><c> that</c>
+
+00:17:09.750 --> 00:17:09.760 align:start position:0%
+you need. Um however an option that
+ 
+
+00:17:09.760 --> 00:17:11.829 align:start position:0%
+you need. Um however an option that
+doesn't<00:17:10.400><c> I</c><00:17:10.559><c> think</c><00:17:10.720><c> get</c><00:17:10.959><c> enough</c><00:17:11.199><c> love</c><00:17:11.439><c> or</c><00:17:11.679><c> get</c>
+
+00:17:11.829 --> 00:17:11.839 align:start position:0%
+doesn't I think get enough love or get
+ 
+
+00:17:11.839 --> 00:17:13.029 align:start position:0%
+doesn't I think get enough love or get
+mentioned<00:17:12.319><c> especially</c><00:17:12.640><c> when</c><00:17:12.799><c> you're</c>
+
+00:17:13.029 --> 00:17:13.039 align:start position:0%
+mentioned especially when you're
+ 
+
+00:17:13.039 --> 00:17:15.110 align:start position:0%
+mentioned especially when you're
+prototyping<00:17:13.919><c> is</c><00:17:14.160><c> you</c><00:17:14.319><c> can</c><00:17:14.400><c> just</c><00:17:14.559><c> say</c>
+
+00:17:15.110 --> 00:17:15.120 align:start position:0%
+prototyping is you can just say
+ 
+
+00:17:15.120 --> 00:17:17.110 align:start position:0%
+prototyping is you can just say
+dangerously<00:17:15.760><c> skip</c><00:17:16.079><c> permissions</c><00:17:16.640><c> which</c><00:17:16.959><c> just</c>
+
+00:17:17.110 --> 00:17:17.120 align:start position:0%
+dangerously skip permissions which just
+ 
+
+00:17:17.120 --> 00:17:19.909 align:start position:0%
+dangerously skip permissions which just
+kind<00:17:17.280><c> of</c><00:17:17.360><c> lets</c><00:17:17.600><c> it</c><00:17:17.760><c> do</c><00:17:17.919><c> whatever</c><00:17:18.160><c> it</c><00:17:18.400><c> wants.</c><00:17:19.600><c> uh</c>
+
+00:17:19.909 --> 00:17:19.919 align:start position:0%
+kind of lets it do whatever it wants. uh
+ 
+
+00:17:19.919 --> 00:17:22.470 align:start position:0%
+kind of lets it do whatever it wants. uh
+and<00:17:21.039><c> you</c><00:17:21.199><c> know</c><00:17:21.280><c> when</c><00:17:21.520><c> you're</c><00:17:21.679><c> prototyping</c><00:17:22.240><c> and</c>
+
+00:17:22.470 --> 00:17:22.480 align:start position:0%
+and you know when you're prototyping and
+ 
+
+00:17:22.480 --> 00:17:23.909 align:start position:0%
+and you know when you're prototyping and
+figuring<00:17:22.720><c> out</c><00:17:22.959><c> how</c><00:17:23.360><c> you</c><00:17:23.439><c> know</c><00:17:23.600><c> how</c><00:17:23.760><c> you're</c>
+
+00:17:23.909 --> 00:17:23.919 align:start position:0%
+figuring out how you know how you're
+ 
+
+00:17:23.919 --> 00:17:25.110 align:start position:0%
+figuring out how you know how you're
+going<00:17:24.000><c> to</c><00:17:24.079><c> use</c><00:17:24.160><c> your</c><00:17:24.400><c> coding</c><00:17:24.640><c> agent</c><00:17:24.959><c> that's</c>
+
+00:17:25.110 --> 00:17:25.120 align:start position:0%
+going to use your coding agent that's
+ 
+
+00:17:25.120 --> 00:17:27.990 align:start position:0%
+going to use your coding agent that's
+often<00:17:25.520><c> very</c><00:17:25.760><c> useful</c><00:17:26.880><c> and</c><00:17:27.120><c> as</c><00:17:27.360><c> I</c><00:17:27.600><c> was</c><00:17:27.760><c> kind</c><00:17:27.919><c> of</c>
+
+00:17:27.990 --> 00:17:28.000 align:start position:0%
+often very useful and as I was kind of
+ 
+
+00:17:28.000 --> 00:17:29.990 align:start position:0%
+often very useful and as I was kind of
+giving<00:17:28.240><c> some</c><00:17:28.480><c> initial</c><00:17:28.880><c> versions</c><00:17:29.200><c> of</c><00:17:29.440><c> the</c><00:17:29.760><c> this</c>
+
+00:17:29.990 --> 00:17:30.000 align:start position:0%
+giving some initial versions of the this
+ 
+
+00:17:30.000 --> 00:17:31.830 align:start position:0%
+giving some initial versions of the this
+talk<00:17:30.160><c> to</c><00:17:30.320><c> my</c><00:17:30.559><c> colleagues</c><00:17:30.880><c> they</c><00:17:31.120><c> said</c><00:17:31.280><c> hey</c>
+
+00:17:31.830 --> 00:17:31.840 align:start position:0%
+talk to my colleagues they said hey
+ 
+
+00:17:31.840 --> 00:17:33.110 align:start position:0%
+talk to my colleagues they said hey
+would<00:17:32.080><c> probably</c><00:17:32.240><c> be</c><00:17:32.400><c> useful</c><00:17:32.640><c> to</c><00:17:32.880><c> put</c><00:17:32.960><c> an</c>
+
+00:17:33.110 --> 00:17:33.120 align:start position:0%
+would probably be useful to put an
+ 
+
+00:17:33.120 --> 00:17:34.630 align:start position:0%
+would probably be useful to put an
+example<00:17:33.520><c> prompt</c><00:17:33.840><c> of</c><00:17:34.000><c> what</c><00:17:34.160><c> it</c><00:17:34.320><c> looks</c><00:17:34.480><c> like</c>
+
+00:17:34.630 --> 00:17:34.640 align:start position:0%
+example prompt of what it looks like
+ 
+
+00:17:34.640 --> 00:17:37.909 align:start position:0%
+example prompt of what it looks like
+when<00:17:34.960><c> you</c><00:17:35.280><c> include</c><00:17:35.679><c> a</c><00:17:35.840><c> coding</c><00:17:36.160><c> agent</c><00:17:37.039><c> in</c><00:17:37.600><c> uh</c><00:17:37.760><c> in</c>
+
+00:17:37.909 --> 00:17:37.919 align:start position:0%
+when you include a coding agent in uh in
+ 
+
+00:17:37.919 --> 00:17:40.630 align:start position:0%
+when you include a coding agent in uh in
+your<00:17:38.080><c> workflow.</c><00:17:38.720><c> So</c><00:17:39.679><c> uh</c><00:17:39.760><c> I</c><00:17:40.000><c> put</c><00:17:40.160><c> an</c><00:17:40.320><c> example</c>
+
+00:17:40.630 --> 00:17:40.640 align:start position:0%
+your workflow. So uh I put an example
+ 
+
+00:17:40.640 --> 00:17:43.190 align:start position:0%
+your workflow. So uh I put an example
+prompt<00:17:40.960><c> in</c><00:17:41.120><c> there.</c><00:17:41.919><c> Uh</c><00:17:42.240><c> use</c><00:17:42.480><c> your</c><00:17:42.640><c> code</c><00:17:42.799><c> agent</c>
+
+00:17:43.190 --> 00:17:43.200 align:start position:0%
+prompt in there. Uh use your code agent
+ 
+
+00:17:43.200 --> 00:17:44.789 align:start position:0%
+prompt in there. Uh use your code agent
+tool<00:17:43.440><c> function</c><00:17:43.760><c> to</c><00:17:44.000><c> raise</c><00:17:44.240><c> the</c><00:17:44.480><c> branch</c>
+
+00:17:44.789 --> 00:17:44.799 align:start position:0%
+tool function to raise the branch
+ 
+
+00:17:44.799 --> 00:17:46.549 align:start position:0%
+tool function to raise the branch
+coverage<00:17:45.200><c> level</c><00:17:45.520><c> of</c><00:17:45.760><c> the</c><00:17:45.919><c> following</c><00:17:46.240><c> test</c>
+
+00:17:46.549 --> 00:17:46.559 align:start position:0%
+coverage level of the following test
+ 
+
+00:17:46.559 --> 00:17:49.590 align:start position:0%
+coverage level of the following test
+above<00:17:46.880><c> 90%.</c><00:17:48.160><c> After</c><00:17:48.400><c> each</c><00:17:48.640><c> modification</c><00:17:49.280><c> run</c>
+
+00:17:49.590 --> 00:17:49.600 align:start position:0%
+above 90%. After each modification run
+ 
+
+00:17:49.600 --> 00:17:51.909 align:start position:0%
+above 90%. After each modification run
+rake<00:17:50.160><c> test</c><00:17:50.480><c> with</c><00:17:50.720><c> coverage</c><00:17:51.039><c> p</c><00:17:51.360><c> you</c><00:17:51.520><c> know</c><00:17:51.679><c> path</c>
+
+00:17:51.909 --> 00:17:51.919 align:start position:0%
+rake test with coverage p you know path
+ 
+
+00:17:51.919 --> 00:17:59.029 align:start position:0%
+rake test with coverage p you know path
+to<00:17:52.080><c> the</c><00:17:52.240><c> test</c><00:17:52.640><c> etc.</c><00:17:52.880><c> You</c><00:17:53.039><c> get</c><00:17:53.200><c> the</c><00:17:53.360><c> picture.</c>
+
+00:17:59.029 --> 00:17:59.039 align:start position:0%
+ 
+ 
+
+00:17:59.039 --> 00:18:00.950 align:start position:0%
+ 
+So<00:17:59.360><c> finally</c>
+
+00:18:00.950 --> 00:18:00.960 align:start position:0%
+So finally
+ 
+
+00:18:00.960 --> 00:18:02.230 align:start position:0%
+So finally
+hopefully<00:18:01.280><c> you've</c><00:18:01.760><c> liked</c><00:18:02.000><c> this</c>
+
+00:18:02.230 --> 00:18:02.240 align:start position:0%
+hopefully you've liked this
+ 
+
+00:18:02.240 --> 00:18:04.390 align:start position:0%
+hopefully you've liked this
+introduction.<00:18:02.799><c> I</c><00:18:03.120><c> know</c><00:18:03.360><c> I</c><00:18:03.520><c> know</c><00:18:03.679><c> that</c><00:18:04.160><c> maybe</c>
+
+00:18:04.390 --> 00:18:04.400 align:start position:0%
+introduction. I know I know that maybe
+ 
+
+00:18:04.400 --> 00:18:05.750 align:start position:0%
+introduction. I know I know that maybe
+to<00:18:04.559><c> some</c><00:18:04.720><c> of</c><00:18:04.799><c> you</c><00:18:04.960><c> this</c><00:18:05.200><c> might</c><00:18:05.360><c> seem</c><00:18:05.520><c> a</c><00:18:05.679><c> little</c>
+
+00:18:05.750 --> 00:18:05.760 align:start position:0%
+to some of you this might seem a little
+ 
+
+00:18:05.760 --> 00:18:08.310 align:start position:0%
+to some of you this might seem a little
+bit<00:18:05.919><c> boring</c><00:18:06.160><c> but</c><00:18:06.400><c> to</c><00:18:06.559><c> us</c><00:18:06.799><c> kind</c><00:18:06.960><c> of</c><00:18:07.120><c> making</c><00:18:08.000><c> that</c>
+
+00:18:08.310 --> 00:18:08.320 align:start position:0%
+bit boring but to us kind of making that
+ 
+
+00:18:08.320 --> 00:18:10.789 align:start position:0%
+bit boring but to us kind of making that
+discovery<00:18:08.880><c> that</c><00:18:09.919><c> interle</c><00:18:10.559><c> these</c>
+
+00:18:10.789 --> 00:18:10.799 align:start position:0%
+discovery that interle these
+ 
+
+00:18:10.799 --> 00:18:13.270 align:start position:0%
+discovery that interle these
+deterministic<00:18:11.600><c> and</c><00:18:11.840><c> non-deterministic</c>
+
+00:18:13.270 --> 00:18:13.280 align:start position:0%
+deterministic and non-deterministic
+ 
+
+00:18:13.280 --> 00:18:15.830 align:start position:0%
+deterministic and non-deterministic
+kinds<00:18:13.520><c> of</c><00:18:13.679><c> processes</c><00:18:14.240><c> together</c><00:18:15.440><c> uh</c><00:18:15.600><c> and</c>
+
+00:18:15.830 --> 00:18:15.840 align:start position:0%
+kinds of processes together uh and
+ 
+
+00:18:15.840 --> 00:18:17.590 align:start position:0%
+kinds of processes together uh and
+leveraging<00:18:16.240><c> the</c><00:18:16.480><c> power</c><00:18:16.640><c> of</c><00:18:16.799><c> cloud</c><00:18:17.039><c> code</c><00:18:17.280><c> was</c>
+
+00:18:17.590 --> 00:18:17.600 align:start position:0%
+leveraging the power of cloud code was
+ 
+
+00:18:17.600 --> 00:18:20.870 align:start position:0%
+leveraging the power of cloud code was
+actually<00:18:17.840><c> a</c><00:18:18.080><c> magical</c><00:18:18.559><c> com</c><00:18:19.039><c> uh</c><00:18:19.440><c> combination</c><00:18:20.640><c> is</c>
+
+00:18:20.870 --> 00:18:20.880 align:start position:0%
+actually a magical com uh combination is
+ 
+
+00:18:20.880 --> 00:18:23.909 align:start position:0%
+actually a magical com uh combination is
+taking<00:18:21.120><c> off</c><00:18:21.280><c> like</c><00:18:21.520><c> wildfire</c><00:18:22.000><c> within</c><00:18:22.320><c> Shopify</c>
+
+00:18:23.909 --> 00:18:23.919 align:start position:0%
+taking off like wildfire within Shopify
+ 
+
+00:18:23.919 --> 00:18:25.590 align:start position:0%
+taking off like wildfire within Shopify
+um<00:18:24.320><c> you</c><00:18:24.480><c> know</c><00:18:24.640><c> this</c><00:18:24.799><c> is</c><00:18:24.960><c> something</c><00:18:25.200><c> we</c><00:18:25.440><c> just</c>
+
+00:18:25.590 --> 00:18:25.600 align:start position:0%
+um you know this is something we just
+ 
+
+00:18:25.600 --> 00:18:28.230 align:start position:0%
+um you know this is something we just
+launched<00:18:26.799><c> we've</c><00:18:27.120><c> had</c><00:18:27.200><c> it</c><00:18:27.440><c> internally</c><00:18:28.160><c> uh</c>
+
+00:18:28.230 --> 00:18:28.240 align:start position:0%
+launched we've had it internally uh
+ 
+
+00:18:28.240 --> 00:18:29.909 align:start position:0%
+launched we've had it internally uh
+within<00:18:28.640><c> our</c><00:18:28.880><c> development</c><00:18:29.520><c> kind</c><00:18:29.760><c> of</c>
+
+00:18:29.909 --> 00:18:29.919 align:start position:0%
+within our development kind of
+ 
+
+00:18:29.919 --> 00:18:31.590 align:start position:0%
+within our development kind of
+environment<00:18:30.480><c> for</c><00:18:30.720><c> test</c><00:18:31.039><c> grading</c><00:18:31.360><c> and</c>
+
+00:18:31.590 --> 00:18:31.600 align:start position:0%
+environment for test grading and
+ 
+
+00:18:31.600 --> 00:18:33.190 align:start position:0%
+environment for test grading and
+optimization
+
+00:18:33.190 --> 00:18:33.200 align:start position:0%
+optimization
+ 
+
+00:18:33.200 --> 00:18:36.470 align:start position:0%
+optimization
+probably<00:18:33.520><c> for</c><00:18:34.240><c> five</c><00:18:34.480><c> or</c><00:18:34.640><c> 6</c><00:18:34.880><c> weeks</c><00:18:35.120><c> now</c><00:18:36.000><c> and</c><00:18:36.240><c> we</c>
+
+00:18:36.470 --> 00:18:36.480 align:start position:0%
+probably for five or 6 weeks now and we
+ 
+
+00:18:36.480 --> 00:18:38.070 align:start position:0%
+probably for five or 6 weeks now and we
+launched<00:18:36.720><c> it</c><00:18:36.880><c> as</c><00:18:37.039><c> open</c><00:18:37.280><c> source</c><00:18:37.600><c> I</c><00:18:37.760><c> think</c><00:18:37.919><c> two</c>
+
+00:18:38.070 --> 00:18:38.080 align:start position:0%
+launched it as open source I think two
+ 
+
+00:18:38.080 --> 00:18:40.470 align:start position:0%
+launched it as open source I think two
+or<00:18:38.240><c> 3</c><00:18:38.480><c> weeks</c><00:18:38.640><c> ago</c><00:18:39.440><c> and</c><00:18:39.679><c> it's</c><00:18:39.919><c> starting</c><00:18:40.160><c> to</c><00:18:40.320><c> take</c>
+
+00:18:40.470 --> 00:18:40.480 align:start position:0%
+or 3 weeks ago and it's starting to take
+ 
+
+00:18:40.480 --> 00:18:42.549 align:start position:0%
+or 3 weeks ago and it's starting to take
+off<00:18:40.640><c> like</c><00:18:40.880><c> wildfire</c><00:18:41.520><c> at</c><00:18:41.760><c> this</c><00:18:41.919><c> point</c><00:18:42.160><c> now</c><00:18:42.320><c> that</c>
+
+00:18:42.549 --> 00:18:42.559 align:start position:0%
+off like wildfire at this point now that
+ 
+
+00:18:42.559 --> 00:18:43.830 align:start position:0%
+off like wildfire at this point now that
+people<00:18:42.799><c> realize</c><00:18:43.200><c> hey</c><00:18:43.440><c> there's</c><00:18:43.600><c> a</c>
+
+00:18:43.830 --> 00:18:43.840 align:start position:0%
+people realize hey there's a
+ 
+
+00:18:43.840 --> 00:18:46.549 align:start position:0%
+people realize hey there's a
+standardized<00:18:44.320><c> solution</c><00:18:45.600><c> uh</c><00:18:45.760><c> also</c><00:18:46.080><c> because</c><00:18:46.320><c> of</c>
+
+00:18:46.549 --> 00:18:46.559 align:start position:0%
+standardized solution uh also because of
+ 
+
+00:18:46.559 --> 00:18:48.390 align:start position:0%
+standardized solution uh also because of
+time<00:18:46.880><c> pressure</c><00:18:47.360><c> I</c><00:18:47.600><c> wasn't</c><00:18:47.840><c> able</c><00:18:48.000><c> to</c><00:18:48.080><c> show</c><00:18:48.240><c> you</c>
+
+00:18:48.390 --> 00:18:48.400 align:start position:0%
+time pressure I wasn't able to show you
+ 
+
+00:18:48.400 --> 00:18:49.909 align:start position:0%
+time pressure I wasn't able to show you
+all<00:18:48.640><c> the</c><00:18:48.799><c> features</c><00:18:49.039><c> of</c><00:18:49.280><c> roast</c><00:18:49.600><c> it</c><00:18:49.760><c> actually</c>
+
+00:18:49.909 --> 00:18:49.919 align:start position:0%
+all the features of roast it actually
+ 
+
+00:18:49.919 --> 00:18:53.430 align:start position:0%
+all the features of roast it actually
+has<00:18:50.080><c> a</c><00:18:50.320><c> lot</c><00:18:50.400><c> of</c><00:18:50.559><c> cool</c><00:18:50.880><c> things</c><00:18:52.160><c> uh</c><00:18:52.559><c> like</c><00:18:53.120><c> just</c>
+
+00:18:53.430 --> 00:18:53.440 align:start position:0%
+has a lot of cool things uh like just
+ 
+
+00:18:53.440 --> 00:18:55.190 align:start position:0%
+has a lot of cool things uh like just
+being<00:18:53.600><c> able</c><00:18:53.760><c> to</c><00:18:53.919><c> declare</c><00:18:54.320><c> inline</c><00:18:54.799><c> prompts</c>
+
+00:18:55.190 --> 00:18:55.200 align:start position:0%
+being able to declare inline prompts
+ 
+
+00:18:55.200 --> 00:18:58.470 align:start position:0%
+being able to declare inline prompts
+within<00:18:55.520><c> your</c><00:18:55.679><c> workflows</c><00:18:56.960><c> uh</c><00:18:57.200><c> being</c><00:18:57.520><c> able</c><00:18:57.679><c> to</c>
+
+00:18:58.470 --> 00:18:58.480 align:start position:0%
+within your workflows uh being able to
+ 
+
+00:18:58.480 --> 00:19:01.750 align:start position:0%
+within your workflows uh being able to
+declare<00:18:58.960><c> inline</c><00:18:59.600><c> uh</c><00:19:00.160><c> bash</c><00:19:00.559><c> commands</c>
+
+00:19:01.750 --> 00:19:01.760 align:start position:0%
+declare inline uh bash commands
+ 
+
+00:19:01.760 --> 00:19:03.270 align:start position:0%
+declare inline uh bash commands
+Uh,<00:19:02.559><c> and</c><00:19:02.720><c> it</c><00:19:02.880><c> has</c><00:19:02.960><c> a</c><00:19:03.120><c> lot</c><00:19:03.200><c> of</c>
+
+00:19:03.270 --> 00:19:03.280 align:start position:0%
+Uh, and it has a lot of
+ 
+
+00:19:03.280 --> 00:19:05.110 align:start position:0%
+Uh, and it has a lot of
+conventionoriented<00:19:04.160><c> things.</c><00:19:04.400><c> So,</c><00:19:04.559><c> if</c><00:19:04.720><c> anyone</c>
+
+00:19:05.110 --> 00:19:05.120 align:start position:0%
+conventionoriented things. So, if anyone
+ 
+
+00:19:05.120 --> 00:19:06.470 align:start position:0%
+conventionoriented things. So, if anyone
+raise<00:19:05.280><c> your</c><00:19:05.440><c> hand</c><00:19:05.600><c> if</c><00:19:05.760><c> you've</c><00:19:05.919><c> ever</c><00:19:06.080><c> used</c><00:19:06.240><c> Ruby</c>
+
+00:19:06.470 --> 00:19:06.480 align:start position:0%
+raise your hand if you've ever used Ruby
+ 
+
+00:19:06.480 --> 00:19:09.350 align:start position:0%
+raise your hand if you've ever used Ruby
+on<00:19:06.720><c> Rails</c><00:19:06.960><c> or</c><00:19:07.120><c> you</c><00:19:07.200><c> like</c><00:19:07.360><c> Ruby</c><00:19:07.679><c> on</c><00:19:07.919><c> Rails.</c><00:19:08.720><c> Yay.</c>
+
+00:19:09.350 --> 00:19:09.360 align:start position:0%
+on Rails or you like Ruby on Rails. Yay.
+ 
+
+00:19:09.360 --> 00:19:10.630 align:start position:0%
+on Rails or you like Ruby on Rails. Yay.
+All right,<00:19:09.679><c> we</c><00:19:09.840><c> got</c><00:19:10.000><c> some</c><00:19:10.240><c> people</c><00:19:10.320><c> in</c><00:19:10.559><c> the</c>
+
+00:19:10.630 --> 00:19:10.640 align:start position:0%
+All right, we got some people in the
+ 
+
+00:19:10.640 --> 00:19:13.510 align:start position:0%
+All right, we got some people in the
+house.<00:19:10.960><c> So,</c><00:19:11.919><c> this</c><00:19:12.240><c> I'm</c><00:19:12.400><c> I'm</c><00:19:12.640><c> a</c><00:19:12.799><c> Rails</c><00:19:13.120><c> guy.</c><00:19:13.360><c> I</c>
+
+00:19:13.510 --> 00:19:13.520 align:start position:0%
+house. So, this I'm I'm a Rails guy. I
+ 
+
+00:19:13.520 --> 00:19:15.029 align:start position:0%
+house. So, this I'm I'm a Rails guy. I
+wrote<00:19:13.679><c> the</c><00:19:13.760><c> book</c><00:19:13.919><c> The</c><00:19:14.080><c> Rails</c><00:19:14.400><c> way</c><00:19:14.640><c> back</c><00:19:14.720><c> in</c><00:19:14.880><c> the</c>
+
+00:19:15.029 --> 00:19:15.039 align:start position:0%
+wrote the book The Rails way back in the
+ 
+
+00:19:15.039 --> 00:19:17.430 align:start position:0%
+wrote the book The Rails way back in the
+day<00:19:15.600><c> and</c><00:19:15.760><c> I</c><00:19:16.000><c> really</c><00:19:16.160><c> like</c><00:19:16.320><c> Ruby</c><00:19:16.640><c> on</c><00:19:16.799><c> Rails</c><00:19:17.200><c> and</c>
+
+00:19:17.430 --> 00:19:17.440 align:start position:0%
+day and I really like Ruby on Rails and
+ 
+
+00:19:17.440 --> 00:19:19.430 align:start position:0%
+day and I really like Ruby on Rails and
+it's<00:19:17.760><c> takes</c><00:19:18.000><c> a</c><00:19:18.160><c> convention</c><00:19:18.960><c> oriented</c>
+
+00:19:19.430 --> 00:19:19.440 align:start position:0%
+it's takes a convention oriented
+ 
+
+00:19:19.440 --> 00:19:20.870 align:start position:0%
+it's takes a convention oriented
+approach.<00:19:20.080><c> That's</c><00:19:20.320><c> kind</c><00:19:20.400><c> of</c><00:19:20.480><c> what</c><00:19:20.640><c> you</c><00:19:20.799><c> get</c>
+
+00:19:20.870 --> 00:19:20.880 align:start position:0%
+approach. That's kind of what you get
+ 
+
+00:19:20.880 --> 00:19:23.350 align:start position:0%
+approach. That's kind of what you get
+with<00:19:21.120><c> Rast.</c><00:19:22.240><c> So</c><00:19:22.480><c> it</c><00:19:22.640><c> has</c><00:19:22.799><c> things</c><00:19:23.039><c> like</c><00:19:23.200><c> the</c>
+
+00:19:23.350 --> 00:19:23.360 align:start position:0%
+with Rast. So it has things like the
+ 
+
+00:19:23.360 --> 00:19:25.029 align:start position:0%
+with Rast. So it has things like the
+ability<00:19:23.679><c> to</c><00:19:23.840><c> define</c><00:19:24.160><c> your</c><00:19:24.400><c> prompts</c><00:19:24.720><c> and</c><00:19:24.880><c> then</c>
+
+00:19:25.029 --> 00:19:25.039 align:start position:0%
+ability to define your prompts and then
+ 
+
+00:19:25.039 --> 00:19:28.470 align:start position:0%
+ability to define your prompts and then
+put<00:19:25.200><c> a</c><00:19:25.679><c> output</c><00:19:26.240><c> template</c><00:19:26.799><c> alongside</c><00:19:27.440><c> it</c><00:19:28.160><c> where</c>
+
+00:19:28.470 --> 00:19:28.480 align:start position:0%
+put a output template alongside it where
+ 
+
+00:19:28.480 --> 00:19:30.070 align:start position:0%
+put a output template alongside it where
+you<00:19:28.720><c> you</c><00:19:28.880><c> know</c><00:19:29.039><c> you're</c><00:19:29.280><c> able</c><00:19:29.520><c> to</c><00:19:29.679><c> transform</c>
+
+00:19:30.070 --> 00:19:30.080 align:start position:0%
+you you know you're able to transform
+ 
+
+00:19:30.080 --> 00:19:32.870 align:start position:0%
+you you know you're able to transform
+the<00:19:30.320><c> output</c><00:19:30.960><c> using</c><00:19:31.360><c> ERB.</c><00:19:32.320><c> Very</c><00:19:32.559><c> very</c>
+
+00:19:32.870 --> 00:19:32.880 align:start position:0%
+the output using ERB. Very very
+ 
+
+00:19:32.880 --> 00:19:34.870 align:start position:0%
+the output using ERB. Very very
+Rails-like.<00:19:33.520><c> So</c><00:19:33.679><c> if</c><00:19:33.840><c> you</c><00:19:33.919><c> like</c><00:19:34.080><c> Ruby</c><00:19:34.320><c> on</c><00:19:34.559><c> Rails</c>
+
+00:19:34.870 --> 00:19:34.880 align:start position:0%
+Rails-like. So if you like Ruby on Rails
+ 
+
+00:19:34.880 --> 00:19:37.909 align:start position:0%
+Rails-like. So if you like Ruby on Rails
+I<00:19:35.039><c> think</c><00:19:35.120><c> you'll</c><00:19:35.360><c> like</c><00:19:35.520><c> Rast.</c><00:19:36.960><c> Uh</c><00:19:37.520><c> it</c><00:19:37.679><c> looks</c>
+
+00:19:37.909 --> 00:19:37.919 align:start position:0%
+I think you'll like Rast. Uh it looks
+ 
+
+00:19:37.919 --> 00:19:39.350 align:start position:0%
+I think you'll like Rast. Uh it looks
+like<00:19:38.000><c> we</c><00:19:38.240><c> have</c><00:19:38.320><c> about</c><00:19:38.559><c> four</c><00:19:38.880><c> minutes</c><00:19:39.039><c> for</c>
+
+00:19:39.350 --> 00:19:39.360 align:start position:0%
+like we have about four minutes for
+ 
+
+00:19:39.360 --> 00:19:41.750 align:start position:0%
+like we have about four minutes for
+questions.<00:19:40.000><c> So</c><00:19:40.240><c> if</c><00:19:40.400><c> anyone</c><00:19:40.799><c> wants</c><00:19:41.039><c> to</c><00:19:41.440><c> step</c><00:19:41.600><c> up</c>
+
+00:19:41.750 --> 00:19:41.760 align:start position:0%
+questions. So if anyone wants to step up
+ 
+
+00:19:41.760 --> 00:19:44.070 align:start position:0%
+questions. So if anyone wants to step up
+to<00:19:41.919><c> the</c><00:19:42.080><c> mic,</c>
+
+00:19:44.070 --> 00:19:44.080 align:start position:0%
+to the mic,
+ 
+
+00:19:44.080 --> 00:19:46.080 align:start position:0%
+to the mic,
+give<00:19:44.240><c> you</c><00:19:44.400><c> a</c><00:19:44.640><c> chance.</c>
+
+00:19:46.080 --> 00:19:46.090 align:start position:0%
+give you a chance.
+ 
+
+00:19:46.090 --> 00:19:52.950 align:start position:0%
+give you a chance.
+[Applause]
+
+00:19:52.950 --> 00:19:52.960 align:start position:0%
+[Applause]
+ 
+
+00:19:52.960 --> 00:19:56.630 align:start position:0%
+[Applause]
+&gt;&gt; Have<00:19:53.200><c> you</c><00:19:53.360><c> tried</c><00:19:54.720><c> agent</c><00:19:55.600><c> generating</c><00:19:56.160><c> Python</c>
+
+00:19:56.630 --> 00:19:56.640 align:start position:0%
+&gt;&gt; Have you tried agent generating Python
+ 
+
+00:19:56.640 --> 00:20:01.350 align:start position:0%
+&gt;&gt; Have you tried agent generating Python
+code<00:19:57.120><c> to</c><00:19:57.360><c> engage</c><00:19:57.919><c> agent?</c>
+
+00:20:01.350 --> 00:20:01.360 align:start position:0%
+ 
+ 
+
+00:20:01.360 --> 00:20:02.950 align:start position:0%
+ 
+&gt;&gt; Well,<00:20:01.679><c> first</c><00:20:01.840><c> of</c><00:20:01.919><c> all,</c><00:20:02.160><c> no</c><00:20:02.400><c> because</c><00:20:02.559><c> I</c><00:20:02.799><c> don't</c>
+
+00:20:02.950 --> 00:20:02.960 align:start position:0%
+&gt;&gt; Well, first of all, no because I don't
+ 
+
+00:20:02.960 --> 00:20:05.909 align:start position:0%
+&gt;&gt; Well, first of all, no because I don't
+write<00:20:03.200><c> Python</c><00:20:04.160><c> in</c><00:20:04.400><c> principle.</c><00:20:05.039><c> But</c><00:20:05.280><c> the</c><00:20:05.760><c> have</c>
+
+00:20:05.909 --> 00:20:05.919 align:start position:0%
+write Python in principle. But the have
+ 
+
+00:20:05.919 --> 00:20:09.510 align:start position:0%
+write Python in principle. But the have
+I<00:20:06.080><c> tried</c><00:20:06.400><c> agent</c><00:20:07.039><c> generated</c><00:20:07.679><c> code</c><00:20:08.320><c> to</c><00:20:08.960><c> invoke</c>
+
+00:20:09.510 --> 00:20:09.520 align:start position:0%
+I tried agent generated code to invoke
+ 
+
+00:20:09.520 --> 00:20:10.870 align:start position:0%
+I tried agent generated code to invoke
+an<00:20:09.679><c> agent?</c>
+
+00:20:10.870 --> 00:20:10.880 align:start position:0%
+an agent?
+ 
+
+00:20:10.880 --> 00:20:13.029 align:start position:0%
+an agent?
+&gt;&gt; Correct.<00:20:11.200><c> Yes.</c><00:20:11.440><c> So</c><00:20:11.600><c> basically</c><00:20:11.919><c> using</c><00:20:12.240><c> Python</c>
+
+00:20:13.029 --> 00:20:13.039 align:start position:0%
+&gt;&gt; Correct. Yes. So basically using Python
+ 
+
+00:20:13.039 --> 00:20:15.430 align:start position:0%
+&gt;&gt; Correct. Yes. So basically using Python
+uh<00:20:13.200><c> either</c><00:20:13.600><c> in</c><00:20:13.840><c> your</c><00:20:14.000><c> interpreter</c><00:20:14.559><c> or</c><00:20:14.799><c> in</c><00:20:15.120><c> code</c>
+
+00:20:15.430 --> 00:20:15.440 align:start position:0%
+uh either in your interpreter or in code
+ 
+
+00:20:15.440 --> 00:20:19.110 align:start position:0%
+uh either in your interpreter or in code
+execution<00:20:16.720><c> uh</c><00:20:16.880><c> to</c><00:20:17.120><c> orchestrate</c><00:20:18.000><c> sub</c><00:20:18.240><c> agents</c>
+
+00:20:19.110 --> 00:20:19.120 align:start position:0%
+execution uh to orchestrate sub agents
+ 
+
+00:20:19.120 --> 00:20:20.950 align:start position:0%
+execution uh to orchestrate sub agents
+um<00:20:19.280><c> and</c><00:20:19.600><c> through</c><00:20:19.760><c> that</c><00:20:20.000><c> do</c><00:20:20.240><c> the</c><00:20:20.400><c> same</c><00:20:20.640><c> same</c>
+
+00:20:20.950 --> 00:20:20.960 align:start position:0%
+um and through that do the same same
+ 
+
+00:20:20.960 --> 00:20:22.710 align:start position:0%
+um and through that do the same same
+things<00:20:21.120><c> as</c><00:20:21.360><c> you</c><00:20:21.520><c> do</c><00:20:21.679><c> like</c><00:20:21.840><c> migrations</c><00:20:22.400><c> and</c>
+
+00:20:22.710 --> 00:20:22.720 align:start position:0%
+things as you do like migrations and
+ 
+
+00:20:22.720 --> 00:20:24.630 align:start position:0%
+things as you do like migrations and
+test<00:20:23.039><c> coverage</c><00:20:23.280><c> and</c><00:20:23.520><c> whatnot.</c>
+
+00:20:24.630 --> 00:20:24.640 align:start position:0%
+test coverage and whatnot.
+ 
+
+00:20:24.640 --> 00:20:27.750 align:start position:0%
+test coverage and whatnot.
+&gt;&gt; No.<00:20:25.919><c> And</c>
+
+00:20:27.750 --> 00:20:27.760 align:start position:0%
+&gt;&gt; No. And
+ 
+
+00:20:27.760 --> 00:20:30.230 align:start position:0%
+&gt;&gt; No. And
+if<00:20:28.000><c> I</c><00:20:28.240><c> understand</c><00:20:28.640><c> the</c><00:20:28.880><c> the</c><00:20:29.520><c> thrust</c><00:20:29.840><c> of</c><00:20:30.000><c> your</c>
+
+00:20:30.230 --> 00:20:30.240 align:start position:0%
+if I understand the the thrust of your
+ 
+
+00:20:30.240 --> 00:20:32.470 align:start position:0%
+if I understand the the thrust of your
+question<00:20:30.799><c> correctly,</c><00:20:31.520><c> I'm</c><00:20:31.760><c> not</c><00:20:31.919><c> I'm</c><00:20:32.240><c> not</c><00:20:32.400><c> sure</c>
+
+00:20:32.470 --> 00:20:32.480 align:start position:0%
+question correctly, I'm not I'm not sure
+ 
+
+00:20:32.480 --> 00:20:35.190 align:start position:0%
+question correctly, I'm not I'm not sure
+that<00:20:32.720><c> we</c><00:20:32.880><c> w</c><00:20:33.280><c> we</c><00:20:33.600><c> would</c><00:20:33.840><c> in</c><00:20:34.080><c> the</c><00:20:34.240><c> context</c><00:20:34.640><c> of</c><00:20:34.799><c> of</c>
+
+00:20:35.190 --> 00:20:35.200 align:start position:0%
+that we w we would in the context of of
+ 
+
+00:20:35.200 --> 00:20:37.669 align:start position:0%
+that we w we would in the context of of
+doing<00:20:35.520><c> roast.</c><00:20:36.400><c> So</c><00:20:36.720><c> the</c><00:20:37.039><c> direction</c><00:20:37.280><c> that</c><00:20:37.520><c> we're</c>
+
+00:20:37.669 --> 00:20:37.679 align:start position:0%
+doing roast. So the direction that we're
+ 
+
+00:20:37.679 --> 00:20:40.950 align:start position:0%
+doing roast. So the direction that we're
+going<00:20:37.919><c> with</c><00:20:38.159><c> roast</c><00:20:39.360><c> is</c><00:20:39.600><c> the</c><00:20:39.840><c> introduction</c><00:20:40.480><c> of</c>
+
+00:20:40.950 --> 00:20:40.960 align:start position:0%
+going with roast is the introduction of
+ 
+
+00:20:40.960 --> 00:20:42.470 align:start position:0%
+going with roast is the introduction of
+things<00:20:41.200><c> that</c><00:20:41.360><c> you</c><00:20:41.520><c> would</c><00:20:41.679><c> normally</c><00:20:42.000><c> associate</c>
+
+00:20:42.470 --> 00:20:42.480 align:start position:0%
+things that you would normally associate
+ 
+
+00:20:42.480 --> 00:20:45.750 align:start position:0%
+things that you would normally associate
+with<00:20:42.720><c> workflows.</c><00:20:43.919><c> So</c><00:20:44.080><c> the</c><00:20:44.320><c> ability</c><00:20:44.720><c> to</c><00:20:45.440><c> put</c>
+
+00:20:45.750 --> 00:20:45.760 align:start position:0%
+with workflows. So the ability to put
+ 
+
+00:20:45.760 --> 00:20:48.310 align:start position:0%
+with workflows. So the ability to put
+like<00:20:46.080><c> control</c><00:20:46.480><c> flow,</c><00:20:47.520><c> conditionals,</c>
+
+00:20:48.310 --> 00:20:48.320 align:start position:0%
+like control flow, conditionals,
+ 
+
+00:20:48.320 --> 00:20:50.470 align:start position:0%
+like control flow, conditionals,
+branching,<00:20:49.039><c> looping,</c>
+
+00:20:50.470 --> 00:20:50.480 align:start position:0%
+branching, looping,
+ 
+
+00:20:50.480 --> 00:20:52.630 align:start position:0%
+branching, looping,
+&gt;&gt; uh<00:20:50.720><c> things</c><00:20:50.880><c> like</c><00:20:51.120><c> that</c><00:20:51.520><c> which</c><00:20:51.840><c> are</c><00:20:52.240><c> kind</c><00:20:52.480><c> of</c>
+
+00:20:52.630 --> 00:20:52.640 align:start position:0%
+&gt;&gt; uh things like that which are kind of
+ 
+
+00:20:52.640 --> 00:20:54.549 align:start position:0%
+&gt;&gt; uh things like that which are kind of
+quality<00:20:52.960><c> of</c><00:20:53.120><c> life</c><00:20:53.440><c> if</c><00:20:53.600><c> you're</c><00:20:53.840><c> a</c><00:20:54.080><c> workflow</c>
+
+00:20:54.549 --> 00:20:54.559 align:start position:0%
+quality of life if you're a workflow
+ 
+
+00:20:54.559 --> 00:20:56.549 align:start position:0%
+quality of life if you're a workflow
+developer.<00:20:55.440><c> What</c><00:20:55.760><c> makes</c><00:20:55.840><c> it</c><00:20:56.080><c> unique</c><00:20:56.400><c> though</c>
+
+00:20:56.549 --> 00:20:56.559 align:start position:0%
+developer. What makes it unique though
+ 
+
+00:20:56.559 --> 00:20:58.149 align:start position:0%
+developer. What makes it unique though
+is<00:20:56.720><c> that</c><00:20:56.880><c> this</c><00:20:57.120><c> this</c><00:20:57.360><c> is</c><00:20:57.520><c> very</c><00:20:57.679><c> much</c><00:20:57.919><c> written</c>
+
+00:20:58.149 --> 00:20:58.159 align:start position:0%
+is that this this is very much written
+ 
+
+00:20:58.159 --> 00:21:00.870 align:start position:0%
+is that this this is very much written
+for<00:20:58.320><c> the</c><00:20:58.480><c> AI</c><00:20:58.799><c> age</c><00:20:59.120><c> and</c><00:20:59.280><c> for</c><00:20:59.440><c> LLMs.</c><00:21:00.400><c> So</c><00:21:00.720><c> for</c>
+
+00:21:00.870 --> 00:21:00.880 align:start position:0%
+for the AI age and for LLMs. So for
+ 
+
+00:21:00.880 --> 00:21:03.270 align:start position:0%
+for the AI age and for LLMs. So for
+instance,<00:21:01.200><c> your</c><00:21:01.440><c> conditionals</c>
+
+00:21:03.270 --> 00:21:03.280 align:start position:0%
+instance, your conditionals
+ 
+
+00:21:03.280 --> 00:21:06.630 align:start position:0%
+instance, your conditionals
+uh<00:21:03.520><c> allow</c><00:21:03.840><c> you</c><00:21:04.000><c> to</c><00:21:04.159><c> put</c><00:21:04.320><c> in</c><00:21:04.480><c> a</c><00:21:04.640><c> prompt</c><00:21:06.080><c> uh</c><00:21:06.240><c> or</c><00:21:06.480><c> a</c>
+
+00:21:06.630 --> 00:21:06.640 align:start position:0%
+uh allow you to put in a prompt uh or a
+ 
+
+00:21:06.640 --> 00:21:09.750 align:start position:0%
+uh allow you to put in a prompt uh or a
+bash<00:21:07.039><c> script</c><00:21:07.600><c> or</c><00:21:08.320><c> a</c><00:21:08.720><c> step</c><00:21:09.200><c> you</c><00:21:09.360><c> know</c><00:21:09.440><c> like</c><00:21:09.600><c> a</c>
+
+00:21:09.750 --> 00:21:09.760 align:start position:0%
+bash script or a step you know like a
+ 
+
+00:21:09.760 --> 00:21:10.789 align:start position:0%
+bash script or a step you know like a
+fullfeatured<00:21:10.400><c> let's</c><00:21:10.559><c> call</c><00:21:10.640><c> it</c><00:21:10.720><c> a</c>
+
+00:21:10.789 --> 00:21:10.799 align:start position:0%
+fullfeatured let's call it a
+ 
+
+00:21:10.799 --> 00:21:13.029 align:start position:0%
+fullfeatured let's call it a
+fullfeatured<00:21:11.360><c> prompt</c><00:21:12.080><c> versus</c><00:21:12.400><c> an</c><00:21:12.559><c> inline</c>
+
+00:21:13.029 --> 00:21:13.039 align:start position:0%
+fullfeatured prompt versus an inline
+ 
+
+00:21:13.039 --> 00:21:16.470 align:start position:0%
+fullfeatured prompt versus an inline
+prompt<00:21:14.000><c> and</c><00:21:14.799><c> the</c><00:21:15.120><c> results</c><00:21:15.520><c> of</c><00:21:15.760><c> invoking</c><00:21:16.240><c> that</c>
+
+00:21:16.470 --> 00:21:16.480 align:start position:0%
+prompt and the results of invoking that
+ 
+
+00:21:16.480 --> 00:21:18.710 align:start position:0%
+prompt and the results of invoking that
+prompt<00:21:16.799><c> can</c><00:21:17.039><c> be</c><00:21:17.200><c> coerced</c><00:21:17.760><c> into</c><00:21:18.159><c> like</c><00:21:18.559><c> for</c>
+
+00:21:18.710 --> 00:21:18.720 align:start position:0%
+prompt can be coerced into like for
+ 
+
+00:21:18.720 --> 00:21:21.590 align:start position:0%
+prompt can be coerced into like for
+instance<00:21:18.960><c> a</c><00:21:19.200><c> true</c><00:21:19.360><c> or</c><00:21:19.679><c> false</c><00:21:20.880><c> or</c><00:21:21.120><c> if</c><00:21:21.280><c> it's</c><00:21:21.440><c> in</c>
+
+00:21:21.590 --> 00:21:21.600 align:start position:0%
+instance a true or false or if it's in
+ 
+
+00:21:21.600 --> 00:21:23.270 align:start position:0%
+instance a true or false or if it's in
+the<00:21:21.760><c> context</c><00:21:22.080><c> of</c><00:21:22.240><c> something</c><00:21:22.480><c> that</c><00:21:22.720><c> expects</c><00:21:23.120><c> a</c>
+
+00:21:23.270 --> 00:21:23.280 align:start position:0%
+the context of something that expects a
+ 
+
+00:21:23.280 --> 00:21:25.830 align:start position:0%
+the context of something that expects a
+collection<00:21:23.679><c> to</c><00:21:23.919><c> iterate</c><00:21:24.320><c> over</c><00:21:25.280><c> the</c><00:21:25.520><c> result</c><00:21:25.679><c> of</c>
+
+00:21:25.830 --> 00:21:25.840 align:start position:0%
+collection to iterate over the result of
+ 
+
+00:21:25.840 --> 00:21:28.310 align:start position:0%
+collection to iterate over the result of
+the<00:21:26.000><c> prompt</c><00:21:26.240><c> is</c><00:21:26.480><c> coerced</c><00:21:26.880><c> into</c><00:21:27.120><c> a</c><00:21:27.360><c> list</c><00:21:28.159><c> and</c>
+
+00:21:28.310 --> 00:21:28.320 align:start position:0%
+the prompt is coerced into a list and
+ 
+
+00:21:28.320 --> 00:21:32.390 align:start position:0%
+the prompt is coerced into a list and
+then<00:21:28.559><c> iterates</c><00:21:28.960><c> over</c><00:21:29.200><c> it.</c><00:21:29.520><c> So,</c><00:21:30.880><c> um,</c><00:21:32.080><c> I</c><00:21:32.320><c> know</c>
+
+00:21:32.390 --> 00:21:32.400 align:start position:0%
+then iterates over it. So, um, I know
+ 
+
+00:21:32.400 --> 00:21:33.750 align:start position:0%
+then iterates over it. So, um, I know
+that<00:21:32.559><c> you</c><00:21:32.720><c> asked</c><00:21:32.880><c> about</c><00:21:33.039><c> code</c><00:21:33.280><c> generation.</c>
+
+00:21:33.750 --> 00:21:33.760 align:start position:0%
+that you asked about code generation.
+ 
+
+00:21:33.760 --> 00:21:34.870 align:start position:0%
+that you asked about code generation.
+That's<00:21:33.919><c> a</c><00:21:34.080><c> cool</c><00:21:34.159><c> thing.</c><00:21:34.320><c> I</c><00:21:34.559><c> might</c><00:21:34.720><c> actually</c>
+
+00:21:34.870 --> 00:21:34.880 align:start position:0%
+That's a cool thing. I might actually
+ 
+
+00:21:34.880 --> 00:21:37.110 align:start position:0%
+That's a cool thing. I might actually
+have<00:21:35.039><c> to</c><00:21:35.200><c> think</c><00:21:35.360><c> about</c><00:21:35.520><c> that</c><00:21:35.679><c> and</c><00:21:35.919><c> see</c><00:21:36.080><c> if,</c><00:21:36.559><c> uh,</c>
+
+00:21:37.110 --> 00:21:37.120 align:start position:0%
+have to think about that and see if, uh,
+ 
+
+00:21:37.120 --> 00:21:38.789 align:start position:0%
+have to think about that and see if, uh,
+it<00:21:37.360><c> fits</c><00:21:37.520><c> into</c><00:21:37.760><c> the</c><00:21:37.919><c> picture,</c><00:21:38.240><c> but</c><00:21:38.480><c> cool.</c>
+
+00:21:38.789 --> 00:21:38.799 align:start position:0%
+it fits into the picture, but cool.
+ 
+
+00:21:38.799 --> 00:21:39.110 align:start position:0%
+it fits into the picture, but cool.
+Yeah.
+
+00:21:39.110 --> 00:21:39.120 align:start position:0%
+Yeah.
+ 
+
+00:21:39.120 --> 00:21:39.990 align:start position:0%
+Yeah.
+&gt;&gt; Thanks.
+
+00:21:39.990 --> 00:21:40.000 align:start position:0%
+&gt;&gt; Thanks.
+ 
+
+00:21:40.000 --> 00:21:43.700 align:start position:0%
+&gt;&gt; Thanks.
+&gt;&gt; All<00:21:40.080><c> right.</c><00:21:40.480><c> Thank</c><00:21:40.640><c> you</c><00:21:40.720><c> very</c><00:21:40.960><c> much.</c>
+
+00:21:43.700 --> 00:21:43.710 align:start position:0%
+&gt;&gt; All right. Thank you very much.
+ 
+
+00:21:43.710 --> 00:21:44.660 align:start position:0%
+&gt;&gt; All right. Thank you very much.
+[Music]
+
+00:21:44.660 --> 00:21:44.670 align:start position:0%
+[Music]
+ 
+
+00:21:44.670 --> 00:21:45.140 align:start position:0%
+[Music]
+[Applause]
+
+00:21:45.140 --> 00:21:45.150 align:start position:0%
+[Applause]
+ 
+
+00:21:45.150 --> 00:21:55.259 align:start position:0%
+[Applause]
+[Music]
+
